@@ -1,0 +1,458 @@
+[
+  {
+    "iata": "FRA",
+    "name_cn": "法兰克福",
+    "region": "欧洲",
+    "country": "Germany",
+    "coord": [
+      8.5737,
+      50.049
+    ],
+    "total_dests": 285,
+    "domestic_dests": 10,
+    "intl_dests": 275,
+    "intl_share_pct": 96.5,
+    "intl_countries": 92,
+    "total_airlines": 90,
+    "intl_airlines": 90,
+    "avg_intl_min": 309.0,
+    "avg_intl_km": 3689.0
+  },
+  {
+    "iata": "CDG",
+    "name_cn": "巴黎戴高乐",
+    "region": "欧洲",
+    "country": "France",
+    "coord": [
+      2.567,
+      49.0032
+    ],
+    "total_dests": 286,
+    "domestic_dests": 17,
+    "intl_dests": 269,
+    "intl_share_pct": 94.1,
+    "intl_countries": 111,
+    "total_airlines": 116,
+    "intl_airlines": 116,
+    "avg_intl_min": 341.0,
+    "avg_intl_km": 4098.0
+  },
+  {
+    "iata": "AMS",
+    "name_cn": "阿姆斯特丹",
+    "region": "欧洲",
+    "country": "Netherlands",
+    "coord": [
+      4.7634,
+      52.3091
+    ],
+    "total_dests": 269,
+    "domestic_dests": 0,
+    "intl_dests": 269,
+    "intl_share_pct": 100.0,
+    "intl_countries": 85,
+    "total_airlines": 78,
+    "intl_airlines": 78,
+    "avg_intl_min": 287.0,
+    "avg_intl_km": 3395.0
+  },
+  {
+    "iata": "IST",
+    "name_cn": "伊斯坦布尔",
+    "region": "欧洲/欧亚",
+    "country": "Turkiye",
+    "coord": [
+      28.7419,
+      41.2603
+    ],
+    "total_dests": 311,
+    "domestic_dests": 45,
+    "intl_dests": 266,
+    "intl_share_pct": 85.5,
+    "intl_countries": 112,
+    "total_airlines": 96,
+    "intl_airlines": 96,
+    "avg_intl_min": 309.0,
+    "avg_intl_km": 3514.0
+  },
+  {
+    "iata": "DXB",
+    "name_cn": "迪拜国际",
+    "region": "中东",
+    "country": "United Arab Emirates",
+    "coord": [
+      55.3661,
+      25.2566
+    ],
+    "total_dests": 263,
+    "domestic_dests": 0,
+    "intl_dests": 263,
+    "intl_share_pct": 100.0,
+    "intl_countries": 99,
+    "total_airlines": 90,
+    "intl_airlines": 90,
+    "avg_intl_min": 363.0,
+    "avg_intl_km": 4230.0
+  },
+  {
+    "iata": "FCO",
+    "name_cn": "罗马菲乌米奇诺",
+    "region": "欧洲",
+    "country": "Italy",
+    "coord": [
+      12.2503,
+      41.7946
+    ],
+    "total_dests": 252,
+    "domestic_dests": 27,
+    "intl_dests": 225,
+    "intl_share_pct": 89.3,
+    "intl_countries": 81,
+    "total_airlines": 100,
+    "intl_airlines": 98,
+    "avg_intl_min": 273.0,
+    "avg_intl_km": 3107.0
+  },
+  {
+    "iata": "LHR",
+    "name_cn": "伦敦希思罗",
+    "region": "欧洲",
+    "country": "United Kingdom",
+    "coord": [
+      -0.4536,
+      51.4696
+    ],
+    "total_dests": 223,
+    "domestic_dests": 9,
+    "intl_dests": 214,
+    "intl_share_pct": 96.0,
+    "intl_countries": 85,
+    "total_airlines": 86,
+    "intl_airlines": 86,
+    "avg_intl_min": 374.0,
+    "avg_intl_km": 4498.0
+  },
+  {
+    "iata": "MUC",
+    "name_cn": "慕尼黑",
+    "region": "欧洲",
+    "country": "Germany",
+    "coord": [
+      11.7901,
+      48.353
+    ],
+    "total_dests": 225,
+    "domestic_dests": 11,
+    "intl_dests": 214,
+    "intl_share_pct": 95.1,
+    "intl_countries": 67,
+    "total_airlines": 79,
+    "intl_airlines": 79,
+    "avg_intl_min": 246.0,
+    "avg_intl_km": 2838.0
+  },
+  {
+    "iata": "MAD",
+    "name_cn": "马德里",
+    "region": "欧洲",
+    "country": "Spain",
+    "coord": [
+      -3.5645,
+      40.4903
+    ],
+    "total_dests": 240,
+    "domestic_dests": 30,
+    "intl_dests": 210,
+    "intl_share_pct": 87.5,
+    "intl_countries": 78,
+    "total_airlines": 87,
+    "intl_airlines": 85,
+    "avg_intl_min": 345.0,
+    "avg_intl_km": 4094.0
+  },
+  {
+    "iata": "DOH",
+    "name_cn": "多哈哈马德",
+    "region": "中东",
+    "country": "Qatar",
+    "coord": [
+      51.6136,
+      25.261
+    ],
+    "total_dests": 180,
+    "domestic_dests": 0,
+    "intl_dests": 180,
+    "intl_share_pct": 100.0,
+    "intl_countries": 82,
+    "total_airlines": 41,
+    "intl_airlines": 41,
+    "avg_intl_min": 377.0,
+    "avg_intl_km": 4571.0
+  },
+  {
+    "iata": "SIN",
+    "name_cn": "新加坡樟宜",
+    "region": "亚太",
+    "country": "Singapore",
+    "coord": [
+      103.9902,
+      1.3612
+    ],
+    "total_dests": 163,
+    "domestic_dests": 0,
+    "intl_dests": 163,
+    "intl_share_pct": 100.0,
+    "intl_countries": 48,
+    "total_airlines": 82,
+    "intl_airlines": 82,
+    "avg_intl_min": 350.0,
+    "avg_intl_km": 4284.0
+  },
+  {
+    "iata": "ICN",
+    "name_cn": "首尔仁川",
+    "region": "亚太",
+    "country": "Republic of Korea",
+    "coord": [
+      126.442,
+      37.4588
+    ],
+    "total_dests": 161,
+    "domestic_dests": 3,
+    "intl_dests": 158,
+    "intl_share_pct": 98.1,
+    "intl_countries": 50,
+    "total_airlines": 85,
+    "intl_airlines": 85,
+    "avg_intl_min": 383.0,
+    "avg_intl_km": 4244.0
+  },
+  {
+    "iata": "HKG",
+    "name_cn": "中国香港",
+    "region": "港澳台",
+    "country": "Hong Kong SAR",
+    "coord": [
+      113.9365,
+      22.3152
+    ],
+    "total_dests": 146,
+    "domestic_dests": 0,
+    "intl_dests": 146,
+    "intl_share_pct": 100.0,
+    "intl_countries": 43,
+    "total_airlines": 75,
+    "intl_airlines": 75,
+    "avg_intl_min": 344.0,
+    "avg_intl_km": 3921.0
+  },
+  {
+    "iata": "JFK",
+    "name_cn": "纽约肯尼迪",
+    "region": "北美",
+    "country": "USA",
+    "coord": [
+      -73.7882,
+      40.6423
+    ],
+    "total_dests": 191,
+    "domestic_dests": 71,
+    "intl_dests": 120,
+    "intl_share_pct": 62.8,
+    "intl_countries": 78,
+    "total_airlines": 70,
+    "intl_airlines": 66,
+    "avg_intl_min": 485.0,
+    "avg_intl_km": 6223.0
+  },
+  {
+    "iata": "PVG",
+    "name_cn": "上海浦东",
+    "region": "中国内地",
+    "country": "China",
+    "coord": [
+      121.8053,
+      31.1433
+    ],
+    "total_dests": 246,
+    "domestic_dests": 144,
+    "intl_dests": 102,
+    "intl_share_pct": 41.5,
+    "intl_countries": 51,
+    "total_airlines": 86,
+    "intl_airlines": 67,
+    "avg_intl_min": 493.0,
+    "avg_intl_km": 5686.0
+  },
+  {
+    "iata": "NRT",
+    "name_cn": "东京成田",
+    "region": "亚太",
+    "country": "Japan",
+    "coord": [
+      140.3874,
+      35.7732
+    ],
+    "total_dests": 111,
+    "domestic_dests": 20,
+    "intl_dests": 91,
+    "intl_share_pct": 82.0,
+    "intl_countries": 43,
+    "total_airlines": 84,
+    "intl_airlines": 84,
+    "avg_intl_min": 487.0,
+    "avg_intl_km": 5833.0
+  },
+  {
+    "iata": "ATL",
+    "name_cn": "亚特兰大",
+    "region": "北美",
+    "country": "USA",
+    "coord": [
+      -84.444,
+      33.6401
+    ],
+    "total_dests": 244,
+    "domestic_dests": 156,
+    "intl_dests": 88,
+    "intl_share_pct": 36.1,
+    "intl_countries": 55,
+    "total_airlines": 27,
+    "intl_airlines": 20,
+    "avg_intl_min": 382.0,
+    "avg_intl_km": 4971.0
+  },
+  {
+    "iata": "CAN",
+    "name_cn": "广州白云",
+    "region": "中国内地",
+    "country": "China",
+    "coord": [
+      113.2973,
+      23.3879
+    ],
+    "total_dests": 216,
+    "domestic_dests": 129,
+    "intl_dests": 87,
+    "intl_share_pct": 40.3,
+    "intl_countries": 48,
+    "total_airlines": 77,
+    "intl_airlines": 58,
+    "avg_intl_min": 434.0,
+    "avg_intl_km": 5126.0
+  },
+  {
+    "iata": "PEK",
+    "name_cn": "北京首都",
+    "region": "中国内地",
+    "country": "China",
+    "coord": [
+      116.5871,
+      40.0785
+    ],
+    "total_dests": 213,
+    "domestic_dests": 127,
+    "intl_dests": 86,
+    "intl_share_pct": 40.4,
+    "intl_countries": 58,
+    "total_airlines": 47,
+    "intl_airlines": 35,
+    "avg_intl_min": 510.0,
+    "avg_intl_km": 5965.0
+  },
+  {
+    "iata": "LAX",
+    "name_cn": "洛杉矶",
+    "region": "北美",
+    "country": "USA",
+    "coord": [
+      -118.4083,
+      33.9434
+    ],
+    "total_dests": 182,
+    "domestic_dests": 104,
+    "intl_dests": 78,
+    "intl_share_pct": 42.9,
+    "intl_countries": 41,
+    "total_airlines": 67,
+    "intl_airlines": 61,
+    "avg_intl_min": 545.0,
+    "avg_intl_km": 7118.0
+  },
+  {
+    "iata": "HND",
+    "name_cn": "东京羽田",
+    "region": "亚太",
+    "country": "Japan",
+    "coord": [
+      139.7812,
+      35.5535
+    ],
+    "total_dests": 103,
+    "domestic_dests": 50,
+    "intl_dests": 53,
+    "intl_share_pct": 51.5,
+    "intl_countries": 26,
+    "total_airlines": 45,
+    "intl_airlines": 41,
+    "avg_intl_min": 540.0,
+    "avg_intl_km": 6496.0
+  },
+  {
+    "iata": "TFU",
+    "name_cn": "成都天府",
+    "region": "中国内地",
+    "country": "China",
+    "coord": [
+      104.4419,
+      30.3142
+    ],
+    "total_dests": 206,
+    "domestic_dests": 154,
+    "intl_dests": 52,
+    "intl_share_pct": 25.2,
+    "intl_countries": 36,
+    "total_airlines": 55,
+    "intl_airlines": 27,
+    "avg_intl_min": 409.0,
+    "avg_intl_km": 4749.0
+  },
+  {
+    "iata": "SZX",
+    "name_cn": "深圳宝安",
+    "region": "中国内地",
+    "country": "China",
+    "coord": [
+      113.8108,
+      22.6394
+    ],
+    "total_dests": 164,
+    "domestic_dests": 114,
+    "intl_dests": 50,
+    "intl_share_pct": 30.5,
+    "intl_countries": 34,
+    "total_airlines": 50,
+    "intl_airlines": 23,
+    "avg_intl_min": 443.0,
+    "avg_intl_km": 5271.0
+  },
+  {
+    "iata": "PKX",
+    "name_cn": "北京大兴",
+    "region": "中国内地",
+    "country": "China",
+    "coord": [
+      116.4108,
+      39.5086
+    ],
+    "total_dests": 180,
+    "domestic_dests": 134,
+    "intl_dests": 46,
+    "intl_share_pct": 25.6,
+    "intl_countries": 32,
+    "total_airlines": 40,
+    "intl_airlines": 29,
+    "avg_intl_min": 389.0,
+    "avg_intl_km": 4256.0
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "openflights_china_equipment_by_tier": {
+    "一线": {
+      "total_of_routes": 1723,
+      "narrowbody_737_320_pct": 74.0,
+      "widebody_pct": 24.0,
+      "regional_pct": 0.9
+    },
+    "二线": {
+      "total_of_routes": 2967,
+      "narrowbody_737_320_pct": 89.1,
+      "widebody_pct": 5.0,
+      "regional_pct": 4.7
+    },
+    "三线": {
+      "total_of_routes": 538,
+      "narrowbody_737_320_pct": 91.6,
+      "widebody_pct": 0.9,
+      "regional_pct": 5.9
+    },
+    "其他三四线支线": {
+      "total_of_routes": 2932,
+      "narrowbody_737_320_pct": 86.2,
+      "widebody_pct": 1.1,
+      "regional_pct": 11.3
+    }
+  },
+  "wiki_28_airports_intl_and_widebody_pairs": {
+    "一线": {
+      "intl_2019": 709,
+      "intl_2026": 626,
+      "wb_2019": 325,
+      "wb_2026": 186,
+      "nb_2026": 440
+    },
+    "二线": {
+      "intl_2019": 759,
+      "intl_2026": 443,
+      "wb_2019": 186,
+      "wb_2026": 69,
+      "nb_2026": 374
+    },
+    "三线/地级口岸": {
+      "intl_2019": 80,
+      "intl_2026": 33,
+      "wb_2019": 3,
+      "wb_2026": 2,
+      "nb_2026": 31
+    },
+    "三线/省会次级": {
+      "intl_2019": 41,
+      "intl_2026": 7,
+      "wb_2019": 4,
+      "wb_2026": 0,
+      "nb_2026": 7
+    },
+    "三线/旅游口岸": {
+      "intl_2019": 9,
+      "intl_2026": 6,
+      "wb_2019": 1,
+      "wb_2026": 0,
+      "nb_2026": 6
+    }
+  }
+}

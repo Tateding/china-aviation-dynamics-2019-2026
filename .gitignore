@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Temporary build & print artifacts
+report/_tmp_*
+_archive/
+data/intl_census/_*
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

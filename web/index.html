@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2019 vs 2026 中国内地航班、执飞机型与18座核心机场深度重构分析系统</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-container">
+    <!-- Top Header -->
+    <header class="top-header">
+      <div class="title-group">
+        <h1>2019 vs 2026 中国内地航班、执飞机型与枢纽航网动态演变沙盘</h1>
+        <p>
+          基于民航局（CAAC）统计公报与航季计划、交通运输部2026月报、航班管家/飞常准/OAG及 OurAirports 地理数据库：下沉到<strong>具体航班号（CA981/CZ327/LH722/VS250/CZ8031/MU9191等）</strong>与<strong>执飞机型（A380退役/宽体冻结/A321neo窄代宽/C919商用）</strong>，逐座解剖18座核心机场。
+        </p>
+      </div>
+      <div class="badge-row">
+        <a href="../index.html" class="source-badge" style="text-decoration:none;background:#1d4ed8;color:#fff">🏠 返回总门户</a>
+        <a href="./globe_3d_studio.html" class="source-badge" style="text-decoration:none;background:#0ea5e9;color:#fff">🌐 3D 旋转地球</a>
+        <a href="./route_map_studio.html" class="source-badge" style="text-decoration:none;background:#0284c7;color:#fff">🛰️ 2D 动态航线雷达</a>
+        <span class="source-badge">50+标志性航班号×10大机型谱系</span>
+        <span class="source-badge">18座重点机场逐一深度解剖</span>
+      </div>
+    </header>
+
+    <!-- 6 Core KPI Cards -->
+    <section class="kpi-grid">
+      <div class="kpi-card" style="--kpi-color:#10b981">
+        <div class="kpi-label">全国机场总旅客吞吐量 (2026E vs 2019)</div>
+        <div class="kpi-main">
+          <span class="kpi-val">15.51 亿</span>
+          <span class="kpi-delta delta-up">+14.8%</span>
+        </div>
+        <div class="kpi-sub">2019: 13.52亿 | 2026年1-11月同比+1.0%步入平台期</div>
+      </div>
+
+      <div class="kpi-card" style="--kpi-color:#f43f5e">
+        <div class="kpi-label">全国机场国际客流 (中外航司合计)</div>
+        <div class="kpi-main">
+          <span class="kpi-val">1.23 亿</span>
+          <span class="kpi-delta delta-down">-11.6%</span>
+        </div>
+        <div class="kpi-sub">仍缺口1615万人次 | 中方份额58.9%→70.4%(外航大撤退)</div>
+      </div>
+
+      <div class="kpi-card" style="--kpi-color:#f59e0b">
+        <div class="kpi-label">宽体客机冻结 vs A380谢幕</div>
+        <div class="kpi-main">
+          <span class="kpi-val">~490 架</span>
+          <span class="kpi-delta delta-warn">A380 5→0</span>
+        </div>
+        <div class="kpi-sub">7年宽体几无净增，全数回抽北上广蓉深致二线洲际断供</div>
+      </div>
+
+      <div class="kpi-card" style="--kpi-color:#38bdf8">
+        <div class="kpi-label">A321neo“窄代宽” & 国产 C919/C909</div>
+        <div class="kpi-main">
+          <span class="kpi-val">C919 49架</span>
+          <span class="kpi-delta delta-up">C909 188架</span>
+        </div>
+        <div class="kpi-sub">A321neo增至285架替代A330；C909占国内支线机队近70%</div>
+      </div>
+
+      <div class="kpi-card" style="--kpi-color:#ef4444">
+        <div class="kpi-label">非“3+7”二线洲际航点 & 全货机剪刀差</div>
+        <div class="kpi-main">
+          <span class="kpi-val">洲际 -49%</span>
+          <span class="kpi-delta delta-up">全货机 +162%</span>
+        </div>
+        <div class="kpi-sub">禁补令终结二线补贴直飞；B747-8F/B777F跨境货运狂飙</div>
+      </div>
+
+      <div class="kpi-card" style="--kpi-color:#a78bfa">
+        <div class="kpi-label">国内加权平均航距 (“西进北上”)</div>
+        <div class="kpi-main">
+          <span class="kpi-val">1,411 km</span>
+          <span class="kpi-delta delta-warn">+158 km</span>
+        </div>
+        <div class="kpi-sub">1200km内遭高铁清场，&gt;2000km新疆/东北线暴增+71.6%</div>
+      </div>
+    </section>
+
+    <!-- Main Interactive Dynamic Route Map + Airport Inspector -->
+    <section class="sandbox-wrapper">
+      <div class="panel-box">
+        <div class="map-toolbar">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+            <div class="btn-group">
+              <button class="ctrl-btn active" data-scope="world">🌍 全球国际+国内全景沙盘</button>
+              <button class="ctrl-btn" data-scope="china">🇨🇳 中国内地干支与空铁博弈</button>
+            </div>
+            <div class="btn-group">
+              <button class="ctrl-btn active" data-year="diff">Δ 2026 vs 2019 净变化态</button>
+              <button class="ctrl-btn" data-year="2019">2019 巅峰基准态</button>
+              <button class="ctrl-btn" data-year="2026">2026 重构现实态</button>
+            </div>
+          </div>
+          <button id="autoPlayBtn" class="play-btn">▶ 自动轮播 (2019 ⇄ 2026 ⇄ Δ)</button>
+        </div>
+
+        <div id="categoryChips" class="category-chips"></div>
+        <div id="routeMapChart"></div>
+
+        <div class="map-legend-bar">
+          <div class="legend-items">
+            <span class="legend-item"><span class="line-swatch" style="background:#10b981"></span>新开/暴涨航线 (&gt;+35%)</span>
+            <span class="legend-item"><span class="line-swatch" style="background:#38bdf8"></span>稳健扩容快线 (0~+35%)</span>
+            <span class="legend-item"><span class="line-swatch" style="background:#f59e0b"></span>温和收缩航线 (-45%~0)</span>
+            <span class="legend-item"><span class="line-swatch dashed"></span>深度腰斩 / 2026停航断流线</span>
+          </div>
+          <span>点击地图机场节点可联动下方“18座重点机场深度解剖舱”</span>
+        </div>
+      </div>
+
+      <!-- Right Sidebar: Airport & Corridor Structural Inspector -->
+      <aside class="panel-box inspector-panel">
+        <div class="inspector-header">
+          <h3>枢纽与代表航班穿透诊断</h3>
+          <select id="airportSelect" class="airport-select">
+            <option value="ALL">全部样本机场 (点击地图可锁定)</option>
+          </select>
+        </div>
+
+        <div id="inspectorStats" class="inspector-stats"></div>
+        <div id="inspectorNote" class="inspector-note"></div>
+
+        <div style="font-size:0.8rem;font-weight:600;color:#93c5fd">关联航线与标志性航班动态清单：</div>
+        <div id="inspectorRouteList" class="route-mini-list"></div>
+      </aside>
+    </section>
+
+    <!-- NEW: 18-Airport Deep Dissection Interactive Explorer -->
+    <section class="panel-box deep-dive-section">
+      <div class="chart-header" style="margin-bottom:4px">
+        <div>
+          <h3>重点机场逐一深度解剖舱（18座核心门户、双场裂变与二线分化标本）</h3>
+          <p>点击任一机场标签，查看该机场 2019 vs 2026 <strong>具体航班号与执飞机型演变</strong>、<strong>怎么回事</strong>、<strong>本质原因是什么</strong>与<strong>怎么理解</strong>（同时联动上方航线沙盘）</p>
+        </div>
+      </div>
+      <div id="diveNavPills" class="dive-nav"></div>
+      <div id="diveCardContainer" class="dive-card"></div>
+    </section>
+
+    <!-- Quantitative Charts Grid (Now includes Fleet & Aircraft Structure Evolution!) -->
+    <section class="charts-grid">
+      <div class="panel-box">
+        <div class="chart-header">
+          <div>
+            <h3>一、机队与机型结构巨变：A380清零、宽体冻结 vs A321neo与C919/C909崛起</h3>
+            <p>为什么二线洲际“无宽体机可飞”，而4-6h亚洲中亚线与新疆支线却迎来低成本盈利爆发？</p>
+          </div>
+        </div>
+        <div id="chartFleet" class="chart-canvas"></div>
+      </div>
+
+      <div class="panel-box">
+        <div class="chart-header">
+          <div>
+            <h3>二、“体感偏差”量化拆解：宏观正增长 vs 局部剧烈收缩剪刀差</h3>
+            <p>统计大盘创新高背后：中美-71%、二线洲际-49%、外航-34%、双流-40%、首都-26%</p>
+          </div>
+        </div>
+        <div id="chartScissors" class="chart-canvas"></div>
+      </div>
+
+      <div class="panel-box">
+        <div class="chart-header">
+          <div>
+            <h3>三、国际及地区12大板块“四极撕裂”与中方航司份额反转</h3>
+            <p>2026 vs 2019 客运航班恢复率（黄虚线=100%）与中方承运占比（黄圆点）：中亚386% vs 北美30%</p>
+          </div>
+        </div>
+        <div id="chartCorridors" class="chart-canvas"></div>
+      </div>
+
+      <div class="panel-box">
+        <div class="chart-header">
+          <div>
+            <h3>四、一二线核心机场洗牌 & 国内高铁1200km杀伤带冲击</h3>
+            <p>可切换查看：28座机场吞吐量洗牌 / 洲际直飞航点收敛 / 国内五大航距段运力转移</p>
+          </div>
+          <div class="btn-group">
+            <button class="ctrl-btn active" data-hubmode="pax">吞吐量洗牌</button>
+            <button class="ctrl-btn" data-hubmode="intercont">洲际航点</button>
+            <button class="ctrl-btn" data-hubmode="distance">航距与高铁</button>
+          </div>
+        </div>
+        <div id="chartHubs" class="chart-canvas"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Data Explorer Table (4 Tabs including Concrete Flight Numbers & Fleet!) -->
+    <section class="panel-box">
+      <div class="table-controls">
+        <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+          <h3 style="font-size:1.02rem">底层精细化数据库浏览器</h3>
+          <div class="btn-group">
+            <button class="ctrl-btn active" data-tabletab="linked4d">🔗 28机场四要素真实Diff (2283条国际/港澳台)</button>
+            <button class="ctrl-btn" data-tabletab="flights">✈️ 标志性航班号与机型 (36组)</button>
+            <button class="ctrl-btn" data-tabletab="fleet">🛩️ 10大主力机队演变</button>
+            <button class="ctrl-btn" data-tabletab="routes">🌐 72条代表航线</button>
+            <button class="ctrl-btn" data-tabletab="hubs">🏢 28座机场全指标</button>
+          </div>
+        </div>
+        <input
+          id="tableSearchInput"
+          type="text"
+          class="search-input"
+          placeholder="搜索航班号(CA981/LH722/CZ8031)、机型(A380/C919/B787)、机场..."
+        />
+      </div>
+      <div class="table-scroll">
+        <table class="data-table">
+          <thead id="dataTableHead"></thead>
+          <tbody id="dataTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <!-- 100% Local Offline Bundles -->
+  <script src="vendor/echarts.min.js"></script>
+  <script src="vendor/maps_bundle.js"></script>
+  <script src="data_bundle.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

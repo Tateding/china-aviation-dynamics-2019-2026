@@ -1,0 +1,320 @@
+﻿iata,icao,name_en,type,lat,lon,elevation_ft,iso_country,iso_region,municipality,scheduled_service
+AAT,ZWAT,Altay Xuedu Airport,medium_airport,47.74989,88.08581,2460,CN,CN-65,Altay,yes
+ACF,ZWAL,Aral Tarim Airport,small_airport,40.43475,81.26206,,CN,CN-65,Aral,yes
+ACX,ZUYI,Xingyi Wanfenglin Airport,medium_airport,25.08342,104.9608,4150,CN,CN-52,Xingyi,yes
+AEB,ZGBS,Baise (Bose) Bama Airport,medium_airport,23.7206,106.96,490,CN,CN-45,Baise (Tianyang),yes
+AEQ,AEQ,Ar Horqin Airport,small_airport,43.90841,120.15099,1335,CN,CN-15,Chifeng,no
+AHJ,ZUHY,Hongyuan Airport,medium_airport,32.53154,102.35224,11600,CN,CN-51,Ngawa (Hongyuan),no
+AKA,ZLAK,Ankang Fuqiang Airport,small_airport,32.75696,108.87338,1209,CN,CN-61,Ankang (Hanbin),yes
+AKU,ZWAK,Aksu Hongqipo Airport,medium_airport,41.2625,80.2917,3816,CN,CN-65,Aksu (Onsu),yes
+AOG,ZYAS,Anshan Teng'ao Airport / Anshan Air Base,medium_airport,41.1053,122.854,,CN,CN-21,Anshan,yes
+APJ,ZUPL,Ali Pulan Airport,medium_airport,30.3979,81.13317,13943,CN,CN-54,Burang Town,no
+AQG,ZSAQ,Anqing Tianzhushan Airport / Anqing North Air Base,medium_airport,30.5822,117.05,,CN,CN-34,Anqing,yes
+AVA,ZUAS,Anshun Huangguoshu Airport,medium_airport,26.26056,105.87333,4812,CN,CN-52,Anshun (Xixiu),yes
+AXF,ZBAL,Alxa Left Banner Bayanhot Airport,medium_airport,38.74832,105.58416,4560,CN,CN-15,Bayanhot,yes
+AYN,ZHAY,Anyang Yindu Airport,small_airport,36.1339,114.344,,CN,CN-41,Anyang,no
+AZJ,ZSDL,Zhenjiang Dalu Airport,small_airport,32.23649,119.71868,16,CN,CN-32,Zhenjiang,no
+BAR,ZJQH,Qionghai Bo'ao Airport,medium_airport,19.14095,110.45277,30,CN,CN-46,Qionghai (Basuo),yes
+BAV,ZBOW,Baotou Donghe International Airport,large_airport,40.56,109.997,3321,CN,CN-15,Baotou,yes
+BCJ,ZUBC,Beichuan Yongchang Airport,small_airport,31.58147,104.4597,2012,CN,CN-51,Mianyang,no
+BFJ,ZUBJ,Bijie Feixiong Airport,medium_airport,27.26707,105.4721,4751,CN,CN-52,Bijie,yes
+BFU,ZSBB,Bengbu Renheji Airport,medium_airport,32.84773,117.32024,100,CN,CN-34,Bengbu,no
+BFY,ZSBA,Bengbu Tenghu Airport,medium_airport,33.16629,117.05834,,CN,CN-34,Bengbu,yes
+BHY,ZGBH,Beihai Fucheng Airport,medium_airport,21.53866,109.29368,75,CN,CN-45,Beihai,yes
+BKV,CN-0414,Bailing Airport,small_airport,41.65694,110.3125,4645,CN,CN-15,Bailingmiao,no
+BPE,ZBDH,Qinhuangdao Beidaihe Airport,medium_airport,39.66638,119.06138,46,CN,CN-13,Qinhuangdao (Changli),yes
+BPL,ZWBL,Bole Alashankou Airport,medium_airport,44.89546,82.30007,1253,CN,CN-65,Bole,yes
+BPX,ZUBD,Qamdo Bangda Airport,medium_airport,30.5536,97.1083,14219,CN,CN-54,Bangda,yes
+BSD,ZPBS,Baoshan Yunrui Airport,medium_airport,25.0533,99.1683,5453,CN,CN-53,Baoshan (Longyang),yes
+BZJ,ZSBO,Bozhou Airport (under construction),small_airport,33.56078,115.91186,,CN,CN-34,Bozhou,no
+BZX,ZUBZ,Bazhong Enyang Airport,medium_airport,31.73842,106.64487,1804,CN,CN-51,Bazhong,yes
+CAN,ZGGG,Guangzhou Baiyun International Airport,large_airport,23.3924,113.299,50,CN,CN-44,Guangzhou (Huadu),yes
+CBZ,CN-0218,Binzhou Dagao General Aviation Airport,small_airport,37.61055,117.8857,25,CN,CN-37,Binzhou,no
+CDE,ZBCD,Chengde Puning Airport,medium_airport,41.1225,118.07389,,CN,CN-13,Chengde,yes
+CGD,ZGCD,Changde Taohuayuan Airport,medium_airport,28.9189,111.64,128,CN,CN-43,Changde (Dingcheng),yes
+CGO,ZHCC,Zhengzhou Xinzheng International Airport,large_airport,34.5265,113.84916,495,CN,CN-41,Zhengzhou,yes
+CGQ,ZYCC,Changchun Longjia International Airport,large_airport,43.9962,125.685,706,CN,CN-22,Changchun,yes
+CHG,ZYCY,Chaoyang Airport,medium_airport,41.5381,120.435,568,CN,CN-21,"Shuangta, Chaoyang",yes
+CIF,ZBCF,Chifeng Yulong Airport,medium_airport,42.15972,118.84097,2018,CN,CN-15,Chifeng,yes
+CIH,ZBCZ,Changzhi Wangcun Airport,small_airport,36.2475,113.126,,CN,CN-14,Changzhi,yes
+CKG,ZUCK,Chongqing Jiangbei International Airport,large_airport,29.71225,106.65189,1365,CN,CN-50,Chongqing,yes
+CNI,ZYCH,Changhai Dachangshandao Airport,small_airport,39.26644,122.66696,80,CN,CN-21,Dalian (Changhai),yes
+CQW,ZUWL,Chongqing Xiannüshan Airport,medium_airport,29.46566,107.69366,1747,CN,CN-50,Wulong,yes
+CSX,ZGHA,Changsha Huanghua International Airport,large_airport,28.1892,113.22,217,CN,CN-43,Changsha (Changsha),yes
+CTU,ZUUU,Chengdu Shuangliu International Airport,large_airport,30.55826,103.94597,1625,CN,CN-51,Chengdu (Shuangliu),yes
+CWJ,ZPCW,Cangyuan Washan Airport,medium_airport,23.27633,99.37317,,CN,CN-53,Lincang (Cangyuan),yes
+CZX,ZSCG,Changzhou Benniu International Airport,medium_airport,31.92048,119.77546,33,CN,CN-32,Changzhou,yes
+DAT,ZBDT,Datong Yungang International Airport,large_airport,40.06139,113.48051,3442,CN,CN-14,Datong,yes
+DAX,ZUDX,Dachuan Airport,small_airport,31.1302,107.4295,,CN,CN-51,Dazhou (Daxian),yes
+DBC,ZYBA,Baicheng Chang'an Airport,medium_airport,45.50528,123.01972,480,CN,CN-22,Baicheng,yes
+DCY,ZUDC,Daocheng Yading Airport,medium_airport,29.31632,100.06032,14472,CN,CN-51,Garzê (Daocheng),yes
+DDG,ZYDD,Dandong Langtou International Airport,medium_airport,40.02545,124.28669,30,CN,CN-21,Dandong (Zhenxing),yes
+DDR,ZUDR,Shigatse Tingri Airport,medium_airport,28.60457,86.798,14108,CN,CN-54,Xigazê (Dingri),yes
+DEJ,ZUDJ,Tongren Dejiang Airport (Under Construction),medium_airport,28.121,108.1631,3542,CN,CN-52,Tongren,no
+DEQ,DEQ,Deqing Moganshan Airport,small_airport,30.50426,120.10739,,CN,CN-33,Huzhou,no
+DFA,CN-0073,Shangluo Airport,small_airport,33.70853,110.24928,,CN,CN-61,Shangluo (Danfeng),no
+DHH,ZWLK,Barkol Dahe Airport,medium_airport,43.75654,93.13716,5720,CN,CN-65,Barkol,no
+DIG,ZPDQ,Diqing Shangri-La Airport,medium_airport,27.7936,99.6772,10761,CN,CN-53,Diqing (Shangri-La),yes
+DLC,ZYTL,Dalian Zhoushuizi International Airport,large_airport,38.96572,121.53848,107,CN,CN-21,Dalian (Ganjingzi),yes
+DLU,ZPDL,Dali Fengyi Airport,medium_airport,25.6494,100.319,7050,CN,CN-53,Dali (Xiaguan),yes
+DNH,ZLDH,Dunhuang Mogao International Airport,large_airport,40.16195,94.81283,,CN,CN-62,Dunhuang,yes
+DOY,ZSDY,Dongying Shengli Airport,medium_airport,37.50137,118.78986,15,CN,CN-37,Dongying (Kenli),yes
+DQA,ZYDQ,Daqing Sartu Airport,small_airport,46.75088,125.13864,496,CN,CN-23,Daqing,yes
+DSN,ZBDS,Ordos Ejin Horo International Airport,large_airport,39.49351,109.8599,4557,CN,CN-15,Ordos,yes
+DTU,ZYDU,Wudalianchi Dedu Airport,medium_airport,48.44104,126.12837,984,CN,CN-23,Heihe,yes
+DWS,CN-0157,Morin Dawa Banner Airport,small_airport,48.38745,124.43127,722,CN,CN-15,Hulunbuir,no
+DXJ,ZGXX,Xiangxi Biancheng Airport,small_airport,28.4972,109.5218,,CN,CN-43,Xiangxi,yes
+DYG,ZGDY,Zhangjiajie Hehua International Airport,large_airport,29.10475,110.44279,8530,CN,CN-43,Zhangjiajie (Yongding),yes
+DZH,ZUDA,Dazhou Jinya Airport,medium_airport,31.04882,107.43565,1342,CN,CN-51,Dazhou (Dachuan),yes
+DZU,ZUDZ,Dazu Air Base,small_airport,29.63623,105.77362,1220,CN,CN-50,Dazu,no
+EHU,ZHEC,Ezhou Huahu International Airport,large_airport,30.34118,115.03926,86,CN,CN-42,Ezhou,yes
+EJN,ZBEN,Ejin Banner Taolai Airport,small_airport,42.0155,101.0005,3077,CN,CN-15,Ejin Banner,no
+ENH,ZHES,Enshi Xujiaping Airport,medium_airport,30.3203,109.485,1605,CN,CN-42,Enshi (Enshi),yes
+ENY,ZLYA,Yan'an Nanniwan Airport,medium_airport,36.47941,109.46408,,CN,CN-61,Yan'an (Baota),yes
+ERL,ZBER,Erenhot Saiwusu International Airport,medium_airport,43.42408,112.09108,3301,CN,CN-15,Erenhot,yes
+FOC,ZSFZ,Fuzhou Changle International Airport,large_airport,25.92925,119.67252,46,CN,CN-35,Fuzhou (Changle),yes
+FUG,ZSFY,Fuyang Xiguan Airport,medium_airport,32.88216,115.73436,104,CN,CN-34,"Yingzhou, Fuyang",yes
+FUO,ZGFS,Foshan Shadi Airport,medium_airport,23.0825,113.07083,6,CN,CN-44,Foshan (Nanhai),yes
+FYJ,ZYFY,Fuyuan Dongji Airport,medium_airport,48.19722,134.36298,,CN,CN-23,Fuyuan,yes
+FYN,ZWFY,Fuyun Koktokay Airport,medium_airport,46.80417,89.51201,3081,CN,CN-65,Fuyun,yes
+GHN,ZUGH,Guanghan Airport,medium_airport,30.9485,104.3296,1531,CN,CN-51,Deyang (Guanghan),no
+GMQ,ZLGL,Golog Maqên Airport,medium_airport,34.41807,100.30114,12426,CN,CN-63,Golog (Maqên),yes
+GOQ,ZLGM,Golmud Airport,medium_airport,36.4006,94.7861,9334,CN,CN-63,Golmud,yes
+GXH,ZLXH,Gannan Xiahe Airport,medium_airport,34.81901,102.62226,10510,CN,CN-62,Gannan (Xiahe),yes
+GYS,ZUGU,Guangyuan Panlong Airport,medium_airport,32.39025,105.69457,,CN,CN-51,Guangyuan (Lizhou),yes
+GYU,ZLGY,Guyuan Liupanshan Airport,medium_airport,36.07889,106.21694,5727,CN,CN-64,Guyuan (Yuanzhou),yes
+GZG,ZUGZ,Garze Gesar Airport,small_airport,31.7575,99.55417,13346,CN,CN-51,Garzê (Garzê),yes
+HAK,ZJHK,Haikou Meilan International Airport,large_airport,19.9349,110.459,75,CN,CN-46,Haikou (Meilan),yes
+HBQ,ZLHB,Haibei Qilian Airport,small_airport,38.00807,100.64507,10377,CN,CN-63,Haibei (Qilian),yes
+HCJ,ZGHC,Hechi Jinchengjiang Airport,medium_airport,24.80434,107.71082,2221,CN,CN-45,Hechi (Jinchengjiang),yes
+HCZ,ZGCZ,Chenzhou Beihu Airport,medium_airport,25.75342,112.8454,1071,CN,CN-43,Chenzhou,yes
+HDG,ZBHD,Handan Airport,medium_airport,36.52482,114.42413,229,CN,CN-13,Handan,yes
+HEK,ZYHE,Heihe Aihui Airport,medium_airport,50.17162,127.30888,1047,CN,CN-23,Heihe,yes
+HET,ZBHH,Hohhot Shengle International Airport,large_airport,40.47972,111.57306,3407,CN,CN-15,Hohhot,yes
+HEW,CN-0238,Dongyang Hengdian General Airport,small_airport,29.12262,120.24289,364,CN,CN-33,Jinhua (Dongyang),no
+HFE,ZSOF,Hefei Xinqiao International Airport,large_airport,31.98779,116.9769,207,CN,CN-34,Hefei,yes
+HGH,ZSHC,Hangzhou Xiaoshan International Airport,large_airport,30.23609,120.42887,23,CN,CN-33,Hangzhou,yes
+HIA,ZSSH,Huai'an Lianshui Airport,large_airport,33.79271,119.12666,28,CN,CN-32,Huai'an,yes
+HJB,ZWHJ,Hejing Bayinbuluke Airport,small_airport,42.97639,83.99554,8219,CN,CN-65,Hejing,yes
+HJJ,ZGCJ,Huaihua Zhijiang Airport,medium_airport,27.44309,109.70467,882,CN,CN-43,Huaihua,yes
+HLD,ZBLA,Hulunbuir Hailar Airport,large_airport,49.20862,119.8223,2169,CN,CN-15,Hailar,yes
+HLH,ZBUL,Ulanhot Yilelite Airport,small_airport,46.19533,122.00833,,CN,CN-15,Ulanhot,yes
+HLJ,CN-0268,Zhaodong Beidahuang General Airport,small_airport,46.12779,125.77354,469,CN,CN-23,Suihua,no
+HMI,ZWHM,Hami Airport,medium_airport,42.8414,93.6692,2703,CN,CN-65,Hami,yes
+HNG,ZLHN,Hainanzhou Gonghe Airport,medium_airport,36.3367,100.48,10052,CN,CN-63,Hainan (Gonghe),no
+HNY,ZGHY,Hengyang Nanyue Airport,medium_airport,26.72208,112.61796,,CN,CN-43,Hengyang,yes
+HPG,ZHSN,Shennongjia Hongping Airport,medium_airport,31.626,110.34,8365,CN,CN-42,Shennongjia (Hongping),yes
+HQL,ZWTK,Tashikuergan Hongqilafu Airport,medium_airport,37.66133,75.28888,10499,CN,CN-65,Tashikuergan,yes
+HQQ,ZHQQ,Anyang Hongqiqu Airport,small_airport,35.87083,114.46194,,CN,CN-41,Anyang,yes
+HRB,ZYHB,Harbin Taiping International Airport,large_airport,45.6234,126.25,457,CN,CN-23,Harbin,yes
+HSC,ZGSG,Shaoguan Danxia Airport,medium_airport,24.9786,113.421,280,CN,CN-44,Shaoguan,yes
+HSF,ZYSD,Suifenhe Dongning Airport,small_airport,44.45389,130.84389,1407,CN,CN-23,Suifenhe,no
+HSJ,HSJ,Zhengzhou Shangjie Airport,small_airport,34.84215,113.27398,450,CN,CN-41,Zhengzhou,no
+HSN,ZSZS,Zhoushan Putuoshan International Airport,large_airport,29.93387,122.36231,6,CN,CN-33,Zhoushan,yes
+HTN,ZWTN,Hotan Airport,medium_airport,37.0385,79.8649,4672,CN,CN-65,Hotan,yes
+HTT,ZLHX,Huatugou Airport,medium_airport,38.20164,90.83784,2945,CN,CN-63,Mengnai,yes
+HUO,ZBHZ,Holingol Huolinhe Airport,medium_airport,45.48722,119.40722,,CN,CN-15,Holingol,yes
+HUZ,ZGHZ,Huizhou Pingtan Airport,medium_airport,23.05,114.6,50,CN,CN-44,Huizhou (Pingtan),yes
+HXD,ZLDL,Haixi Delingha Airport,medium_airport,37.12529,97.26866,9843,CN,CN-63,Delingha,yes
+HYN,ZSLQ,Taizhou Luqiao Airport,medium_airport,28.5622,121.429,,CN,CN-33,Taizhou (Luqiao),yes
+HZA,ZSHZ,Heze Mudan Airport,medium_airport,35.21297,115.73675,151,CN,CN-37,Heze (Dingtao),yes
+HZG,ZLHZ,Hanzhong Chenggu Airport,medium_airport,33.13353,107.20382,,CN,CN-61,Hanzhong (Chenggu),yes
+HZH,ZUNP,Liping Airport,medium_airport,26.32217,109.1499,1620,CN,CN-52,Liping,yes
+HZU,HZU,Chengdu Huaizhou Airport,medium_airport,30.67734,104.5294,1453,CN,CN-51,Chengdu (Jintang),no
+INC,ZLIC,Yinchuan Hedong International Airport,large_airport,38.32276,106.39321,3743,CN,CN-64,Yinchuan,yes
+IQM,ZWCM,Qiemo Yudu Airport,medium_airport,38.23452,85.46546,,CN,CN-65,Qiemo,yes
+IQN,ZLQY,Qingyang Xifeng Airport,medium_airport,35.80264,107.5989,,CN,CN-62,Qingyang (Xifeng),yes
+JBK,ZWQT,Qitai Jiangbulake Airport,small_airport,44.16609,89.55014,,CN,CN-65,Qitai,yes
+JDE,CN-0253,Jiande Qiandaohu General Airport,medium_airport,29.3609,119.18083,249,CN,CN-33,Hangzhou,no
+JDZ,ZSJD,Jingdezhen Luojia Airport,medium_airport,29.3386,117.176,112,CN,CN-36,Jingdezhen,yes
+JGD,ZYJD,Daxing'anling Elunchun Airport,medium_airport,50.37139,124.1175,1205,CN,CN-23,Jiagedaqi,yes
+JGN,ZLJQ,Jiayuguan International Airport,large_airport,39.85905,98.33934,5112,CN,CN-62,Jiayuguan,yes
+JGS,ZSGS,Jinggangshan Airport,medium_airport,26.8569,114.737,281,CN,CN-36,Ji'an,yes
+JHG,ZPJH,Xishuangbanna Gasa International Airport,large_airport,21.97465,100.76222,1815,CN,CN-53,Jinghong (Gasa),yes
+JIC,ZLJC,Jinchang Jinchuan Airport,medium_airport,38.54222,102.34833,4740,CN,CN-62,Jinchang,yes
+JIL,ZYJL,Jilin Ertaizi Airport,small_airport,44.00265,126.39524,,CN,CN-22,Jilin,no
+JIQ,ZUQJ,Qianjiang Wulingshan Airport,medium_airport,29.51333,108.83111,2075,CN,CN-50,Qianjiang,yes
+JIU,ZSJJ,Jiujiang Lushan Airport,small_airport,29.47694,115.80111,,CN,CN-36,Jiujiang,yes
+JJN,ZSQZ,Quanzhou Jinjiang International Airport,large_airport,24.79585,118.5886,39,CN,CN-35,Quanzhou,yes
+JMJ,ZPJM,Lancang Jingmai Airport,medium_airport,22.41773,99.78401,,CN,CN-53,Pu'er (Lancang),yes
+JMU,ZYJM,Jiamusi Songjiang International Airport,medium_airport,46.84279,130.46426,262,CN,CN-23,Jiamusi,yes
+JNG,ZSJG,Jining Da'an Airport,medium_airport,35.64736,116.74327,171,CN,CN-37,Jining,yes
+JNH,ZSJX,Jiaxing Nanhu Airport,medium_airport,30.69806,120.66306,15,CN,CN-33,"Xiuzhou, Hangzhou",yes
+JNZ,ZYJZ,Jinzhou Bay Airport,medium_airport,40.93603,121.27711,,CN,CN-21,Jinzhou (Linghai),yes
+JRJ,ZSRJ,Ganzhou Ruijin Airport,small_airport,25.96024,116.07702,750,CN,CN-36,Ganzhou,no
+JSJ,ZYJS,Jiansanjiang Shidi Airport,medium_airport,47.10825,132.65792,,CN,CN-23,Jiansanjiang,yes
+JUH,ZSJH,Chizhou Jiuhuashan Airport,small_airport,30.7403,117.6856,60,CN,CN-34,Chizhou,yes
+JUZ,ZSJU,Quzhou Airport,medium_airport,28.96613,118.89879,213,CN,CN-33,Quzhou (Kezheng),yes
+JXA,ZYJX,Jixi Xingkaihu Airport,medium_airport,45.293,131.193,760,CN,CN-23,Jixi,yes
+JZH,ZUJZ,Jiuzhai Huanglong Airport,medium_airport,32.85333,103.68222,11327,CN,CN-51,Ngawa (Songpan),yes
+KCA,ZWKC,Kuqa Qiuci Airport,small_airport,41.67786,82.87292,3524,CN,CN-65,Kuqa,yes
+KGT,ZUKD,Kangding Airport,medium_airport,30.14246,101.73872,14042,CN,CN-51,Garzê (Kangding),yes
+KHG,ZWSH,Kashgar Laining International Airport,large_airport,39.54227,76.02023,4529,CN,CN-65,Kashgar,yes
+KHN,ZSCN,Nanchang Changbei International Airport,large_airport,28.86482,115.90271,143,CN,CN-36,Nanchang,yes
+KJH,ZUKJ,Kaili Huangping Airport,medium_airport,26.972,107.988,3115,CN,CN-52,Kaili  (Huangping),yes
+KJI,ZWKN,Burqin Kanas Airport,medium_airport,48.2223,86.9959,3921,CN,CN-65,Burqin,yes
+KMG,ZPPP,Kunming Changshui International Airport,large_airport,25.11031,102.93674,6903,CN,CN-53,Kunming,yes
+KOW,ZSGZ,Ganzhou Huangjin Airport,small_airport,25.85333,114.77889,387,CN,CN-36,Ganzhou,yes
+KRL,ZWKL,Korla Licheng Airport,medium_airport,41.61498,86.14082,3041,CN,CN-65,Korla,yes
+KRY,ZWKM,Karamay Airport,small_airport,45.46655,84.9527,,CN,CN-65,Karamay,yes
+KWE,ZUGY,Guiyang Longdongbao International Airport,large_airport,26.54181,106.80402,3736,CN,CN-52,Guiyang (Nanming),yes
+KWL,ZGKL,Guilin Liangjiang International Airport,large_airport,25.21983,110.03955,570,CN,CN-45,Guilin (Lingui),yes
+LCS,CN-0384,Longchuan Guangsong Airport,small_airport,24.26652,97.9048,3297,CN,CN-53,Dehong (Longchuan),no
+LCT,CN-0177,Shijiazhuang Luancheng Airport,small_airport,37.91305,114.59166,197,CN,CN-13,Shijiazhuang,no
+LCX,ZSLO,Liancheng Guanzhishan Airport,medium_airport,25.67592,116.74591,1225,CN,CN-35,Longyan (Liancheng),yes
+LDS,ZYLD,Yichun Lindu Airport,medium_airport,47.75206,129.01913,791,CN,CN-23,Yichun,yes
+LFH,CN-0385,Lanping Fenghua General Airport,small_airport,26.64518,99.54419,8276,CN,CN-53,Lanping Bai,no
+LFQ,ZBLF,Linfen Yaodu Airport,medium_airport,36.13263,111.64124,1483,CN,CN-14,Linfen (Yaodu),yes
+LGZ,ZUSH,Shannan Longzi Airport,small_airport,28.42242,92.34808,12959,CN,CN-54,Shannan,yes
+LHK,ZHGH,Guangzhou MR Air Base / Guanghua Airport,medium_airport,32.38866,111.69425,,CN,CN-42,Xiangyang (Laohekou),no
+LHW,ZLLL,Lanzhou Zhongchuan International Airport,large_airport,36.5152,103.62,6388,CN,CN-62,Lanzhou (Yongdeng),yes
+LIA,ZULP,Liangping Airport,small_airport,30.6794,107.786,,CN,CN-50,Liangping,no
+LIJ,ZSLI,Lishui Airport,small_airport,28.3727,119.839,,CN,CN-33,Lishui (Liandu),no
+LJG,ZPLJ,Lijiang Sanyi International Airport,large_airport,26.67748,100.24494,7359,CN,CN-53,Lijiang,yes
+LLB,ZULB,Libo Airport,small_airport,25.4525,107.96167,,CN,CN-52,Qiannan (Libo),yes
+LLF,ZGLG,Yongzhou Lingling Airport,medium_airport,26.33866,111.61004,340,CN,CN-43,Yongzhou,yes
+LLV,ZBLL,Lüliang Dawu Airport,medium_airport,37.68333,111.14278,,CN,CN-61,Lüliang,yes
+LNJ,ZPLC,Lincang Boshang Airport,medium_airport,23.7381,100.025,6230,CN,CN-53,Lincang,yes
+LNL,ZLLN,Longnan Chengzhou Airport,medium_airport,33.78992,105.79001,3707,CN,CN-62,Longnan (Cheng),yes
+LPF,ZUPS,Liupanshui Yuezhao Airport,medium_airport,26.60942,104.979,,CN,CN-52,Liupanshui (Zhongshan),yes
+LSG,CN-0249,Leshan Airport,medium_airport,29.43863,103.74922,1189,CN,CN-51,Leshan (Wutongqiao),yes
+LUM,ZPMS,Dehong Mangshi International Airport,medium_airport,24.4011,98.5317,2890,CN,CN-53,Dehong (Mangshi),yes
+LXA,ZULS,Lhasa Gonggar International Airport,large_airport,29.298,90.91195,11713,CN,CN-54,Shannan (Gonggar),yes
+LYA,ZHLY,Luoyang Beijiao Airport,large_airport,34.7411,112.388,840,CN,CN-41,Luoyang (Laocheng),yes
+LYG,ZSLG,Lianyungang Huaguoshan International Airport,large_airport,34.41406,119.17899,,CN,CN-32,Lianyungang,yes
+LYI,ZSLY,Linyi Qiyang Airport,medium_airport,35.05292,118.41183,177,CN,CN-37,Linyi (Hedong),yes
+LZG,ZULA,Langzhong Gucheng Airport,medium_airport,31.50191,106.03442,1444,CN,CN-51,Nanchong (Langzhong),yes
+LZH,ZGZH,Liuzhou Bailian Airport / Bailian Air Base,medium_airport,24.2075,109.391,295,CN,CN-45,Liuzhou (Liujiang),yes
+LZO,ZULZ,Luzhou Yunlong Airport,medium_airport,29.03036,105.46841,1067,CN,CN-51,Luzhou (Yunlong),yes
+LZY,ZUNZ,Nyingchi Mainling Airport,medium_airport,29.3033,94.3353,9675,CN,CN-54,Nyingchi (Mainling),yes
+MDG,ZYMD,Mudanjiang Hailang International Airport,medium_airport,44.52517,129.56863,883,CN,CN-23,Mudanjiang,yes
+MIG,ZUMY,Mianyang Nanjiao Airport,medium_airport,31.4281,104.741,7874,CN,CN-51,Mianyang (Fucheng),yes
+MXZ,ZGMX,Meizhou Meixian Changgangji International Airport,small_airport,24.26343,116.09786,312,CN,CN-44,Meizhou (Meixian),yes
+NAO,ZUNC,Nanchong Gaoping Airport,small_airport,30.7981,106.16415,1145,CN,CN-51,Nanchong (Gaoping),yes
+NAY,ZBNY,Beijing Nanyuan Airport,small_airport,39.78216,116.3863,96,CN,CN-11,Beijing,no
+NBS,ZYBS,Changbaishan Airport,medium_airport,42.06694,127.60222,2874,CN,CN-22,Baishan,yes
+NDG,ZYQQ,Qiqihar Sanjiazi Airport,large_airport,47.22997,123.91418,477,CN,CN-23,Qiqihar,yes
+NGB,ZSNB,Ningbo Lishe International Airport,large_airport,29.8267,121.462,13,CN,CN-33,Ningbo,yes
+NGQ,ZUAL,Ngari Gunsa Airport,medium_airport,32.09794,80.05397,14022,CN,CN-54,Shiquanhe,yes
+NJJ,NJJ,Nenjiang Melgen Airport,small_airport,49.23637,125.33705,800,CN,CN-23,Heihe,no
+NKG,ZSNJ,Nanjing Lukou International Airport,large_airport,31.73503,118.86595,49,CN,CN-32,Nanjing,yes
+NLH,ZPNL,Ninglang Luguhu Airport,medium_airport,27.5403,100.7593,10804,CN,CN-53,Ninglang,yes
+NLT,ZWNL,Xinyuan Nalati Airport,medium_airport,43.4318,83.3786,3050,CN,CN-65,Xinyuan,yes
+NNG,ZGNN,Nanning Wuxu International Airport,large_airport,22.59807,108.18192,421,CN,CN-45,Nanning (Jiangnan),yes
+NNY,ZHNY,Nanyang Jiangying Airport,small_airport,32.9827,112.61747,840,CN,CN-41,Nanyang (Wancheng),yes
+NTG,ZSNT,Nantong Xingdong International Airport,medium_airport,32.07357,120.98008,16,CN,CN-32,Nantong (Tongzhou),yes
+NZH,ZBMZ,Manzhouli Xijiao Airport,medium_airport,49.56667,117.33,2231,CN,CN-15,Manzhouli,yes
+NZL,ZBZL,Zhalantun Genghis Khan Airport,medium_airport,47.86594,122.76866,928,CN,CN-15,Zhalantun,yes
+OHE,ZYMH,Mohe Gulian Airport,medium_airport,52.91687,122.42276,1836,CN,CN-23,Mohe,yes
+OTO,CN-0427,Otog Banner Wulan Airport,small_airport,39.03139,107.98889,4423,CN,CN-15,Wulan,no
+OTQ,CN-0416,Otog Front Banner Oljoq Airport,small_airport,38.1712,107.3905,,CN,CN-15,Otog Front Banner,no
+PEK,ZBAA,Beijing Capital International Airport,large_airport,40.07735,116.5967,116,CN,CN-11,Beijing,yes
+PFA,CN-0193,Harbin Pingfang Airport,small_airport,45.59886,126.65808,,CN,CN-23,Harbin,no
+PKX,ZBAD,Beijing Daxing International Airport,large_airport,39.50129,116.41397,98,CN,CN-11,Beijing,yes
+PNJ,CN-0217,Penglai Shahekou Airport,small_airport,37.80473,120.80954,20,CN,CN-37,Yantai,no
+PVG,ZSPD,Shanghai Pudong International Airport,large_airport,31.1434,121.805,13,CN,CN-31,Shanghai (Pudong),yes
+PZI,ZUZH,Panzhihua Bao'anying Airport,medium_airport,26.54,101.79852,1620,CN,CN-51,Panzhihua (Renhe),yes
+QSZ,ZWSC,Shache Airport,medium_airport,38.24542,77.05615,4232,CN,CN-65,Shache,yes
+RHT,ZBAR,Alxa Right Banner Badanjilin Airport,small_airport,39.225,101.546,4659,CN,CN-15,Badanjilin,yes
+RIZ,ZSRZ,Rizhao Shanzihe Airport,medium_airport,35.40503,119.3244,121,CN,CN-37,Rizhao (Donggang),yes
+RKZ,ZURK,Xigaze Peace Airport / Shigatse Air Base,large_airport,29.35088,89.29916,12408,CN,CN-54,Xigazê (Samzhubzê),yes
+RLK,ZBYZ,Bayannur Tianjitai Airport,medium_airport,40.92636,107.74093,3400,CN,CN-15,Bayannur,yes
+RQA,ZWRQ,Ruoqiang Loulan Airport,medium_airport,38.97472,88.00833,2916,CN,CN-65,Ruoqiang Town,yes
+RUG,ZSRG,Rugao Air Base,medium_airport,32.25834,120.50113,,CN,CN-32,Rugao (Nantong),no
+SHA,ZSSS,Shanghai Hongqiao International Airport,large_airport,31.1981,121.33426,10,CN,CN-31,Shanghai (Minhang),yes
+SHE,ZYTX,Shenyang Taoxian International Airport,large_airport,41.6398,123.48367,198,CN,CN-21,Shenyang,yes
+SHF,ZWHZ,Shihezi Huayuan Airport,small_airport,44.2421,85.8905,1700,CN,CN-65,Shihezi,yes
+SHS,ZHJZ,Jingzhou Shashi Airport,medium_airport,30.29281,112.44854,95,CN,CN-42,Jingzhou (Shashi),yes
+SIA,ZLSN,Xi'an Xiguan Airport,medium_airport,34.3767,109.12,,CN,CN-61,Xi'an (Baqiao),no
+SJW,ZBSJ,Shijiazhuang Zhengding International Airport,large_airport,38.2807,114.697,233,CN,CN-13,Shijiazhuang,yes
+SQD,ZSSR,Shangrao Sanqingshan Airport,medium_airport,28.3797,117.9643,340,CN,CN-36,Shangrao (Hengfeng),yes
+SQJ,ZSSM,Sanming Shaxian Airport,medium_airport,26.4263,117.8336,830,CN,CN-35,Sanming (Sha),yes
+SWA,ZGOW,Jieyang Chaoshan International Airport,large_airport,23.552,116.5033,,CN,CN-44,Jieyang (Rongcheng),yes
+SXJ,ZWSS,Shanshan Airport,medium_airport,42.9117,90.2475,,CN,CN-65,Shanshan,no
+SYM,ZPSM,Pu'er Simao Airport,small_airport,22.7933,100.959,,CN,CN-53,Pu'er,yes
+SYX,ZJSY,Sanya Phoenix International Airport,large_airport,18.3029,109.412,92,CN,CN-46,Sanya (Tianya),yes
+SZH,ZBSG,Shuozhou Zirun Airport,medium_airport,39.27324,112.69155,,CN,CN-14,Shuozhou,yes
+SZV,ZSSZ,Suzhou Guangfu Airport,medium_airport,31.2631,120.401,,CN,CN-32,Suzhou,no
+SZX,ZGSZ,Shenzhen Bao'an International Airport,large_airport,22.63947,113.80326,13,CN,CN-44,Shenzhen,yes
+TAO,ZSQD,Qingdao Jiaodong International Airport,large_airport,36.36195,120.08817,30,CN,CN-37,Qingdao (Jiaozhou),yes
+TCG,ZWTC,Tacheng Qianquan Airport,small_airport,46.6725,83.3408,,CN,CN-65,Tacheng,yes
+TCZ,ZPTC,Tengchong Tuofeng Airport,medium_airport,24.93806,98.48583,6250,CN,CN-53,Baoshan (Tengchong),yes
+TEN,ZUTR,Tongren Fenghuang Airport,medium_airport,27.88333,109.30889,,CN,CN-52,Tongren (Daxing),yes
+TFU,ZUTF,Chengdu Tianfu International Airport,large_airport,30.31252,104.44128,1440,CN,CN-51,Chengdu (Jianyang),yes
+TGO,ZBTL,Tongliao Airport,medium_airport,43.5567,122.2,2395,CN,CN-15,Tongliao,yes
+THQ,ZLTS,Tianshui Maijishan Airport,medium_airport,34.5601,105.86034,3590,CN,CN-62,Tianshui (Maiji),yes
+TLQ,ZWTL,Turpan Jiaohe Airport,medium_airport,43.0308,89.0987,934,CN,CN-65,Turpan,yes
+TNA,ZSJN,Jinan Yaoqiang International Airport,large_airport,36.8572,117.216,76,CN,CN-37,Jinan (Licheng),yes
+TNH,ZYTN,Tonghua Sanyuanpu Airport,medium_airport,42.04843,125.73396,1347,CN,CN-22,Tonghua,yes
+TSN,ZBTJ,Tianjin Binhai International Airport,large_airport,39.1244,117.346,10,CN,CN-12,Tianjin,yes
+TVS,ZBSN,Tangshan Sannühe Airport,small_airport,39.7178,118.00262,50,CN,CN-13,Tangshan (Fengrun),yes
+TWC,ZWTS,Tumxuk Tangwangcheng Airport,small_airport,39.88666,79.23341,3566,CN,CN-65,Tumxuk,yes
+TXN,ZSTX,Huangshan Tunxi International Airport,large_airport,29.7333,118.256,,CN,CN-34,Huangshan,yes
+TYC,CN-0300,Taiyuan Yaocheng Airport,small_airport,37.50312,112.42413,,CN,CN-14,Taiyuan,no
+TYN,ZBYN,Taiyuan Wusu International Airport,large_airport,37.7469,112.628,2575,CN,CN-14,Taiyuan,yes
+UCB,ZBUC,Ulanqab Jining Airport,medium_airport,41.13027,113.10727,,CN,CN-15,Ulanqab,yes
+URC,ZWWW,Ürümqi Tianshan International Airport,large_airport,43.91358,87.47937,2125,CN,CN-65,Ürümqi,yes
+UYN,ZLYL,Yulin Yuyang Airport,medium_airport,38.35971,109.59093,3891,CN,CN-61,Yulin,yes
+WDS,ZHSY,Shiyan Wudangshan Airport,medium_airport,32.59289,110.9063,,CN,CN-42,Shiyan (Maojian),yes
+WEF,ZSWF,Weifang Nanyuan Airport,medium_airport,36.6467,119.119,,CN,CN-37,Weifang (Kuiwen),yes
+WEH,ZSWH,Weihai Dashuibo Airport,medium_airport,37.1871,122.229,145,CN,CN-37,Weihai,yes
+WGN,ZGSY,Shaoyang Wugang Airport,medium_airport,26.80612,110.64104,1444,CN,CN-43,Shaoyang (Wugang),yes
+WHA,ZSWA,Wuhu Xuanzhou Airport,medium_airport,31.1045,118.66687,80,CN,CN-34,Wuhu,yes
+WHN,CN-0178,Wuhan Hannan Municipal Airport,medium_airport,30.25521,114.0628,85,CN,CN-42,Wuhan (Hannan),no
+WHU,ZSWU,Wuhu Wanli Airport / Wuhu Air Base,small_airport,31.3906,118.409,34,CN,CN-34,Wuhu,no
+WMT,ZUMT,Zunyi Maotai Airport,medium_airport,27.96184,106.43542,4068,CN,CN-52,Zunyi,yes
+WNH,ZPWS,Wenshan Puzhehei Airport,small_airport,23.5583,104.3255,5217,CN,CN-53,Wenshan,yes
+WNZ,ZSWZ,Wenzhou Longwan International Airport,large_airport,27.91057,120.85346,13,CN,CN-33,Wenzhou (Longwan),yes
+WRH,CN-0329,Wuerhe Airport,small_airport,46.01761,85.65744,1134,CN,CN-65,Orku,no
+WSK,ZUWS,Chongqing Wushan Airport,small_airport,31.06896,109.70896,,CN,CN-50,Wushan,yes
+WUA,ZBUH,Wuhai Airport,medium_airport,39.7934,106.7993,3650,CN,CN-15,Wuhai,yes
+WUH,ZHHH,Wuhan Tianhe International Airport,large_airport,30.7748,114.21372,113,CN,CN-42,Wuhan (Huangpi),yes
+WUS,ZSWY,Nanping Wuyishan Airport,medium_airport,27.7019,118.001,614,CN,CN-35,Wuyishan,yes
+WUT,ZBXZ,Xinzhou Wutaishan Airport,small_airport,38.59746,112.96917,2527,CN,CN-14,Xinzhou,yes
+WUX,ZSWX,Sunan Shuofang International Airport,large_airport,31.49695,120.43038,24,CN,CN-32,Wuxi,yes
+WUZ,ZGWZ,Wuzhou Xijiang Airport,medium_airport,23.40316,111.09331,357,CN,CN-45,Tangbu,yes
+WXN,ZUWX,Wanzhou Wuqiao Airport,small_airport,30.8017,108.433,,CN,CN-50,Wanzhou,yes
+WZQ,WZQ,Urad Middle Banner Airport,small_airport,41.46029,108.53909,3996,CN,CN-15,Urad Middle Banner,no
+XAI,ZHXY,Xinyang Minggang Airport,medium_airport,32.54082,114.07914,312,CN,CN-41,Xinyang,yes
+XEN,ZYXC,Xingcheng Air Base,medium_airport,40.58033,120.70037,30,CN,CN-21,Huludao (Xingcheng),no
+XFN,ZHXF,Xiangyang Liuji Airport,medium_airport,32.15222,112.29167,234,CN,CN-42,Xiangyang (Xiangzhou),yes
+XIC,ZUXC,Xichang Qingshan Airport,medium_airport,27.9891,102.184,5112,CN,CN-51,Liangshan (Xichang),yes
+XIL,ZBXH,Xilinhot Airport,medium_airport,43.9156,115.964,,CN,CN-15,Xilinhot,yes
+XIN,ZGXN,Xingning Air Base,small_airport,24.1492,115.758,,CN,CN-44,Meizhou (Xingning),no
+XIY,ZLXY,Xi'an Xianyang International Airport,large_airport,34.44221,108.76238,1572,CN,CN-61,Xi'an,yes
+XMN,ZSAM,Xiamen Gaoqi International Airport,large_airport,24.54389,118.12745,59,CN,CN-35,Xiamen,yes
+XNN,ZLXN,Xining Caojiabao International Airport,large_airport,36.52775,102.04022,7119,CN,CN-63,Haidong (Huzhu Tu Autonomous County),yes
+XNT,ZBXT,Xingtai Dalian Airport,small_airport,36.8831,114.4293,280,CN,CN-13,Xingtai,no
+XRQ,XRQ,New Barag Right Banner Baogede Airport,small_airport,48.57558,116.93938,1798,CN,CN-15,New Barag Right Banner,no
+XUZ,ZSXZ,Xuzhou Guanyin International Airport,medium_airport,34.05906,117.55528,108,CN,CN-32,Xuzhou,yes
+YBP,ZUYB,Yibin Wuliangye Airport,medium_airport,28.85843,104.52616,1378,CN,CN-51,Yibin (Cuiping),yes
+YCU,ZBYC,Yuncheng Yanhu International Airport,large_airport,35.11782,111.03402,1242,CN,CN-61,Yuncheng (Yanhu),yes
+YEH,CN-0362,Yinchuan Yueyahu Airport,small_airport,38.5881,106.53979,3727,CN,CN-64,Yinchuan,no
+YGA,YGA,Yongchuan Da'an General Airport,small_airport,29.35667,106.01044,1131,CN,CN-50,Chongqing,no
+YHJ,CN-0423,Nanchang Yaohu Airport,small_airport,28.70097,116.10769,,CN,CN-36,Nanchang,no
+YIC,ZSYC,Yichun Mingyueshan Airport,medium_airport,27.8025,114.3062,430,CN,CN-36,Yichun,yes
+YIE,ZBES,Arxan Yi'ershi Airport,medium_airport,47.3106,119.9117,2925,CN,CN-15,Arxan,yes
+YIH,ZHYC,Yichang Sanxia Airport,medium_airport,30.55413,111.48256,673,CN,CN-42,Yichang (Xiaoting),yes
+YIN,ZWYN,Ili Yining International Airport,medium_airport,43.9558,81.3303,,CN,CN-65,Ili (Yining / Ghulja),yes
+YIW,ZSYW,Yiwu Airport,large_airport,29.3421,120.03116,262,CN,CN-33,Yiwu/Jinhua,yes
+YKH,ZYYK,Yingkou Lanqi Airport,medium_airport,40.54252,122.3586,,CN,CN-21,Yingkou (Laobian),yes
+YLX,ZGYL,Yulin Fumian Airport,medium_airport,22.43304,110.12,328,CN,CN-45,Yulin,yes
+YNJ,ZYYJ,Yanji Chaoyangchuan Airport,medium_airport,42.8828,129.451,624,CN,CN-22,Yanji,yes
+YNT,ZSYT,Yantai Penglai International Airport,large_airport,37.65972,120.97812,154,CN,CN-37,Yantai,yes
+YNZ,ZSYN,Yancheng Nanyang International Airport,large_airport,33.42832,120.20545,10,CN,CN-32,Yancheng (Tinghu),yes
+YSQ,ZYSQ,Songyuan Chaganhu Airport,medium_airport,44.93114,124.55212,459,CN,CN-22,Qian Gorlos Mongol Autonomous County,yes
+YTW,ZWYT,Yutian Wanfang Airport,small_airport,36.8085,81.7827,4731,CN,CN-65,Hotan (Yutian),yes
+YTY,ZSYA,Yangzhou Taizhou Airport,medium_airport,32.5634,119.7198,7,CN,CN-32,Yangzhou,yes
+YUA,ZPYM,Yuanmou Air Base,medium_airport,25.7375,101.882,3810,CN,CN-53,Chuxiong (Yuanmou),no
+YUS,ZLYS,Yushu Batang Airport,medium_airport,32.83639,97.03639,12816,CN,CN-63,Yushu (Batang),yes
+YYA,ZGYY,Yueyang Sanhe Airport,medium_airport,29.3117,113.28157,230,CN,CN-43,Yueyang (Yueyanglou),yes
+YZY,ZLZY,Zhangye Ganzhou Airport,medium_airport,38.8019,100.675,5280,CN,CN-62,Zhangye (Ganzhou),yes
+ZAT,ZPZT,Zhaotong Zhaoyang Airport,medium_airport,27.20584,103.69151,,CN,CN-53,Zhaotong,yes
+ZFL,ZWZS,Zhaosu Tianma Airport,small_airport,43.08848,81.22301,,CN,CN-65,Zhaosu,yes
+ZHA,ZGZJ,Zhanjiang Wuchuan International Airport,large_airport,21.48167,110.59028,,CN,CN-44,Zhanjiang,yes
+ZHY,ZLZW,Zhongwei Shapotou Airport,medium_airport,37.57312,105.15445,4088,CN,CN-64,Zhongwei (Shapotou),yes
+ZKL,CN-0051,Zigong Fengming Airport,small_airport,29.37648,104.62579,1133,CN,CN-51,Zigong (Gongjing),no
+ZQZ,ZBZJ,Zhangjiakou Ningyuan Airport,medium_airport,40.73866,114.9334,2347,CN,CN-13,Zhangjiakou,yes
+ZUH,ZGSD,Zhuhai Jinwan Airport,large_airport,22.0064,113.376,23,CN,CN-44,Zhuhai (Jinwan),yes
+ZYI,ZUZY,Zunyi Xinzhou Airport,medium_airport,27.81072,107.24719,2723,CN,CN-52,Zunyi,yes
+ZZH,ZSZF,Zaozhuang Yiyun Airport,small_airport,34.9074,117.408,629,CN,CN-37,Zaozhuang,yes

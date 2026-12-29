@@ -1,0 +1,87 @@
+﻿province,city,iata,icao,name_cn,named_international,category,foreign_pax_dests_2026,hkmotw_pax_dests_2026,total_intl_reg_pax_dests_2026,foreign_airlines_en_2026,has_intl_cargo,is_air_port,sample_foreign_dests,sample_hkmotw_dests,rename_note
+上海市,上海市/|},PVG,ZSPD,上海浦东国际机场,是,1A_真国际枢纽/干线(名带国际·外国客运≥10城),97,4,101,56,否,是,Abu Dhabi | Addis Ababa | Adelaide | Algiers | Almaty | Amsterdam | Athens | Auckland | Bahrain | Bangkok–Don Mueang | Bangkok–Suvarnabhumi | Barcelona,Hong Kong | Kaohsiung | Macau | Taipei–Taoyuan,
+广东省,广州市,CAN,ZGGG,广州白云国际机场,是,1A_真国际枢纽/干线(名带国际·外国客运≥10城),87,3,90,47,是,是,Abu Dhabi | Addis Ababa | Adelaide | Algiers | Almaty | Amsterdam | Astana | Auckland | Baghdad | Bahrain | Bangkok–Don Mueang | Bangkok–Suvarnabhumi,Hong Kong | Macau | Taipei–Taoyuan,
+北京市,北京市,PEK,ZBAA,北京首都国际机场,是,1A_真国际枢纽/干线(名带国际·外国客运≥10城),77,3,80,27,是,是,万象 | 东京 | 乌兰巴托 | 亚的斯亚贝巴 | 仰光 | 伊斯兰堡 | 伊斯坦布尔 | 伦敦 | 冈山 | 利雅得 | 华沙 | 华盛顿,台北 | 澳门 | 香港,
+北京市,北京市/|},PKX,ZBAD,北京大兴国际机场,是,1A_真国际枢纽/干线(名带国际·外国客运≥10城),50,2,52,26,否,是,Abu Dhabi | Almaty | Amsterdam | Bandar Seri Begawan | Bangkok–Don Mueang | Bangkok–Suvarnabhumi | Bishkek | Colombo–Bandaranaike | Dammam | Denpasar | Dhaka | Doha,Hong Kong | Macau,
+广东省,深圳市,SZX,ZGSZ,深圳宝安国际机场,是,1A_真国际枢纽/干线(名带国际·外国客运≥10城),46,3,49,14,是,是,Abu Dhabi | Auckland | Bandar Seri Begawan | Bangkok–Don Mueang | Bangkok–Suvarnabhumi | Barcelona | Batam | Brussels | Budapest | Cairo | Chiang Mai | Doha,Kaohsiung | Macau–Terminal Marítimo | Taipei–Taoyuan,
+陕西省,西安市/咸阳市,XIY,ZLXY,西安咸阳国际机场,是,1A_真国际枢纽/干线(名带国际·外国客运≥10城),33,2,35,13,是,是,Almaty | Astana | Bangkok–Don Mueang | Bangkok–Suvarnabhumi | Bishkek | Busan | Chiang Mai | Doha | Dubai–International | Hanoi | Ho Chi Minh City | Istanbul,澳门 | 香港,
+重庆市,重庆市,CKG,ZUCK,重庆江北国际机场,是,1A_真国际枢纽/干线(名带国际·外国客运≥10城),30,5,35,11,是,是,Almaty | Bangkok–Don Mueang | Bangkok–Suvarnabhumi | Brussels | Budapest | Colombo–Bandaranaike | Dubai–International | Ho Chi Minh City | Jakarta–Soekarno-Hatta | Jeju | Kathmandu | Krabi,Hong Kong | Kaohsiung | Macau | Taipei-Taoyuan | Taipei–Songshan,
+四川省,成都市,TFU,ZUTF,成都天府国际机场,是,1A_真国际枢纽/干线(名带国际·外国客运≥10城),30,1,31,9,是,是,Abu Dhabi | Athens | Auckland | Bangkok–Don Mueang | Bangkok–Suvarnabhumi | Bishkek | Brussels | Busan | Chiang Mai | Denpasar | Doha | Dubai–International,Hong Kong,
+浙江省,杭州市,HGH,ZSHC,杭州萧山国际机场,是,1A_真国际枢纽/干线(名带国际·外国客运≥10城),28,3,31,19,是,是,Abu Dhabi | Almaty | Auckland | Bandar Seri Begawan | Bangkok–Don Mueang | Bangkok–Suvarnabhumi | Busan | Cairo | Doha | Dubai–International | Hanoi | Ho Chi Minh City,Hong Kong | Macau | Taipei–Taoyuan,
+云南省,昆明市,KMG,ZPPP,昆明长水国际机场,是,1A_真国际枢纽/干线(名带国际·外国客运≥10城),28,1,29,7,否,是,Bangkok–Don Mueang | Bangkok–Suvarnabhumi | Chiang Mai | Colombo–Bandaranaike | Dhaka | Dubai–International | Hai Phong | Hanoi | Ho Chi Minh City | Johor Bahru | Kathmandu | Kolkata,Hong Kong,
+海南省,海口市,HAK,ZJHK,海口美兰国际机场,是,1A_真国际枢纽/干线(名带国际·外国客运≥10城),25,2,27,10,是,是,Almaty | Auckland | Bangkok–Suvarnabhumi | Dubai–International | Hanoi | Ho Chi Minh City | Jakarta–Soekarno-Hatta | Jeddah | Kota Kinabalu | Kuala Lumpur–International | Kuching | London–Heathrow,Hong Kong | Taipei–Taoyuan,
+福建省,厦门市,XMN,ZSAM,厦门高崎国际机场,是,1A_真国际枢纽/干线(名带国际·外国客运≥10城),23,4,27,0,否,是,东京 | 克拉克 | 吉隆坡 | 墨西哥城 | 多哈 | 大阪 | 巴厘 | 巴黎 | 帝力 | 悉尼 | 新加坡 | 新山,台北 | 澳门 | 香港 | 高雄,
+山东省,青岛市,TAO,ZSQD,青岛胶东国际机场,是,1A_真国际枢纽/干线(名带国际·外国客运≥10城),20,4,24,3,是,是,万象 | 东京 | 吉隆坡 | 名古屋 | 大邱 | 大阪 | 悉尼 | 新加坡 | 新山 | 曼谷 | 槟城 | 河内,台中 | 台北 | 澳门 | 香港,
+湖北省,武汉市,WUH,ZHHH,武汉天河国际机场,是,1A_真国际枢纽/干线(名带国际·外国客运≥10城),18,6,24,6,是,是,Bangkok–Don Mueang | Bangkok–Suvarnabhumi | Dubai–International | Hanoi | Ho Chi Minh City | Jakarta–Soekarno-Hatta | Kuala Lumpur–International | London–Heathrow | Moscow–Sheremetyevo | Nagoya–Centrair | Phnom Penh | Phuket,Hong Kong | Kaohsiung | Macau | Tainan | Taipei–Songshan | Taipei–Taoyuan,
+海南省,三亚市,SYX,ZJSY,三亚凤凰国际机场,是,1A_真国际枢纽/干线(名带国际·外国客运≥10城),17,1,18,14,是,是,Almaty | Astana | Bangkok–Suvarnabhumi | Blagoveshchensk | Chita | Frankfurt | Irkutsk | Kazan | Khabarovsk | Kuala Lumpur | Novosibirsk | Phnom Penh,Hong Kong,
+江苏省,南京市,NKG,ZSNJ,南京禄口国际机场,是,1A_真国际枢纽/干线(名带国际·外国客运≥10城),15,5,20,3,是,是,吉隆坡 | 大阪 | 巴黎 | 悉尼 | 新加坡 | 新山 | 普吉 | 曼谷 | 河内 | 济州 | 胡志明 | 釜山,台中 | 台北 | 澳门 | 香港 | 高雄,
+新疆维吾尔自治区,乌鲁木齐市,URC,ZWWW,乌鲁木齐天山国际机场,是,1A_真国际枢纽/干线(名带国际·外国客运≥10城),14,1,15,10,是,是,Almaty | Aqtau | Astana | Bangkok–Suvarnabhumi | Bishkek | Dushanbe | Kabul | Khujand | Minsk | Moscow–Sheremetyevo | Novosibirsk | Tashkent,Hong Kong,2025正式更名天山国际机场(原名地窝堡)
+辽宁省,沈阳市,SHE,ZYTX,沈阳桃仙国际机场,是,1A_真国际枢纽/干线(名带国际·外国客运≥10城),13,2,15,8,是,是,Busan | Dubai–International | Frankfurt | Hanoi | Jeju | Moscow–Sheremetyevo | Nha Trang | Osaka–Kansai | Pyongyang | Seoul–Incheon | Siem Reap | Singapore,Hong Kong | Taipei–Taoyuan,
+福建省,福州市,FOC,ZSFZ,福州长乐国际机场,是,1A_真国际枢纽/干线(名带国际·外国客运≥10城),12,3,15,3,否,是,Dili | Hanoi | Ho Chi Minh City | Kuala Lumpur–International | Manado | Manila | New York–JFK | Phnom Penh | Singapore | Surabaya | Tokyo–Narita | Vientiane,Macau | Taipei–Songshan | Taipei–Taoyuan,
+河南省,郑州市,CGO,ZHCC,郑州新郑国际机场,是,1A_真国际枢纽/干线(名带国际·外国客运≥10城),12,2,14,7,是,是,Bangkok–Don Mueang | Bangkok–Suvarnabhumi | Hanoi | Jeju | Kuala Lumpur–International | London–Gatwick | Luxembourg | Milan–Malpensa | Phnom Penh | Phuket | Seoul–Incheon | Sydney,Macau | Taipei–Taoyuan,
+湖南省,长沙市,CSX,ZGHA,长沙黄花国际机场,是,1A_真国际枢纽/干线(名带国际·外国客运≥10城),12,2,14,9,是,是,Addis Ababa | Bangkok-Suvarnabhumi | Bangkok–Don Mueang | Kathmandu | Kuala Lumpur–International | London–Heathrow | Manila | Nagoya–Centrair | Nairobi–Jomo Kenyatta | Phnom Penh | Singapore | Vientiane,Hong Kong | Macau,
+天津市,天津市/|},TSN,ZBTJ,天津滨海国际机场,是,1A_真国际枢纽/干线(名带国际·外国客运≥10城),12,1,13,6,是,是,Bangkok–Don Mueang | Jeju | Khabarovsk | London–Heathrow | Nagoya–Centrair | Phuket | Seoul–Incheon | Singapore | Sydney–Kingsford Smith | Tokyo–Haneda | Tokyo–Narita | Ulaanbaatar,Hong Kong,
+黑龙江省,哈尔滨市,HRB,ZYHB,哈尔滨太平国际机场,是,1A_真国际枢纽/干线(名带国际·外国客运≥10城),12,1,13,8,是,是,Bangkok–Don Mueang | Blagoveshchensk | Irkutsk | Khabarovsk | Kuala Lumpur–International | Petropavlovsk-Kamchatsky | Seoul–Incheon | Singapore | Tokyo–Narita | Ulaanbaatar | Vladivostok | Yakutsk,Hong Kong,
+湖南省,张家界市,DYG,ZGDY,张家界荷花国际机场,是,1A_真国际枢纽/干线(名带国际·外国客运≥10城),11,1,12,2,是,是,务安 | 吉隆坡 | 大邱 | 大阪 | 新加坡 | 新山 | 曼谷 | 清州 | 胡志明 | 釜山 | 首尔,香港,
+贵州省,贵阳市,KWE,ZUGY,贵阳龙洞堡国际机场,是,1A_真国际枢纽/干线(名带国际·外国客运≥10城),10,2,12,6,否,是,Bangkok–Suvarnabhumi | Jakarta–Soekarno-Hatta | Kuala Lumpur–International | Kuching | Milan–Malpensa | Nha Trang | Paris–Charles de Gaulle | Seoul–Incheon | Siem Reap | Singapore,Macau | Taipei–Taoyuan,
+山东省,济南市,TNA,ZSJN,济南遥墙国际机场,是,1B_区域常态国际机场(名带国际·外国客运3-9城),8,1,9,1,是,是,Bangkok–Suvarnabhumi | Hanoi | Ho Chi Minh City | Osaka–Kansai | Seoul–Incheon | Singapore | Sydney | Vientiane,Hong Kong,
+江苏省,无锡市/苏州市,WUX,ZSWX,苏南硕放国际机场,是,1B_区域常态国际机场(名带国际·外国客运3-9城),7,2,9,2,是,是,吉隆坡 | 大阪 | 新加坡 | 济州 | 芽庄 | 西哈努克 | 首尔,Hong Kong | Macau,对外挂牌苏南硕放国际机场(许可证登记无锡硕放机场)
+浙江省,温州市,WNZ,ZSWZ,温州龙湾国际机场,是,1B_区域常态国际机场(名带国际·外国客运3-9城),7,2,9,2,是,是,Bangkok-Suvarnabhumi | Jeju | Madrid | Phu Quoc | Rome–Fiumicino | Seoul–Incheon | Vientiane,澳门 | 香港,
+广西壮族自治区,南宁市,NNG,ZGNN,南宁吴圩国际机场,是,1B_区域常态国际机场(名带国际·外国客运3-9城),7,1,8,4,是,是,Bangkok–Suvarnabhumi | Hai Phong | Jakarta–Soekarno-Hatta | Kuala Lumpur–International | Manila | Phnom Penh | Yangon,Macau,
+辽宁省,大连市,DLC,ZYTL,大连周水子国际机场,是,1B_区域常态国际机场(名带国际·外国客运3-9城),6,1,7,0,是,是,东京 | 哈巴罗夫斯克 | 大阪 | 新加坡 | 符拉迪沃斯托克 | 首尔,香港,
+山东省,烟台市,YNT,ZSYT,烟台蓬莱国际机场,是,1B_区域常态国际机场(名带国际·外国客运3-9城),5,1,6,2,是,是,东京 | 大阪 | 釜山 | 静冈 | 首尔,台北,
+广西壮族自治区,桂林市,KWL,ZGKL,桂林两江国际机场,是,1B_区域常态国际机场(名带国际·外国客运3-9城),5,1,6,4,否,是,吉隆坡 | 大邱 | 赤塔 | 釜山 | 首尔,香港,
+云南省,丽江市,LJG,ZPLJ,丽江三义国际机场,是,1B_区域常态国际机场(名带国际·外国客运3-9城),5,1,6,2,否,是,Bangkok–Suvarnabhumi | Hai Phong | Hanoi | Ho Chi Minh City | Singapore,Hong Kong,
+甘肃省,兰州市,LHW,ZLLL,兰州中川国际机场,是,1B_区域常态国际机场(名带国际·外国客运3-9城),5,1,6,1,否,是,Bangkok–Don Mueang | Bangkok–Suvarnabhumi | Kuala Lumpur–International | Nagoya–Centrair | Vientiane,{{em|Charter:}} Hong Kong,
+内蒙古自治区,鄂尔多斯市,DSN,ZBDS,鄂尔多斯伊金霍洛国际机场,是,1B_区域常态国际机场(名带国际·外国客运3-9城),4,1,5,1,否,是,乌兰巴托 | 吉隆坡 | 清州 | 首尔,Hong Kong,
+福建省,泉州市,JJN,ZSQZ,泉州晋江国际机场,是,1B_区域常态国际机场(名带国际·外国客运3-9城),4,1,5,0,是,是,万象 | 吉隆坡 | 宿务 | 马尼拉,Macau,
+湖北省,恩施市,ENH,ZHES,恩施许家坪国际机场,是,1B_区域常态国际机场(名带国际·外国客运3-9城),4,1,5,2,否,是,新山 | 河内 | 胡志明 | 首尔,Hong Kong,2025.03民航局批复更名
+广东省,揭阳市/潮州市/汕头市,SWA,ZGOW,揭阳潮汕国际机场,是,1B_区域常态国际机场(名带国际·外国客运3-9城),4,0,4,1,否,是,万象 | 吉隆坡 | 新加坡 | 曼谷,,
+浙江省,宁波市,NGB,ZSNB,宁波栎社国际机场,是,1B_区域常态国际机场(名带国际·外国客运3-9城),3,3,6,4,是,是,Ho Chi Minh City | Tokyo–Narita | Vientiane,Hong Kong | Kaohsiung | Taipei–Taoyuan,
+山西省,太原市,TYN,ZBYN,太原武宿国际机场,是,1B_区域常态国际机场(名带国际·外国客运3-9城),3,2,5,0,否,是,Bangkok–Suvarnabhumi | Kuala Lumpur-International | Yangon,Hong Kong | Macau,
+安徽省,合肥市,HFE,ZSOF,合肥新桥国际机场,是,1B_区域常态国际机场(名带国际·外国客运3-9城),3,2,5,1,是,是,新加坡 | 曼谷 | 首尔,澳门 | 香港,
+河北省,石家庄市,SJW,ZBSJ,石家庄正定国际机场,是,1B_区域常态国际机场(名带国际·外国客运3-9城),3,1,4,0,是,是,大邱 | 济州 | 首尔,Hong Kong,
+山西省,大同市,DAT,ZBDT,大同云冈国际机场,是,1B_区域常态国际机场(名带国际·外国客运3-9城),3,1,4,3,否,是,乌兰巴托 | 曼谷 | 清州,Hong Kong,2024.01民航局批复更名
+湖北省,宜昌市,YIH,ZHYC,宜昌三峡国际机场,是,1B_区域常态国际机场(名带国际·外国客运3-9城),3,1,4,2,否,是,Kuala Lumpur–International | Kuching | Vladivostok,Hong Kong,
+西藏自治区,拉萨市,LXA,ZULS,拉萨贡嘎国际机场,是,1B_区域常态国际机场(名带国际·外国客运3-9城),3,1,4,2,否,是,Kathmandu | Pokhara–International | Singapore,Hong Kong,已获批拉萨贡嘎国际机场
+内蒙古自治区,满洲里市,NZH,ZBMZ,满洲里西郊国际机场,是,1B_区域常态国际机场(名带国际·外国客运3-9城),3,0,3,2,否,是,Irkutsk | Krasnoyarsk | Ulaanbaatar,,
+吉林省,延吉市,YNJ,ZYYJ,延吉朝阳川国际机场,是,1B_区域常态国际机场(名带国际·外国客运3-9城),3,0,3,4,否,是,Busan | Cheongju | Seoul–Incheon,,
+上海市,上海市,SHA,ZSSS,上海虹桥国际机场,是,1C_微弱独苗维系型(名带国际·仅1-2个外国客运点),2,3,5,8,否,是,Seoul–Gimpo | Tokyo–Haneda,Hong Kong | Macau | Taipei–Songshan,
+山西省,运城市,YCU,ZBYC,运城盐湖国际机场,是,1C_微弱独苗维系型(名带国际·仅1-2个外国客运点),2,1,3,0,否,是,Bangkok–Suvarnabhumi | Nagoya–Centrair,香港,2024.04民航局批复更名
+内蒙古自治区,呼伦贝尔市,HLD,ZBLA,呼伦贝尔海拉尔国际机场,是,1C_微弱独苗维系型(名带国际·仅1-2个外国客运点),2,1,3,0,否,是,乌兰巴托 | 赤塔,香港,
+吉林省,长春市,CGQ,ZYCC,长春龙嘉国际机场,是,1C_微弱独苗维系型(名带国际·仅1-2个外国客运点),2,1,3,1,否,是,Kuala Lumpur–International | Vladivostok,Hong Kong,
+宁夏回族自治区,银川市,INC,ZLIC,银川河东国际机场,是,1C_微弱独苗维系型(名带国际·仅1-2个外国客运点),2,1,3,0,否,是,Dubai–International | Kuala Lumpur–International,Hong Kong,
+黑龙江省,佳木斯市,JMU,ZYJM,佳木斯松江国际机场,是,1C_微弱独苗维系型(名带国际·仅1-2个外国客运点),2,0,2,0,否,是,济州 | 首尔,,
+江苏省,扬州市/泰州市,YTY,ZSYA,扬州泰州国际机场,是,1C_微弱独苗维系型(名带国际·仅1-2个外国客运点),2,0,2,0,否,是,Kuala Lumpur–International | Seoul–Incheon,,
+山东省,威海市,WEH,ZSWH,威海大水泊国际机场,是,1C_微弱独苗维系型(名带国际·仅1-2个外国客运点),2,0,2,2,是,是,Khabarovsk | Seoul–Incheon,,已获批更名威海大水泊国际机场
+云南省,景洪市,JHG,ZPJH,西双版纳嘎洒国际机场,是,1C_微弱独苗维系型(名带国际·仅1-2个外国客运点),2,0,2,0,否,是,万象 | 清迈,,
+江苏省,常州市,CZX,ZSCG,常州奔牛国际机场,是,1C_微弱独苗维系型(名带国际·仅1-2个外国客运点),1,1,2,2,否,是,Vientiane,Hong Kong,
+内蒙古自治区,呼和浩特市,HET,ZBHH,呼和浩特白塔/盛乐国际机场,是,1C_微弱独苗维系型(名带国际·仅1-2个外国客运点),1,0,1,0,否,是,乌兰巴托,,白塔现役运营乌兰巴托(国航/蒙古航)/香港(大湾区航)，盛乐4F新机场转场衔接中
+黑龙江省,牡丹江市,MDG,ZYMD,牡丹江海浪国际机场,是,1C_微弱独苗维系型(名带国际·仅1-2个外国客运点),1,0,1,0,否,是,首尔,,
+江苏省,盐城市,YNZ,ZSYN,盐城南洋国际机场,是,1C_微弱独苗维系型(名带国际·仅1-2个外国客运点),1,0,1,1,是,是,Seoul–Incheon,,
+安徽省,黄山市,TXN,ZSTX,黄山屯溪国际机场,是,1C_微弱独苗维系型(名带国际·仅1-2个外国客运点),1,0,1,1,否,是,Kuala Lumpur–International,,
+江西省,南昌市,KHN,ZSCN,南昌昌北国际机场,是,1C_微弱独苗维系型(名带国际·仅1-2个外国客运点),1,0,1,1,否,是,Bangkok–Don Mueang,,
+山东省,临沂市,LYI,ZSLY,临沂启阳国际机场,是,1C_微弱独苗维系型(名带国际·仅1-2个外国客运点),1,0,1,0,否,是,曼谷,,2023.12民航局批复更名
+海南省,琼海市,BAR,ZJQH,琼海博鳌国际机场,是,1C_微弱独苗维系型(名带国际·仅1-2个外国客运点),1,0,1,0,否,是,Kuala Lumpur-International,,2024.04民航局批复更名
+云南省,芒市,LUM,ZPMS,德宏芒市国际机场,是,1C_微弱独苗维系型(名带国际·仅1-2个外国客运点),1,0,1,0,否,是,曼德勒,,
+甘肃省,敦煌市,DNH,ZLDH,敦煌莫高国际机场,是,1C_微弱独苗维系型(名带国际·仅1-2个外国客运点),1,0,1,1,否,是,Kuala Lumpur–International,,
+新疆维吾尔自治区,喀什市,KHG,ZWSH,喀什徕宁国际机场,是,1C_微弱独苗维系型(名带国际·仅1-2个外国客运点),1,0,1,0,否,是,Islamabad,,2023.08民航局批复更名
+新疆维吾尔自治区,伊宁市,YIN,ZWYN,伊犁伊宁国际机场,是,1C_微弱独苗维系型(名带国际·仅1-2个外国客运点),1,0,1,0,否,是,Almaty,,2024.06民航局批复更名
+江苏省,徐州市,XUZ,ZSXZ,徐州观音国际机场,是,1D_仅港澳台或纯国际货运型(名带国际·无外国定期客班),0,1,1,1,否,是,,Hong Kong,
+江苏省,南通市,NTG,ZSNT,南通兴东国际机场,是,1D_仅港澳台或纯国际货运型(名带国际·无外国定期客班),0,1,1,1,否,是,,Hong Kong,
+四川省,成都市,CTU,ZUUU,成都双流国际机场,是,1D_仅港澳台或纯国际货运型(名带国际·无外国定期客班),0,1,1,0,是,是,,Hong Kong,
+江苏省,淮安市,HIA,ZSSH,淮安涟水国际机场,是,1D_仅港澳台或纯国际货运型(名带国际·无外国定期客班),0,0,0,0,是,是,,,
+湖北省,鄂州市,EHU,ZHEC,鄂州花湖国际机场,是,1D_仅港澳台或纯国际货运型(名带国际·无外国定期客班),0,0,0,0,是,是,,,2024.05获批更名国际机场(顺丰主基地·专业全货运口岸，通达法兰克福/列日/芝加哥等22+国际全货机航点，0国际客班)
+内蒙古自治区,包头市,BAV,ZBOW,包头东河国际机场,是,1E_有名无实空壳挂牌型(名带国际·2026零国际及港澳台定期客班!),0,0,0,0,否,是,,,
+内蒙古自治区,二连浩特市,ERL,ZBER,二连浩特赛乌素国际机场,是,1E_有名无实空壳挂牌型(名带国际·2026零国际及港澳台定期客班!),0,0,0,0,否,是,,,
+江苏省,连云港市,LYG,ZSLG,连云港花果山国际机场,是,1E_有名无实空壳挂牌型(名带国际·2026零国际及港澳台定期客班!),0,0,0,0,否,是,,,转场及口岸开放国际机场
+浙江省,舟山市,HSN,ZSZS,舟山普陀山国际机场,是,1E_有名无实空壳挂牌型(名带国际·2026零国际及港澳台定期客班!),0,0,0,0,否,是,,,2024.03民航局批复更名
+广东省,湛江市,ZHA,ZGZJ,湛江吴川国际机场,是,1E_有名无实空壳挂牌型(名带国际·2026零国际及港澳台定期客班!),0,0,0,0,否,是,,,迁建转场获批国际机场
+青海省,西宁市,XNN,ZLXN,西宁曹家堡国际机场,是,1E_有名无实空壳挂牌型(名带国际·2026零国际及港澳台定期客班!),0,0,0,0,否,是,,,
+云南省,大理市,DLU,ZPDL,大理凤仪机场,否,2A_无名有实口岸型(名不带国际·实际有国际/港澳台/外货航班!),3,1,4,0,否,是,吉隆坡 | 新加坡 | 曼谷,香港,
+河北省,秦皇岛市,BPE,ZBDH,秦皇岛北戴河机场,否,2A_无名有实口岸型(名不带国际·实际有国际/港澳台/外货航班!),3,0,3,1,否,否,Blagoveshchensk | Khabarovsk | Vladivostok,,
+福建省,武夷山市,WUS,ZSWY,武夷山机场,否,2A_无名有实口岸型(名不带国际·实际有国际/港澳台/外货航班!),1,0,1,0,否,是,首尔,,
+浙江省,义乌市,YIW,ZSYW,义乌机场,否,2A_无名有实口岸型(名不带国际·实际有国际/港澳台/外货航班!),0,1,1,1,是,是,,Hong Kong,
+湖北省,襄阳市,XFN,ZHXF,襄阳刘集机场,否,2A_无名有实口岸型(名不带国际·实际有国际/港澳台/外货航班!),0,1,1,0,否,是,,香港,
+浙江省,嘉兴市,JNH,ZSJX,嘉兴南湖机场,否,2A_无名有实口岸型(名不带国际·实际有国际/港澳台/外货航班!),0,0,0,0,是,否,,,
+湖南省,岳阳市,YYA,ZGYY,岳阳三荷机场,否,2A_无名有实口岸型(名不带国际·实际有国际/港澳台/外货航班!),0,0,0,0,是,否,,,

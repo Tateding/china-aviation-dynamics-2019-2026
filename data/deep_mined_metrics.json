@@ -1,0 +1,1659 @@
+{
+  "airport_churn_28": [
+    {
+      "iata": "PVG",
+      "name_cn": "上海浦东",
+      "tier": "一线",
+      "intl_dests_2019": 123,
+      "intl_dests_2026": 108,
+      "retained_dests": 78,
+      "lost_dests": 45,
+      "added_dests": 30,
+      "survival_rate_pct": 63.4,
+      "turnover_rate_pct": 49.0,
+      "jaccard_similarity": 0.51,
+      "foreign_airlines_2019": 62,
+      "foreign_airlines_2026": 56,
+      "intl_pairs_2019": 246,
+      "intl_pairs_2026": 217,
+      "widebody_intl_pairs_2019": 116,
+      "widebody_intl_pairs_2026": 74
+    },
+    {
+      "iata": "CAN",
+      "name_cn": "广州白云",
+      "tier": "一线",
+      "intl_dests_2019": 91,
+      "intl_dests_2026": 97,
+      "retained_dests": 66,
+      "lost_dests": 25,
+      "added_dests": 31,
+      "survival_rate_pct": 72.5,
+      "turnover_rate_pct": 45.9,
+      "jaccard_similarity": 0.541,
+      "foreign_airlines_2019": 48,
+      "foreign_airlines_2026": 47,
+      "intl_pairs_2019": 150,
+      "intl_pairs_2026": 152,
+      "widebody_intl_pairs_2019": 54,
+      "widebody_intl_pairs_2026": 40
+    },
+    {
+      "iata": "PKX",
+      "name_cn": "北京大兴",
+      "tier": "一线",
+      "intl_dests_2019": 18,
+      "intl_dests_2026": 58,
+      "retained_dests": 10,
+      "lost_dests": 8,
+      "added_dests": 48,
+      "survival_rate_pct": 55.6,
+      "turnover_rate_pct": 84.8,
+      "jaccard_similarity": 0.152,
+      "foreign_airlines_2019": 5,
+      "foreign_airlines_2026": 27,
+      "intl_pairs_2019": 20,
+      "intl_pairs_2026": 82,
+      "widebody_intl_pairs_2019": 5,
+      "widebody_intl_pairs_2026": 17
+    },
+    {
+      "iata": "PEK",
+      "name_cn": "北京首都",
+      "tier": "一线",
+      "intl_dests_2019": 122,
+      "intl_dests_2026": 65,
+      "retained_dests": 50,
+      "lost_dests": 72,
+      "added_dests": 15,
+      "survival_rate_pct": 41.0,
+      "turnover_rate_pct": 63.5,
+      "jaccard_similarity": 0.365,
+      "foreign_airlines_2019": 53,
+      "foreign_airlines_2026": 27,
+      "intl_pairs_2019": 199,
+      "intl_pairs_2026": 77,
+      "widebody_intl_pairs_2019": 112,
+      "widebody_intl_pairs_2026": 34
+    },
+    {
+      "iata": "SZX",
+      "name_cn": "深圳宝安",
+      "tier": "一线",
+      "intl_dests_2019": 56,
+      "intl_dests_2026": 54,
+      "retained_dests": 33,
+      "lost_dests": 23,
+      "added_dests": 21,
+      "survival_rate_pct": 58.9,
+      "turnover_rate_pct": 57.1,
+      "jaccard_similarity": 0.429,
+      "foreign_airlines_2019": 15,
+      "foreign_airlines_2026": 14,
+      "intl_pairs_2019": 71,
+      "intl_pairs_2026": 75,
+      "widebody_intl_pairs_2019": 21,
+      "widebody_intl_pairs_2026": 21
+    },
+    {
+      "iata": "HGH",
+      "name_cn": "杭州萧山",
+      "tier": "二线",
+      "intl_dests_2019": 42,
+      "intl_dests_2026": 35,
+      "retained_dests": 21,
+      "lost_dests": 21,
+      "added_dests": 14,
+      "survival_rate_pct": 50.0,
+      "turnover_rate_pct": 62.5,
+      "jaccard_similarity": 0.375,
+      "foreign_airlines_2019": 26,
+      "foreign_airlines_2026": 19,
+      "intl_pairs_2019": 77,
+      "intl_pairs_2026": 57,
+      "widebody_intl_pairs_2019": 21,
+      "widebody_intl_pairs_2026": 12
+    },
+    {
+      "iata": "CKG",
+      "name_cn": "重庆江北",
+      "tier": "二线",
+      "intl_dests_2019": 45,
+      "intl_dests_2026": 40,
+      "retained_dests": 23,
+      "lost_dests": 22,
+      "added_dests": 17,
+      "survival_rate_pct": 51.1,
+      "turnover_rate_pct": 62.9,
+      "jaccard_similarity": 0.371,
+      "foreign_airlines_2019": 16,
+      "foreign_airlines_2026": 11,
+      "intl_pairs_2019": 56,
+      "intl_pairs_2026": 55,
+      "widebody_intl_pairs_2019": 17,
+      "widebody_intl_pairs_2026": 11
+    },
+    {
+      "iata": "KMG",
+      "name_cn": "昆明长水",
+      "tier": "二线",
+      "intl_dests_2019": 46,
+      "intl_dests_2026": 39,
+      "retained_dests": 23,
+      "lost_dests": 23,
+      "added_dests": 16,
+      "survival_rate_pct": 50.0,
+      "turnover_rate_pct": 62.9,
+      "jaccard_similarity": 0.371,
+      "foreign_airlines_2019": 8,
+      "foreign_airlines_2026": 7,
+      "intl_pairs_2019": 69,
+      "intl_pairs_2026": 51,
+      "widebody_intl_pairs_2019": 6,
+      "widebody_intl_pairs_2026": 1
+    },
+    {
+      "iata": "XIY",
+      "name_cn": "西安咸阳",
+      "tier": "二线",
+      "intl_dests_2019": 53,
+      "intl_dests_2026": 40,
+      "retained_dests": 21,
+      "lost_dests": 32,
+      "added_dests": 19,
+      "survival_rate_pct": 39.6,
+      "turnover_rate_pct": 70.8,
+      "jaccard_similarity": 0.292,
+      "foreign_airlines_2019": 23,
+      "foreign_airlines_2026": 13,
+      "intl_pairs_2019": 75,
+      "intl_pairs_2026": 47,
+      "widebody_intl_pairs_2019": 17,
+      "widebody_intl_pairs_2026": 10
+    },
+    {
+      "iata": "TFU",
+      "name_cn": "成都天府",
+      "tier": "二线",
+      "intl_dests_2019": 0,
+      "intl_dests_2026": 39,
+      "retained_dests": 0,
+      "lost_dests": 0,
+      "added_dests": 39,
+      "survival_rate_pct": 0.0,
+      "turnover_rate_pct": 100.0,
+      "jaccard_similarity": 0.0,
+      "foreign_airlines_2019": 0,
+      "foreign_airlines_2026": 10,
+      "intl_pairs_2019": 0,
+      "intl_pairs_2026": 40,
+      "widebody_intl_pairs_2019": 0,
+      "widebody_intl_pairs_2026": 13
+    },
+    {
+      "iata": "WUH",
+      "name_cn": "武汉天河",
+      "tier": "二线",
+      "intl_dests_2019": 36,
+      "intl_dests_2026": 28,
+      "retained_dests": 18,
+      "lost_dests": 18,
+      "added_dests": 10,
+      "survival_rate_pct": 50.0,
+      "turnover_rate_pct": 60.9,
+      "jaccard_similarity": 0.391,
+      "foreign_airlines_2019": 21,
+      "foreign_airlines_2026": 6,
+      "intl_pairs_2019": 52,
+      "intl_pairs_2026": 36,
+      "widebody_intl_pairs_2019": 12,
+      "widebody_intl_pairs_2026": 5
+    },
+    {
+      "iata": "SHA",
+      "name_cn": "上海虹桥",
+      "tier": "一线",
+      "intl_dests_2019": 6,
+      "intl_dests_2026": 9,
+      "retained_dests": 6,
+      "lost_dests": 0,
+      "added_dests": 3,
+      "survival_rate_pct": 100.0,
+      "turnover_rate_pct": 33.3,
+      "jaccard_similarity": 0.667,
+      "foreign_airlines_2019": 9,
+      "foreign_airlines_2026": 8,
+      "intl_pairs_2019": 23,
+      "intl_pairs_2026": 23,
+      "widebody_intl_pairs_2019": 17,
+      "widebody_intl_pairs_2026": 0
+    },
+    {
+      "iata": "CSX",
+      "name_cn": "长沙黄花",
+      "tier": "二线",
+      "intl_dests_2019": 38,
+      "intl_dests_2026": 17,
+      "retained_dests": 11,
+      "lost_dests": 27,
+      "added_dests": 6,
+      "survival_rate_pct": 28.9,
+      "turnover_rate_pct": 75.0,
+      "jaccard_similarity": 0.25,
+      "foreign_airlines_2019": 18,
+      "foreign_airlines_2026": 10,
+      "intl_pairs_2019": 55,
+      "intl_pairs_2026": 22,
+      "widebody_intl_pairs_2019": 11,
+      "widebody_intl_pairs_2026": 3
+    },
+    {
+      "iata": "URC",
+      "name_cn": "乌鲁木齐",
+      "tier": "二线",
+      "intl_dests_2019": 18,
+      "intl_dests_2026": 20,
+      "retained_dests": 6,
+      "lost_dests": 12,
+      "added_dests": 14,
+      "survival_rate_pct": 33.3,
+      "turnover_rate_pct": 81.2,
+      "jaccard_similarity": 0.188,
+      "foreign_airlines_2019": 7,
+      "foreign_airlines_2026": 10,
+      "intl_pairs_2019": 18,
+      "intl_pairs_2026": 22,
+      "widebody_intl_pairs_2019": 3,
+      "widebody_intl_pairs_2026": 1
+    },
+    {
+      "iata": "CGO",
+      "name_cn": "郑州新郑",
+      "tier": "二线",
+      "intl_dests_2019": 20,
+      "intl_dests_2026": 18,
+      "retained_dests": 8,
+      "lost_dests": 12,
+      "added_dests": 10,
+      "survival_rate_pct": 40.0,
+      "turnover_rate_pct": 73.3,
+      "jaccard_similarity": 0.267,
+      "foreign_airlines_2019": 17,
+      "foreign_airlines_2026": 7,
+      "intl_pairs_2019": 33,
+      "intl_pairs_2026": 21,
+      "widebody_intl_pairs_2019": 4,
+      "widebody_intl_pairs_2026": 3
+    },
+    {
+      "iata": "XMN",
+      "name_cn": "厦门高崎",
+      "tier": "二线",
+      "intl_dests_2019": 30,
+      "intl_dests_2026": 17,
+      "retained_dests": 11,
+      "lost_dests": 19,
+      "added_dests": 6,
+      "survival_rate_pct": 36.7,
+      "turnover_rate_pct": 69.4,
+      "jaccard_similarity": 0.306,
+      "foreign_airlines_2019": 15,
+      "foreign_airlines_2026": 9,
+      "intl_pairs_2019": 47,
+      "intl_pairs_2026": 19,
+      "widebody_intl_pairs_2019": 15,
+      "widebody_intl_pairs_2026": 3
+    },
+    {
+      "iata": "HRB",
+      "name_cn": "哈尔滨太平",
+      "tier": "二线",
+      "intl_dests_2019": 17,
+      "intl_dests_2026": 16,
+      "retained_dests": 5,
+      "lost_dests": 12,
+      "added_dests": 11,
+      "survival_rate_pct": 29.4,
+      "turnover_rate_pct": 82.1,
+      "jaccard_similarity": 0.179,
+      "foreign_airlines_2019": 6,
+      "foreign_airlines_2026": 8,
+      "intl_pairs_2019": 18,
+      "intl_pairs_2026": 19,
+      "widebody_intl_pairs_2019": 2,
+      "widebody_intl_pairs_2026": 0
+    },
+    {
+      "iata": "TSN",
+      "name_cn": "天津滨海",
+      "tier": "二线",
+      "intl_dests_2019": 38,
+      "intl_dests_2026": 15,
+      "retained_dests": 11,
+      "lost_dests": 27,
+      "added_dests": 4,
+      "survival_rate_pct": 28.9,
+      "turnover_rate_pct": 73.8,
+      "jaccard_similarity": 0.262,
+      "foreign_airlines_2019": 18,
+      "foreign_airlines_2026": 6,
+      "intl_pairs_2019": 58,
+      "intl_pairs_2026": 18,
+      "widebody_intl_pairs_2019": 6,
+      "widebody_intl_pairs_2026": 2
+    },
+    {
+      "iata": "NKG",
+      "name_cn": "南京禄口",
+      "tier": "二线",
+      "intl_dests_2019": 35,
+      "intl_dests_2026": 15,
+      "retained_dests": 7,
+      "lost_dests": 28,
+      "added_dests": 8,
+      "survival_rate_pct": 20.0,
+      "turnover_rate_pct": 83.7,
+      "jaccard_similarity": 0.163,
+      "foreign_airlines_2019": 23,
+      "foreign_airlines_2026": 3,
+      "intl_pairs_2019": 47,
+      "intl_pairs_2026": 17,
+      "widebody_intl_pairs_2019": 8,
+      "widebody_intl_pairs_2026": 2
+    },
+    {
+      "iata": "TAO",
+      "name_cn": "青岛(流亭→胶东)",
+      "tier": "二线",
+      "intl_dests_2019": 27,
+      "intl_dests_2026": 13,
+      "retained_dests": 6,
+      "lost_dests": 21,
+      "added_dests": 7,
+      "survival_rate_pct": 22.2,
+      "turnover_rate_pct": 82.4,
+      "jaccard_similarity": 0.176,
+      "foreign_airlines_2019": 13,
+      "foreign_airlines_2026": 3,
+      "intl_pairs_2019": 41,
+      "intl_pairs_2026": 16,
+      "widebody_intl_pairs_2019": 21,
+      "widebody_intl_pairs_2026": 3
+    },
+    {
+      "iata": "WNZ",
+      "name_cn": "温州龙湾",
+      "tier": "三线/地级口岸",
+      "intl_dests_2019": 14,
+      "intl_dests_2026": 11,
+      "retained_dests": 4,
+      "lost_dests": 10,
+      "added_dests": 7,
+      "survival_rate_pct": 28.6,
+      "turnover_rate_pct": 81.0,
+      "jaccard_similarity": 0.19,
+      "foreign_airlines_2019": 8,
+      "foreign_airlines_2026": 2,
+      "intl_pairs_2019": 19,
+      "intl_pairs_2026": 11,
+      "widebody_intl_pairs_2019": 1,
+      "widebody_intl_pairs_2026": 2
+    },
+    {
+      "iata": "NGB",
+      "name_cn": "宁波栎社",
+      "tier": "三线/地级口岸",
+      "intl_dests_2019": 21,
+      "intl_dests_2026": 9,
+      "retained_dests": 4,
+      "lost_dests": 17,
+      "added_dests": 5,
+      "survival_rate_pct": 19.0,
+      "turnover_rate_pct": 84.6,
+      "jaccard_similarity": 0.154,
+      "foreign_airlines_2019": 13,
+      "foreign_airlines_2026": 4,
+      "intl_pairs_2019": 26,
+      "intl_pairs_2026": 11,
+      "widebody_intl_pairs_2019": 2,
+      "widebody_intl_pairs_2026": 0
+    },
+    {
+      "iata": "WUX",
+      "name_cn": "无锡硕放",
+      "tier": "三线/地级口岸",
+      "intl_dests_2019": 17,
+      "intl_dests_2026": 8,
+      "retained_dests": 5,
+      "lost_dests": 12,
+      "added_dests": 3,
+      "survival_rate_pct": 29.4,
+      "turnover_rate_pct": 75.0,
+      "jaccard_similarity": 0.25,
+      "foreign_airlines_2019": 8,
+      "foreign_airlines_2026": 2,
+      "intl_pairs_2019": 22,
+      "intl_pairs_2026": 8,
+      "widebody_intl_pairs_2019": 0,
+      "widebody_intl_pairs_2026": 0
+    },
+    {
+      "iata": "KWL",
+      "name_cn": "桂林两江",
+      "tier": "三线/旅游口岸",
+      "intl_dests_2019": 8,
+      "intl_dests_2026": 4,
+      "retained_dests": 2,
+      "lost_dests": 6,
+      "added_dests": 2,
+      "survival_rate_pct": 25.0,
+      "turnover_rate_pct": 80.0,
+      "jaccard_similarity": 0.2,
+      "foreign_airlines_2019": 5,
+      "foreign_airlines_2026": 4,
+      "intl_pairs_2019": 9,
+      "intl_pairs_2026": 6,
+      "widebody_intl_pairs_2019": 1,
+      "widebody_intl_pairs_2026": 0
+    },
+    {
+      "iata": "HFE",
+      "name_cn": "合肥新桥",
+      "tier": "三线/省会次级",
+      "intl_dests_2019": 18,
+      "intl_dests_2026": 3,
+      "retained_dests": 1,
+      "lost_dests": 17,
+      "added_dests": 2,
+      "survival_rate_pct": 5.6,
+      "turnover_rate_pct": 95.0,
+      "jaccard_similarity": 0.05,
+      "foreign_airlines_2019": 9,
+      "foreign_airlines_2026": 1,
+      "intl_pairs_2019": 19,
+      "intl_pairs_2026": 4,
+      "widebody_intl_pairs_2019": 1,
+      "widebody_intl_pairs_2026": 0
+    },
+    {
+      "iata": "CTU",
+      "name_cn": "成都双流",
+      "tier": "二线",
+      "intl_dests_2019": 74,
+      "intl_dests_2026": 3,
+      "retained_dests": 1,
+      "lost_dests": 73,
+      "added_dests": 2,
+      "survival_rate_pct": 1.4,
+      "turnover_rate_pct": 98.7,
+      "jaccard_similarity": 0.013,
+      "foreign_airlines_2019": 33,
+      "foreign_airlines_2026": 0,
+      "intl_pairs_2019": 113,
+      "intl_pairs_2026": 3,
+      "widebody_intl_pairs_2019": 43,
+      "widebody_intl_pairs_2026": 0
+    },
+    {
+      "iata": "KHN",
+      "name_cn": "南昌昌北",
+      "tier": "三线/省会次级",
+      "intl_dests_2019": 18,
+      "intl_dests_2026": 3,
+      "retained_dests": 1,
+      "lost_dests": 17,
+      "added_dests": 2,
+      "survival_rate_pct": 5.6,
+      "turnover_rate_pct": 95.0,
+      "jaccard_similarity": 0.05,
+      "foreign_airlines_2019": 16,
+      "foreign_airlines_2026": 1,
+      "intl_pairs_2019": 22,
+      "intl_pairs_2026": 3,
+      "widebody_intl_pairs_2019": 3,
+      "widebody_intl_pairs_2026": 0
+    },
+    {
+      "iata": "YNT",
+      "name_cn": "烟台蓬莱",
+      "tier": "三线/地级口岸",
+      "intl_dests_2019": 9,
+      "intl_dests_2026": 3,
+      "retained_dests": 0,
+      "lost_dests": 9,
+      "added_dests": 3,
+      "survival_rate_pct": 0.0,
+      "turnover_rate_pct": 100.0,
+      "jaccard_similarity": 0.0,
+      "foreign_airlines_2019": 3,
+      "foreign_airlines_2026": 2,
+      "intl_pairs_2019": 13,
+      "intl_pairs_2026": 3,
+      "widebody_intl_pairs_2019": 0,
+      "widebody_intl_pairs_2026": 0
+    }
+  ],
+  "dual_city_intl": {
+    "上海(PVG+SHA)": {
+      "intl_dests_2019": 124,
+      "intl_dests_2026": 112,
+      "retained": 80,
+      "lost": 44,
+      "added": 32,
+      "foreign_airlines_2019": 62,
+      "foreign_airlines_2026": 56,
+      "pairs_2019": 269,
+      "pairs_2026": 240
+    },
+    "北京(PEK+PKX)": {
+      "intl_dests_2019": 128,
+      "intl_dests_2026": 101,
+      "retained": 69,
+      "lost": 59,
+      "added": 32,
+      "foreign_airlines_2019": 54,
+      "foreign_airlines_2026": 52,
+      "pairs_2019": 219,
+      "pairs_2026": 159
+    },
+    "广州(CAN)": {
+      "intl_dests_2019": 91,
+      "intl_dests_2026": 97,
+      "retained": 66,
+      "lost": 25,
+      "added": 31,
+      "foreign_airlines_2019": 48,
+      "foreign_airlines_2026": 47,
+      "pairs_2019": 150,
+      "pairs_2026": 152
+    },
+    "深圳(SZX)": {
+      "intl_dests_2019": 56,
+      "intl_dests_2026": 54,
+      "retained": 33,
+      "lost": 23,
+      "added": 21,
+      "foreign_airlines_2019": 15,
+      "foreign_airlines_2026": 14,
+      "pairs_2019": 71,
+      "pairs_2026": 75
+    },
+    "成都(CTU+TFU)": {
+      "intl_dests_2019": 74,
+      "intl_dests_2026": 41,
+      "retained": 22,
+      "lost": 52,
+      "added": 19,
+      "foreign_airlines_2019": 33,
+      "foreign_airlines_2026": 10,
+      "pairs_2019": 113,
+      "pairs_2026": 43
+    }
+  },
+  "concentration_gini_cr": {
+    "total_pax_25_cities": {
+      "gini_2019": 0.3621,
+      "gini_2026": 0.3848,
+      "cr4_2019_pct": 37.99,
+      "cr4_2026_pct": 40.77,
+      "cr8_2019_pct": 58.7,
+      "cr8_2026_pct": 60.88
+    },
+    "intl_airline_dest_pairs_25_cities": {
+      "gini_2019": 0.4594,
+      "gini_2026": 0.5685,
+      "cr4_2019_pct": 47.0,
+      "cr4_2026_pct": 56.14,
+      "cr8_2019_pct": 65.27,
+      "cr8_2026_pct": 74.98
+    },
+    "foreign_airline_presence_25_cities": {
+      "gini_2019": 0.386,
+      "gini_2026": 0.5501,
+      "cr4_2019_pct": 40.62,
+      "cr4_2026_pct": 56.68
+    },
+    "widebody_intl_routes_25_cities": {
+      "gini_2019": 0.6742,
+      "gini_2026": 0.7343,
+      "cr4_2019_pct": 66.86,
+      "cr4_2026_pct": 72.37
+    }
+  },
+  "airline_archetypes_intl": {
+    "俄罗斯/中亚/东欧/周边陆权外航": {
+      "pairs_2019": 54,
+      "pairs_2026": 53,
+      "tier1_19": 35,
+      "tier1_26": 34,
+      "non_tier1_19": 19,
+      "non_tier1_26": 19,
+      "pct_chg": -1.9,
+      "non_tier1_pct_chg": 0.0
+    },
+    "中东/非洲/土耳其外航": {
+      "pairs_2019": 32,
+      "pairs_2026": 41,
+      "tier1_19": 26,
+      "tier1_26": 33,
+      "non_tier1_19": 6,
+      "non_tier1_26": 8,
+      "pct_chg": 28.1,
+      "non_tier1_pct_chg": 33.3
+    },
+    "欧美澳传统全服务外航": {
+      "pairs_2019": 58,
+      "pairs_2026": 22,
+      "tier1_19": 47,
+      "tier1_26": 22,
+      "non_tier1_19": 11,
+      "non_tier1_26": 0,
+      "pct_chg": -62.1,
+      "non_tier1_pct_chg": -100.0
+    },
+    "内地三大航系(国/东/南/上/厦)": {
+      "pairs_2019": 546,
+      "pairs_2026": 421,
+      "tier1_19": 295,
+      "tier1_26": 265,
+      "non_tier1_19": 251,
+      "non_tier1_26": 156,
+      "pct_chg": -22.9,
+      "non_tier1_pct_chg": -37.8
+    },
+    "亚洲传统全服务外航(大韩/韩亚/全日空/日航/新航/泰航等)": {
+      "pairs_2019": 246,
+      "pairs_2026": 99,
+      "tier1_19": 107,
+      "tier1_26": 68,
+      "non_tier1_19": 139,
+      "non_tier1_26": 31,
+      "pct_chg": -59.8,
+      "non_tier1_pct_chg": -77.7
+    },
+    "港澳台地区航司": {
+      "pairs_2019": 101,
+      "pairs_2026": 50,
+      "tier1_19": 30,
+      "tier1_26": 26,
+      "non_tier1_19": 71,
+      "non_tier1_26": 24,
+      "pct_chg": -50.5,
+      "non_tier1_pct_chg": -66.2
+    },
+    "亚洲低成本与新兴外航(LCC/区域)": {
+      "pairs_2019": 177,
+      "pairs_2026": 119,
+      "tier1_19": 48,
+      "tier1_26": 51,
+      "non_tier1_19": 129,
+      "non_tier1_26": 68,
+      "pct_chg": -32.8,
+      "non_tier1_pct_chg": -47.3
+    },
+    "内地民营与低成本(春秋/吉祥/长龙/九元等)": {
+      "pairs_2019": 189,
+      "pairs_2026": 149,
+      "tier1_19": 60,
+      "tier1_26": 63,
+      "non_tier1_19": 129,
+      "non_tier1_26": 86,
+      "pct_chg": -21.2,
+      "non_tier1_pct_chg": -33.3
+    },
+    "内地地方国资/海航系(海航/川航/山航/深航等)": {
+      "pairs_2019": 195,
+      "pairs_2026": 161,
+      "tier1_19": 61,
+      "tier1_26": 64,
+      "non_tier1_19": 134,
+      "non_tier1_26": 97,
+      "pct_chg": -17.4,
+      "non_tier1_pct_chg": -27.6
+    }
+  },
+  "top_growing_intl_airlines": [
+    {
+      "airline": "Grand China Air",
+      "p19": 0,
+      "p26": 13,
+      "delta": 13
+    },
+    {
+      "airline": "Batik Air Malaysia",
+      "p19": 0,
+      "p26": 12,
+      "delta": 12
+    },
+    {
+      "airline": "China Southern Airlines",
+      "p19": 100,
+      "p26": 112,
+      "delta": 12
+    },
+    {
+      "airline": "Cathay Pacific",
+      "p19": 2,
+      "p26": 13,
+      "delta": 11
+    },
+    {
+      "airline": "Kunming Airlines",
+      "p19": 0,
+      "p26": 10,
+      "delta": 10
+    },
+    {
+      "airline": "9 Air",
+      "p19": 4,
+      "p26": 13,
+      "delta": 9
+    },
+    {
+      "airline": "Shenzhen Airlines",
+      "p19": 18,
+      "p26": 26,
+      "delta": 8
+    },
+    {
+      "airline": "West Air",
+      "p19": 4,
+      "p26": 11,
+      "delta": 7
+    },
+    {
+      "airline": "Thai VietJet Air",
+      "p19": 0,
+      "p26": 6,
+      "delta": 6
+    },
+    {
+      "airline": "VietJet Air",
+      "p19": 2,
+      "p26": 8,
+      "delta": 6
+    },
+    {
+      "airline": "Spring Japan",
+      "p19": 0,
+      "p26": 5,
+      "delta": 5
+    },
+    {
+      "airline": "Air Cambodia",
+      "p19": 0,
+      "p26": 5,
+      "delta": 5
+    },
+    {
+      "airline": "Chongqing Airlines",
+      "p19": 0,
+      "p26": 5,
+      "delta": 5
+    },
+    {
+      "airline": "Egyptair",
+      "p19": 0,
+      "p26": 4,
+      "delta": 4
+    },
+    {
+      "airline": "Shandong Airlines",
+      "p19": 18,
+      "p26": 22,
+      "delta": 4
+    },
+    {
+      "airline": "Singapore Airlines",
+      "p19": 3,
+      "p26": 7,
+      "delta": 4
+    },
+    {
+      "airline": "TransNusa",
+      "p19": 0,
+      "p26": 4,
+      "delta": 4
+    },
+    {
+      "airline": "Thai Airways International",
+      "p19": 0,
+      "p26": 4,
+      "delta": 4
+    }
+  ],
+  "top_shrinking_intl_airlines": [
+    {
+      "airline": "Shanghai Airlines",
+      "p19": 69,
+      "p26": 8,
+      "delta": -61
+    },
+    {
+      "airline": "Air China",
+      "p19": 132,
+      "p26": 96,
+      "delta": -36
+    },
+    {
+      "airline": "Hainan Airlines",
+      "p19": 49,
+      "p26": 21,
+      "delta": -28
+    },
+    {
+      "airline": "Lucky Air",
+      "p19": 27,
+      "p26": 3,
+      "delta": -24
+    },
+    {
+      "airline": "China Eastern Airlines",
+      "p19": 205,
+      "p26": 183,
+      "delta": -22
+    },
+    {
+      "airline": "Lion Air",
+      "p19": 21,
+      "p26": 0,
+      "delta": -21
+    },
+    {
+      "airline": "Spring Airlines",
+      "p19": 56,
+      "p26": 35,
+      "delta": -21
+    },
+    {
+      "airline": "Asiana Airlines",
+      "p19": 19,
+      "p26": 0,
+      "delta": -19
+    },
+    {
+      "airline": "Vietnam Airlines",
+      "p19": 24,
+      "p26": 6,
+      "delta": -18
+    },
+    {
+      "airline": "XiamenAir",
+      "p19": 40,
+      "p26": 22,
+      "delta": -18
+    },
+    {
+      "airline": "Cathay Dragon (merged into Cathay Pacific)",
+      "p19": 17,
+      "p26": 0,
+      "delta": -17
+    },
+    {
+      "airline": "Thai Lion Air",
+      "p19": 28,
+      "p26": 11,
+      "delta": -17
+    },
+    {
+      "airline": "Lanmei Airlines",
+      "p19": 17,
+      "p26": 0,
+      "delta": -17
+    },
+    {
+      "airline": "Okay Airways",
+      "p19": 24,
+      "p26": 7,
+      "delta": -17
+    },
+    {
+      "airline": "Malindo Air",
+      "p19": 15,
+      "p26": 0,
+      "delta": -15
+    },
+    {
+      "airline": "Uni Air",
+      "p19": 15,
+      "p26": 1,
+      "delta": -14
+    },
+    {
+      "airline": "Fuzhou Airlines",
+      "p19": 15,
+      "p26": 1,
+      "delta": -14
+    },
+    {
+      "airline": "Cambodia Angkor Air",
+      "p19": 13,
+      "p26": 0,
+      "delta": -13
+    }
+  ],
+  "hk_macau_taiwan_split": {
+    "香港(Hong Kong)": {
+      "connected_sample_airports_2019": 23,
+      "connected_sample_airports_2026": 22,
+      "pairs_2019": 49,
+      "pairs_2026": 46,
+      "pairs_chg_pct": -6.1,
+      "lost_airports": [
+        "CGO",
+        "KHN",
+        "KWL",
+        "WNZ",
+        "YNT"
+      ]
+    },
+    "澳门(Macau)": {
+      "connected_sample_airports_2019": 20,
+      "connected_sample_airports_2026": 13,
+      "pairs_2019": 30,
+      "pairs_2026": 21,
+      "pairs_chg_pct": -30.0,
+      "lost_airports": [
+        "CTU",
+        "HFE",
+        "KMG",
+        "NGB",
+        "PEK",
+        "TAO",
+        "TSN",
+        "XIY",
+        "XMN"
+      ]
+    },
+    "台北(Taipei桃园+松山)": {
+      "connected_sample_airports_2019": 25,
+      "connected_sample_airports_2026": 10,
+      "pairs_2019": 78,
+      "pairs_2026": 29,
+      "pairs_chg_pct": -62.8,
+      "lost_airports": [
+        "CSX",
+        "CTU",
+        "HFE",
+        "HRB",
+        "KHN",
+        "KMG",
+        "KWL",
+        "NKG",
+        "TAO",
+        "TSN",
+        "WNZ",
+        "WUX",
+        "XIY",
+        "XMN",
+        "YNT"
+      ]
+    },
+    "高雄/台中/其他台湾航点": {
+      "connected_sample_airports_2019": 14,
+      "connected_sample_airports_2026": 6,
+      "pairs_2019": 25,
+      "pairs_2026": 10,
+      "pairs_chg_pct": -60.0,
+      "lost_airports": [
+        "CAN",
+        "CSX",
+        "HGH",
+        "KHN",
+        "KMG",
+        "PEK",
+        "TAO",
+        "WUX",
+        "XMN"
+      ]
+    }
+  },
+  "openflights_top20_equipment_codes": [
+    [
+      "320",
+      2442
+    ],
+    [
+      "738",
+      2311
+    ],
+    [
+      "737",
+      1440
+    ],
+    [
+      "319",
+      1036
+    ],
+    [
+      "321",
+      731
+    ],
+    [
+      "E90",
+      372
+    ],
+    [
+      "73G",
+      226
+    ],
+    [
+      "333",
+      168
+    ],
+    [
+      "733",
+      139
+    ],
+    [
+      "330",
+      127
+    ],
+    [
+      "332",
+      95
+    ],
+    [
+      "CR9",
+      78
+    ],
+    [
+      "ERJ",
+      78
+    ],
+    [
+      "CR2",
+      72
+    ],
+    [
+      "777",
+      58
+    ],
+    [
+      "763",
+      41
+    ],
+    [
+      "772",
+      38
+    ],
+    [
+      "752",
+      34
+    ],
+    [
+      "77W",
+      32
+    ],
+    [
+      "773",
+      32
+    ]
+  ],
+  "airport_boeing_vs_airbus_profile": {
+    "PVG": {
+      "Boeing_737": 115,
+      "Airbus_A320": 259,
+      "Widebody": 137,
+      "Regional": 33
+    },
+    "PEK": {
+      "Boeing_737": 286,
+      "Airbus_A320": 211,
+      "Widebody": 194,
+      "Regional": 46
+    },
+    "CAN": {
+      "Boeing_737": 170,
+      "Airbus_A320": 201,
+      "Widebody": 80,
+      "Regional": 37
+    },
+    "SZX": {
+      "Boeing_737": 122,
+      "Airbus_A320": 170,
+      "Widebody": 16,
+      "Regional": 9
+    },
+    "CTU": {
+      "Boeing_737": 69,
+      "Airbus_A320": 282,
+      "Widebody": 37,
+      "Regional": 11
+    },
+    "CKG": {
+      "Boeing_737": 139,
+      "Airbus_A320": 162,
+      "Widebody": 13,
+      "Regional": 23
+    },
+    "XIY": {
+      "Boeing_737": 123,
+      "Airbus_A320": 192,
+      "Widebody": 11,
+      "Regional": 32
+    },
+    "KMG": {
+      "Boeing_737": 233,
+      "Airbus_A320": 109,
+      "Widebody": 7,
+      "Regional": 4
+    },
+    "HGH": {
+      "Boeing_737": 108,
+      "Airbus_A320": 166,
+      "Widebody": 19,
+      "Regional": 23
+    },
+    "WUH": {
+      "Boeing_737": 133,
+      "Airbus_A320": 79,
+      "Widebody": 3,
+      "Regional": 12
+    },
+    "CSX": {
+      "Boeing_737": 92,
+      "Airbus_A320": 106,
+      "Widebody": 6,
+      "Regional": 16
+    },
+    "CGO": {
+      "Boeing_737": 112,
+      "Airbus_A320": 86,
+      "Widebody": 2,
+      "Regional": 18
+    },
+    "XMN": {
+      "Boeing_737": 169,
+      "Airbus_A320": 70,
+      "Widebody": 9,
+      "Regional": 17
+    },
+    "TAO": {
+      "Boeing_737": 114,
+      "Airbus_A320": 84,
+      "Widebody": 15,
+      "Regional": 15
+    },
+    "URC": {
+      "Boeing_737": 93,
+      "Airbus_A320": 62,
+      "Widebody": 6,
+      "Regional": 44
+    },
+    "HRB": {
+      "Boeing_737": 50,
+      "Airbus_A320": 89,
+      "Widebody": 1,
+      "Regional": 8
+    },
+    "NKG": {
+      "Boeing_737": 81,
+      "Airbus_A320": 99,
+      "Widebody": 16,
+      "Regional": 8
+    },
+    "TSN": {
+      "Boeing_737": 95,
+      "Airbus_A320": 41,
+      "Widebody": 3,
+      "Regional": 30
+    }
+  },
+  "foreign_to_chinese_substitutions_count": 89,
+  "foreign_to_chinese_substitutions_sample": [
+    {
+      "airport": "PVG",
+      "destination": "bangkok–suvarnabhumi",
+      "exited_foreign": [
+        "Thai Airways"
+      ],
+      "active_chinese_2026": [
+        "Air China",
+        "China Eastern Airlines",
+        "Juneyao Air",
+        "Spring Airlines"
+      ],
+      "newly_entered_chinese": []
+    },
+    {
+      "airport": "PVG",
+      "destination": "nagoya–centrair",
+      "exited_foreign": [
+        "All Nippon Airways",
+        "Japan Airlines"
+      ],
+      "active_chinese_2026": [
+        "China Eastern Airlines",
+        "Juneyao Air",
+        "Shandong Airlines"
+      ],
+      "newly_entered_chinese": [
+        "Juneyao Air",
+        "Shandong Airlines"
+      ]
+    },
+    {
+      "airport": "PVG",
+      "destination": "kota kinabalu",
+      "exited_foreign": [
+        "Malaysia Airlines"
+      ],
+      "active_chinese_2026": [
+        "Shandong Airlines"
+      ],
+      "newly_entered_chinese": [
+        "Shandong Airlines"
+      ]
+    },
+    {
+      "airport": "PVG",
+      "destination": "los angeles",
+      "exited_foreign": [
+        "American Airlines"
+      ],
+      "active_chinese_2026": [
+        "China Eastern Airlines"
+      ],
+      "newly_entered_chinese": []
+    },
+    {
+      "airport": "PVG",
+      "destination": "busan",
+      "exited_foreign": [
+        "Asiana Airlines"
+      ],
+      "active_chinese_2026": [
+        "China Eastern Airlines",
+        "Shandong Airlines",
+        "Spring Airlines"
+      ],
+      "newly_entered_chinese": [
+        "Shandong Airlines",
+        "Spring Airlines"
+      ]
+    },
+    {
+      "airport": "PVG",
+      "destination": "seoul–incheon",
+      "exited_foreign": [
+        "Asiana Airlines"
+      ],
+      "active_chinese_2026": [
+        "China Eastern Airlines",
+        "Spring Airlines"
+      ],
+      "newly_entered_chinese": [
+        "Spring Airlines"
+      ]
+    },
+    {
+      "airport": "PVG",
+      "destination": "london–heathrow",
+      "exited_foreign": [
+        "Virgin Atlantic"
+      ],
+      "active_chinese_2026": [
+        "China Eastern Airlines"
+      ],
+      "newly_entered_chinese": []
+    },
+    {
+      "airport": "PVG",
+      "destination": "phnom penh",
+      "exited_foreign": [
+        "Cambodia Angkor Air"
+      ],
+      "active_chinese_2026": [
+        "China Eastern Airlines",
+        "Spring Airlines"
+      ],
+      "newly_entered_chinese": []
+    },
+    {
+      "airport": "PVG",
+      "destination": "manila",
+      "exited_foreign": [
+        "Philippines AirAsia"
+      ],
+      "active_chinese_2026": [
+        "China Eastern Airlines"
+      ],
+      "newly_entered_chinese": []
+    },
+    {
+      "airport": "PVG",
+      "destination": "colombo–bandaranaike",
+      "exited_foreign": [
+        "SriLankan Airlines"
+      ],
+      "active_chinese_2026": [
+        "China Eastern Airlines"
+      ],
+      "newly_entered_chinese": []
+    },
+    {
+      "airport": "PVG",
+      "destination": "copenhagen",
+      "exited_foreign": [
+        "Scandinavian Airlines (SAS)"
+      ],
+      "active_chinese_2026": [
+        "China Eastern Airlines"
+      ],
+      "newly_entered_chinese": [
+        "China Eastern Airlines"
+      ]
+    },
+    {
+      "airport": "PVG",
+      "destination": "daegu",
+      "exited_foreign": [
+        "T'way Air"
+      ],
+      "active_chinese_2026": [
+        "China Eastern Airlines"
+      ],
+      "newly_entered_chinese": []
+    },
+    {
+      "airport": "PVG",
+      "destination": "denpasar",
+      "exited_foreign": [
+        "Garuda Indonesia",
+        "Lion Air",
+        "Sriwijaya Air"
+      ],
+      "active_chinese_2026": [
+        "China Eastern Airlines",
+        "Juneyao Air"
+      ],
+      "newly_entered_chinese": [
+        "Juneyao Air"
+      ]
+    },
+    {
+      "airport": "PVG",
+      "destination": "ho chi minh city",
+      "exited_foreign": [
+        "Vietnam Airlines"
+      ],
+      "active_chinese_2026": [
+        "China Eastern Airlines",
+        "China Southern Airlines",
+        "Spring Airlines"
+      ],
+      "newly_entered_chinese": [
+        "Spring Airlines"
+      ]
+    },
+    {
+      "airport": "PVG",
+      "destination": "jakarta",
+      "exited_foreign": [
+        "Sriwijaya Air"
+      ],
+      "active_chinese_2026": [
+        "China Eastern Airlines"
+      ],
+      "newly_entered_chinese": []
+    },
+    {
+      "airport": "PVG",
+      "destination": "madrid",
+      "exited_foreign": [
+        "Iberia"
+      ],
+      "active_chinese_2026": [
+        "China Eastern Airlines"
+      ],
+      "newly_entered_chinese": []
+    },
+    {
+      "airport": "PVG",
+      "destination": "phuket",
+      "exited_foreign": [
+        "Thai Lion Air"
+      ],
+      "active_chinese_2026": [
+        "China Eastern Airlines",
+        "Shandong Airlines"
+      ],
+      "newly_entered_chinese": [
+        "China Eastern Airlines",
+        "Shandong Airlines"
+      ]
+    },
+    {
+      "airport": "PVG",
+      "destination": "sydney",
+      "exited_foreign": [
+        "Qantas"
+      ],
+      "active_chinese_2026": [
+        "China Eastern Airlines",
+        "Juneyao Air"
+      ],
+      "newly_entered_chinese": [
+        "Juneyao Air"
+      ]
+    },
+    {
+      "airport": "PVG",
+      "destination": "zurich",
+      "exited_foreign": [
+        "Swiss International Air Lines"
+      ],
+      "active_chinese_2026": [
+        "China Eastern Airlines"
+      ],
+      "newly_entered_chinese": [
+        "China Eastern Airlines"
+      ]
+    },
+    {
+      "airport": "SHA",
+      "destination": "seoul–gimpo",
+      "exited_foreign": [
+        "Asiana Airlines"
+      ],
+      "active_chinese_2026": [
+        "China Eastern Airlines",
+        "Shanghai Airlines"
+      ],
+      "newly_entered_chinese": []
+    },
+    {
+      "airport": "PEK",
+      "destination": "vladivostok",
+      "exited_foreign": [
+        "Aeroflot",
+        "S7 Airlines",
+        "Ural Airlines"
+      ],
+      "active_chinese_2026": [
+        "Air China"
+      ],
+      "newly_entered_chinese": [
+        "Air China"
+      ]
+    },
+    {
+      "airport": "PEK",
+      "destination": "almaty",
+      "exited_foreign": [
+        "Air Astana"
+      ],
+      "active_chinese_2026": [
+        "Air China"
+      ],
+      "newly_entered_chinese": [
+        "Air China"
+      ]
+    },
+    {
+      "airport": "PEK",
+      "destination": "toronto–pearson",
+      "exited_foreign": [
+        "Air Canada"
+      ],
+      "active_chinese_2026": [
+        "Air China",
+        "Grand China Air"
+      ],
+      "newly_entered_chinese": [
+        "Air China",
+        "Grand China Air"
+      ]
+    },
+    {
+      "airport": "PEK",
+      "destination": "abu dhabi",
+      "exited_foreign": [
+        "Etihad Airways"
+      ],
+      "active_chinese_2026": [
+        "Air China"
+      ],
+      "newly_entered_chinese": [
+        "Air China"
+      ]
+    },
+    {
+      "airport": "PEK",
+      "destination": "bangkok–suvarnabhumi",
+      "exited_foreign": [
+        "Thai Airways"
+      ],
+      "active_chinese_2026": [
+        "Air China"
+      ],
+      "newly_entered_chinese": []
+    },
+    {
+      "airport": "PEK",
+      "destination": "cairo",
+      "exited_foreign": [
+        "EgyptAir"
+      ],
+      "active_chinese_2026": [
+        "Air China"
+      ],
+      "newly_entered_chinese": [
+        "Air China"
+      ]
+    },
+    {
+      "airport": "PEK",
+      "destination": "copenhagen",
+      "exited_foreign": [
+        "Scandinavian Airlines (SAS)"
+      ],
+      "active_chinese_2026": [
+        "Air China"
+      ],
+      "newly_entered_chinese": []
+    },
+    {
+      "airport": "PEK",
+      "destination": "irkutsk",
+      "exited_foreign": [
+        "S7 Airlines",
+        "Ural Airlines"
+      ],
+      "active_chinese_2026": [
+        "Air China"
+      ],
+      "newly_entered_chinese": [
+        "Air China"
+      ]
+    },
+    {
+      "airport": "PEK",
+      "destination": "phuket",
+      "exited_foreign": [
+        "Thai Airways"
+      ],
+      "active_chinese_2026": [
+        "Air China"
+      ],
+      "newly_entered_chinese": []
+    },
+    {
+      "airport": "PEK",
+      "destination": "sydney",
+      "exited_foreign": [
+        "Qantas"
+      ],
+      "active_chinese_2026": [
+        "Air China"
+      ],
+      "newly_entered_chinese": []
+    },
+    {
+      "airport": "PEK",
+      "destination": "tashkent",
+      "exited_foreign": [
+        "Uzbekistan Airways"
+      ],
+      "active_chinese_2026": [
+        "Air China"
+      ],
+      "newly_entered_chinese": [
+        "Air China"
+      ]
+    },
+    {
+      "airport": "PEK",
+      "destination": "washington–dulles",
+      "exited_foreign": [
+        "United Airlines"
+      ],
+      "active_chinese_2026": [
+        "Air China"
+      ],
+      "newly_entered_chinese": []
+    },
+    {
+      "airport": "PEK",
+      "destination": "seattle/tacoma",
+      "exited_foreign": [
+        "Delta Air Lines"
+      ],
+      "active_chinese_2026": [
+        "Grand China Air"
+      ],
+      "newly_entered_chinese": [
+        "Grand China Air"
+      ]
+    },
+    {
+      "airport": "PEK",
+      "destination": "tel aviv",
+      "exited_foreign": [
+        "El Al"
+      ],
+      "active_chinese_2026": [
+        "Grand China Air"
+      ],
+      "newly_entered_chinese": [
+        "Grand China Air"
+      ]
+    },
+    {
+      "airport": "PKX",
+      "destination": "moscow–sheremetyevo",
+      "exited_foreign": [
+        "Aeroflot"
+      ],
+      "active_chinese_2026": [
+        "China Eastern Airlines",
+        "China Southern Airlines"
+      ],
+      "newly_entered_chinese": [
+        "China Eastern Airlines",
+        "China Southern Airlines"
+      ]
+    }
+  ]
+}

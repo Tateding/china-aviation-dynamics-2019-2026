@@ -1,0 +1,142 @@
+[
+  {
+    "cc": "CN",
+    "country_cn": "中国内地",
+    "total_airports_in_db": 265,
+    "intl_active_airports": 72,
+    "intl_airport_ratio_pct": 27.2,
+    "avg_intl_dests_per_intl_ap": 12.9,
+    "top3_hubs": [
+      "PVG(102)",
+      "CAN(87)",
+      "PEK(86)"
+    ],
+    "top3_intl_share_pct": 29.7
+  },
+  {
+    "cc": "US",
+    "country_cn": "美国",
+    "total_airports_in_db": 632,
+    "intl_active_airports": 80,
+    "intl_airport_ratio_pct": 12.7,
+    "avg_intl_dests_per_intl_ap": 20.9,
+    "top3_hubs": [
+      "JFK(120)",
+      "EWR(117)",
+      "MIA(110)"
+    ],
+    "top3_intl_share_pct": 20.8
+  },
+  {
+    "cc": "GB",
+    "country_cn": "英国",
+    "total_airports_in_db": 50,
+    "intl_active_airports": 30,
+    "intl_airport_ratio_pct": 60.0,
+    "avg_intl_dests_per_intl_ap": 64.5,
+    "top3_hubs": [
+      "LHR(214)",
+      "LGW(206)",
+      "MAN(198)"
+    ],
+    "top3_intl_share_pct": 31.9
+  },
+  {
+    "cc": "DE",
+    "country_cn": "德国",
+    "total_airports_in_db": 33,
+    "intl_active_airports": 27,
+    "intl_airport_ratio_pct": 81.8,
+    "avg_intl_dests_per_intl_ap": 59.6,
+    "top3_hubs": [
+      "FRA(275)",
+      "MUC(214)",
+      "DUS(169)"
+    ],
+    "top3_intl_share_pct": 40.9
+  },
+  {
+    "cc": "FR",
+    "country_cn": "法国",
+    "total_airports_in_db": 55,
+    "intl_active_airports": 42,
+    "intl_airport_ratio_pct": 76.4,
+    "avg_intl_dests_per_intl_ap": 34.9,
+    "top3_hubs": [
+      "CDG(269)",
+      "ORY(160)",
+      "LYS(110)"
+    ],
+    "top3_intl_share_pct": 36.8
+  },
+  {
+    "cc": "ES",
+    "country_cn": "西班牙",
+    "total_airports_in_db": 45,
+    "intl_active_airports": 31,
+    "intl_airport_ratio_pct": 68.9,
+    "avg_intl_dests_per_intl_ap": 55.3,
+    "top3_hubs": [
+      "MAD(210)",
+      "BCN(192)",
+      "AGP(142)"
+    ],
+    "top3_intl_share_pct": 31.8
+  },
+  {
+    "cc": "IT",
+    "country_cn": "意大利",
+    "total_airports_in_db": 43,
+    "intl_active_airports": 36,
+    "intl_airport_ratio_pct": 83.7,
+    "avg_intl_dests_per_intl_ap": 50.3,
+    "top3_hubs": [
+      "FCO(225)",
+      "MXP(199)",
+      "BGY(134)"
+    ],
+    "top3_intl_share_pct": 30.8
+  },
+  {
+    "cc": "TR",
+    "country_cn": "土耳其",
+    "total_airports_in_db": 51,
+    "intl_active_airports": 26,
+    "intl_airport_ratio_pct": 51.0,
+    "avg_intl_dests_per_intl_ap": 32.4,
+    "top3_hubs": [
+      "IST(266)",
+      "AYT(136)",
+      "SAW(119)"
+    ],
+    "top3_intl_share_pct": 61.8
+  },
+  {
+    "cc": "JP",
+    "country_cn": "日本",
+    "total_airports_in_db": 80,
+    "intl_active_airports": 37,
+    "intl_airport_ratio_pct": 46.2,
+    "avg_intl_dests_per_intl_ap": 9.2,
+    "top3_hubs": [
+      "NRT(91)",
+      "HND(53)",
+      "KIX(49)"
+    ],
+    "top3_intl_share_pct": 56.9
+  },
+  {
+    "cc": "KR",
+    "country_cn": "韩国",
+    "total_airports_in_db": 15,
+    "intl_active_airports": 6,
+    "intl_airport_ratio_pct": 40.0,
+    "avg_intl_dests_per_intl_ap": 45.2,
+    "top3_hubs": [
+      "ICN(158)",
+      "PUS(50)",
+      "CJU(21)"
+    ],
+    "top3_intl_share_pct": 84.5
+  }
+]

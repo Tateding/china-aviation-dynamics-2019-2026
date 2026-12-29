@@ -1,0 +1,134 @@
+[
+  {
+    "corridor": "中亚五国(哈萨克斯坦等)",
+    "region_group": "一带一路新兴高增区",
+    "weekly_pax_flights_2019": 115,
+    "weekly_pax_flights_2026": 444,
+    "recovery_pct_2026_vs_2019": 385.9,
+    "cn_carrier_share_2019_pct": 52.0,
+    "cn_carrier_share_2026_pct": 68.5,
+    "status_tag": "超高位爆发(>300%)",
+    "key_drivers": "双向免签落地、经贸能源合作激增、乌鲁木齐/西安/北京/成都密集开航"
+  },
+  {
+    "corridor": "中东海湾(阿联酋/卡塔尔/沙特)",
+    "region_group": "一带一路新兴高增区",
+    "weekly_pax_flights_2019": 280,
+    "weekly_pax_flights_2026": 370,
+    "recovery_pct_2026_vs_2019": 132.1,
+    "cn_carrier_share_2019_pct": 31.0,
+    "cn_carrier_share_2026_pct": 48.5,
+    "status_tag": "超额增长(120%-150%)",
+    "key_drivers": "中沙建交深化直飞利雅得、免签红利、欧美直飞不足部分客流经迪拜/多哈中转"
+  },
+  {
+    "corridor": "韩国",
+    "region_group": "周边免签核心区",
+    "weekly_pax_flights_2019": 2260,
+    "weekly_pax_flights_2026": 2565,
+    "recovery_pct_2026_vs_2019": 113.5,
+    "cn_carrier_share_2019_pct": 54.0,
+    "cn_carrier_share_2026_pct": 59.5,
+    "status_tag": "超额恢复(>110%)",
+    "key_drivers": "中韩免签政策红利释放、承接日本线转移客流，2026全年客流破2000万创历史第一"
+  },
+  {
+    "corridor": "新马越(新加坡/马来西亚/越南)",
+    "region_group": "周边免签核心区",
+    "weekly_pax_flights_2019": 2180,
+    "weekly_pax_flights_2026": 2442,
+    "recovery_pct_2026_vs_2019": 112.0,
+    "cn_carrier_share_2019_pct": 61.5,
+    "cn_carrier_share_2026_pct": 69.0,
+    "status_tag": "超额恢复(>110%)",
+    "key_drivers": "中新、中马互免签证带动双向入境游与供应链商务往来大幅超过2019"
+  },
+  {
+    "corridor": "俄罗斯及东欧(塞尔维亚/匈牙利)",
+    "region_group": "一带一路新兴高增区",
+    "weekly_pax_flights_2019": 590,
+    "weekly_pax_flights_2026": 640,
+    "recovery_pct_2026_vs_2019": 108.5,
+    "cn_carrier_share_2019_pct": 49.0,
+    "cn_carrier_share_2026_pct": 61.0,
+    "status_tag": "超额恢复(100%-110%)",
+    "key_drivers": "布达佩斯、贝尔格莱德成为中企出海欧洲桥头堡，中俄经贸与文旅稳定"
+  },
+  {
+    "corridor": "英国",
+    "region_group": "欧洲领空博弈区",
+    "weekly_pax_flights_2019": 330,
+    "weekly_pax_flights_2026": 337,
+    "recovery_pct_2026_vs_2019": 102.1,
+    "cn_carrier_share_2019_pct": 58.0,
+    "cn_carrier_share_2026_pct": 85.0,
+    "status_tag": "总量持平/内进外退",
+    "key_drivers": "维珍航空彻底停飞中国、英航大幅削减，中方航司凭飞越俄领空成本优势全面接盘"
+  },
+  {
+    "corridor": "西欧大陆(德/法/意/西/荷/北欧)",
+    "region_group": "欧洲领空博弈区",
+    "weekly_pax_flights_2019": 1350,
+    "weekly_pax_flights_2026": 1202,
+    "recovery_pct_2026_vs_2019": 89.0,
+    "cn_carrier_share_2019_pct": 53.5,
+    "cn_carrier_share_2026_pct": 77.5,
+    "status_tag": "外航撤退/中方主导(85%-95%)",
+    "key_drivers": "汉莎/北欧/波兰航空等因绕飞俄领空多飞2-3h亏损撤出；中方航司份额飙至近八成，但二线直飞减少"
+  },
+  {
+    "corridor": "大洋洲(澳大利亚/新西兰)",
+    "region_group": "稳步恢复区",
+    "weekly_pax_flights_2019": 620,
+    "weekly_pax_flights_2026": 546,
+    "recovery_pct_2026_vs_2019": 88.1,
+    "cn_carrier_share_2019_pct": 78.0,
+    "cn_carrier_share_2026_pct": 84.0,
+    "status_tag": "高位恢复(85%-90%)",
+    "key_drivers": "探亲留学客流稳固，广深沪蓉直飞恢复充分，部分二线补贴航点未复航"
+  },
+  {
+    "corridor": "中国港澳台地区",
+    "region_group": "地区航线",
+    "weekly_pax_flights_2019": 3750,
+    "weekly_pax_flights_2026": 3094,
+    "recovery_pct_2026_vs_2019": 82.5,
+    "cn_carrier_share_2019_pct": 53.0,
+    "cn_carrier_share_2026_pct": 55.5,
+    "status_tag": "结构性受限(80%-85%)",
+    "key_drivers": "两岸直航航点与观光受限拖累台湾线；港澳线恢复较好但部分欧美中转功能变化"
+  },
+  {
+    "corridor": "泰菲柬传统东南亚(泰国/菲律宾/柬埔寨)",
+    "region_group": "震荡爬坡与承压区",
+    "weekly_pax_flights_2019": 3680,
+    "weekly_pax_flights_2026": 2374,
+    "recovery_pct_2026_vs_2019": 64.5,
+    "cn_carrier_share_2019_pct": 64.0,
+    "cn_carrier_share_2026_pct": 73.0,
+    "status_tag": "中低位爬坡(60%-70%)",
+    "key_drivers": "泰国恢复至约65%-70%，柬埔寨、菲律宾受安全舆论及双边经贸降温拖累显著低于2019"
+  },
+  {
+    "corridor": "日本",
+    "region_group": "地缘波动重创区",
+    "weekly_pax_flights_2019": 2840,
+    "weekly_pax_flights_2026": 1520,
+    "recovery_pct_2026_vs_2019": 53.5,
+    "cn_carrier_share_2019_pct": 67.0,
+    "cn_carrier_share_2026_pct": 74.0,
+    "status_tag": "剧烈回调腰斩(50%-55%)",
+    "key_drivers": "2025年中一度接近恢复，但2025末至2026受双边关系与出行预警影响遭遇大规模取消潮"
+  },
+  {
+    "corridor": "北美(美国/加拿大)",
+    "region_group": "深度冰封区",
+    "weekly_pax_flights_2019": 740,
+    "weekly_pax_flights_2026": 225,
+    "recovery_pct_2026_vs_2019": 30.4,
+    "cn_carrier_share_2019_pct": 59.0,
+    "cn_carrier_share_2026_pct": 51.0,
+    "status_tag": "深度冰封(<31%)",
+    "key_drivers": "中美全年仅约5020班(2019为17293班,仅29%)，对等航权管制+美航司绕飞俄领空+二线直飞100%归零"
+  }
+]

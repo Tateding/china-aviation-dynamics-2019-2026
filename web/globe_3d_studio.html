@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>中国民航 3D 旋转地球航线工作室 · 3D WebGL Globe Studio</title>
+  <link rel="stylesheet" href="./route_map_studio.css" />
+  <style>
+    #globe-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 1;
+      background:
+        radial-gradient(1.2px 1.2px at 14% 22%, rgba(255,255,255,0.75), transparent),
+        radial-gradient(1px 1px at 28% 76%, rgba(186,230,253,0.65), transparent),
+        radial-gradient(1.4px 1.4px at 42% 18%, rgba(255,255,255,0.6), transparent),
+        radial-gradient(1px 1px at 66% 84%, rgba(255,255,255,0.7), transparent),
+        radial-gradient(1.3px 1.3px at 78% 26%, rgba(186,230,253,0.7), transparent),
+        radial-gradient(1px 1px at 88% 68%, rgba(255,255,255,0.55), transparent),
+        radial-gradient(1.2px 1.2px at 54% 91%, rgba(255,255,255,0.6), transparent),
+        radial-gradient(circle at 50% 48%, #071329 0%, #020611 68%, #000105 100%);
+    }
+    .globe-badge {
+      background: linear-gradient(135deg, #0ea5e9, #6366f1);
+      color: #fff;
+      font-size: 0.68rem;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+    .tour-banner {
+      position: fixed;
+      top: 82px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 25;
+      background: rgba(8, 18, 38, 0.92);
+      border: 1px solid rgba(56, 189, 248, 0.65);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+      border-radius: 999px;
+      padding: 7px 18px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #e0f2fe;
+      display: none;
+      backdrop-filter: blur(14px);
+    }
+    .tour-banner.show { display: block; }
+    .globe-lbl {
+      font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #e2e8f0;
+      background: rgba(5, 12, 26, 0.72);
+      border: 1px solid rgba(125, 211, 252, 0.35);
+      border-radius: 4px;
+      padding: 1px 5px;
+      white-space: nowrap;
+      pointer-events: none;
+      text-shadow: 0 1px 3px #000;
+      transform: translate(-50%, -135%);
+    }
+    .globe-lbl.hub {
+      font-size: 11.5px;
+      color: #ffffff;
+      background: rgba(14, 165, 233, 0.88);
+      border-color: #bae6fd;
+      box-shadow: 0 2px 10px rgba(14, 165, 233, 0.55);
+    }
+    .globe-lbl.country-tag {
+      font-size: 10px;
+      font-weight: 600;
+      color: rgba(148, 163, 184, 0.78);
+      background: transparent;
+      border: none;
+      padding: 0;
+      letter-spacing: 0.08em;
+      transform: translate(-50%, -50%);
+    }
+  </style>
+  <script src="./vendor/globe.gl.min.js"></script>
+  <script src="./vendor/earth_textures.js"></script>
+  <script src="./vendor/maps_bundle.js"></script>
+  <script src="./route_map_data.js"></script>
+  <script src="./i18n_en.js"></script>
+</head>
+<body>
+  <!-- Full-Viewport 3D WebGL Earth -->
+  <div id="globe-canvas"></div>
+  <div class="tour-banner" id="tour-banner"></div>
+
+  <!-- Top Floating Studio Command Bar -->
+  <header class="hud-topbar">
+    <div class="brand-block">
+      <div class="radar-dot" style="background:#38bdf8"></div>
+      <div>
+        <div class="brand-title">中国民航 3D 球面航线地球 <span class="globe-badge">3D WebGL</span></div>
+        <div class="brand-sub">真实球面大圆跨太平洋航路 × 84 国 3D 版图点亮 × 中欧俄领空绕飞墙</div>
+      </div>
+    </div>
+
+    <nav class="mode-tabs" id="g-mode-tabs">
+      <button class="mode-btn active" data-mode="radar86">🌍 86场 3D 全球网</button>
+      <button class="mode-btn" data-mode="diff28">⇄ 19 vs 26 3D生灭</button>
+      <button class="mode-btn" data-mode="pk">⚔ 3D 双机场PK</button>
+      <button class="mode-btn" data-mode="global_eu">🧭 中欧 3D 绕飞墙</button>
+    </nav>
+
+    <div class="top-actions">
+      <button class="pill-btn active" id="btn-tex" title="切换卫星夜景地球 / 蓝星地形地球">🌃 夜景</button>
+      <button class="pill-btn active" id="btn-lbl" title="开关地球中文城市与国家标注">🏷️ 标注:开</button>
+      <button class="pill-btn active" id="btn-spin" title="开启/暂停地球缓慢自转">自转:开</button>
+      <button class="pill-btn" id="btn-tour" title="一键自动巡礼典型机场">🎬 自动巡礼</button>
+      <button class="pill-btn" id="btn-cam-cn" title="对焦亚太/中国">亚太</button>
+      <button class="pill-btn" id="btn-cam-pac" title="对焦北太平洋航路">太平洋</button>
+      <button class="pill-btn" id="btn-cam-eu" title="对焦欧亚/俄领空">欧亚</button>
+      <button class="pill-btn" id="btn-zen" title="收起/展开两侧面板">全屏</button>
+      <button class="pill-btn" id="btn-lang-toggle" title="Switch English / 中文">EN</button>
+      <a class="pill-link" href="./route_map_studio.html" id="lnk-2d" title="切换回 2D 平面雷达工作室">🗺️ 2D雷达</a>
+      <a class="pill-link" href="../index.html" id="lnk-home" title="返回项目总门户">🏠 门户</a>
+    </div>
+  </header>
+
+  <!-- Left Floating Search & Selector Dock -->
+  <aside class="hud-left" id="hud-left">
+    <div class="panel-header">
+      <h2 id="left-title">全国 86 座国际/口岸机场</h2>
+      <span class="count-pill" id="left-count">86</span>
+    </div>
+    <div class="search-wrap">
+      <input type="text" id="left-search" placeholder="搜索机场/三字码/省份，如 PVG、大理、舟山..." autocomplete="off" />
+    </div>
+    <div class="filter-chips" id="left-filters"></div>
+    <div class="roster-list" id="left-list"></div>
+  </aside>
+
+  <!-- Right Floating Deep Intelligence Drawer -->
+  <aside class="hud-right" id="hud-right">
+    <div class="right-head" id="right-head"></div>
+    <div class="right-body" id="right-body"></div>
+  </aside>
+
+  <!-- Bottom Legend Bar -->
+  <footer class="hud-bottom">
+    <div class="legend-items" id="legend-items"></div>
+    <div class="hud-tip">提示：左键拖动旋转地球 · 滚轮缩放 · 右键平移 · 点击中国光柱或右侧城市卡片即可镜头飞跃聚焦</div>
+  </footer>
+
+  <script src="./globe_3d_studio.js"></script>
+</body>
+</html>

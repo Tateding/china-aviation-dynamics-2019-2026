@@ -1,0 +1,42 @@
+[
+  {
+    "distance_band": "0 - 500 km (超短途)",
+    "share_2019_pct": 8.4,
+    "share_2026_pct": 4.9,
+    "flights_chg_2026_vs_2019_pct": -31.2,
+    "hsr_travel_time": "1.0 - 2.0 小时",
+    "dominant_trend": "平原/中东部干线基本被高铁清零，仅剩跨琼州海峡/渤海湾及新疆/云南地形阻隔支线"
+  },
+  {
+    "distance_band": "500 - 800 km (传统高铁杀伤区)",
+    "share_2019_pct": 19.8,
+    "share_2026_pct": 14.6,
+    "flights_chg_2026_vs_2019_pct": -13.0,
+    "hsr_travel_time": "2.0 - 3.0 小时",
+    "dominant_trend": "350km/h高铁实现公交化绝对替代(如郑西、武长、济京)，航司主动大幅砍线调减频次"
+  },
+  {
+    "distance_band": "800 - 1200 km (新空铁肉搏死亡带)",
+    "share_2019_pct": 28.5,
+    "share_2026_pct": 27.1,
+    "flights_chg_2026_vs_2019_pct": 12.2,
+    "hsr_travel_time": "3.0 - 4.5 小时",
+    "dominant_trend": "高铁杀伤半径外扩至1200km(如武西、宁京、京合)，商务客流失15%-30%，唯京沪等超大城市快线坚挺"
+  },
+  {
+    "distance_band": "1200 - 2000 km (民航核心骨干区)",
+    "share_2019_pct": 31.2,
+    "share_2026_pct": 35.8,
+    "flights_chg_2026_vs_2019_pct": 35.4,
+    "hsr_travel_time": "5.0 - 8.0 小时",
+    "dominant_trend": "京广、沪广、沪深、京蓉、沪蓉等超级城市群大动脉稳固，宽体机与C919主力投放区间"
+  },
+  {
+    "distance_band": "2000 km 以上 (远程国内西进北上区)",
+    "share_2019_pct": 12.1,
+    "share_2026_pct": 17.6,
+    "flights_chg_2026_vs_2019_pct": 71.6,
+    "hsr_travel_time": "9 小时以上/无直达",
+    "dominant_trend": "增速最快！华东/华南直飞新疆(乌鲁木齐/喀什/阿勒泰)、东北(哈尔滨)、海南长航线爆发式扩容"
+  }
+]

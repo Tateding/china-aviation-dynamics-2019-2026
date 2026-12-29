@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>中国内地 2019–2026 航空航线动态可视化地图工作室 · Aviation Route Radar Studio</title>
+  <link rel="stylesheet" href="./route_map_studio.css" />
+  <script src="./vendor/echarts.min.js"></script>
+  <script src="./vendor/maps_bundle.js"></script>
+  <script src="./route_map_data.js"></script>
+  <script src="./i18n_en.js"></script>
+</head>
+<body>
+  <!-- Full-Viewport Animated Route Map Canvas -->
+  <div id="map-canvas"></div>
+
+  <!-- Top Floating Studio Command Bar -->
+  <header class="hud-topbar">
+    <div class="brand-block">
+      <div class="radar-dot"></div>
+      <div>
+        <div class="brand-title">中国民航动态航线雷达工作室</div>
+        <div class="brand-sub">86 座国际/口岸机场 × 84 国家/地区 × 193 境外机场 × 4F/4E/4D/4C 等级全量图谱</div>
+      </div>
+    </div>
+
+    <nav class="mode-tabs" id="mode-tabs">
+      <button class="mode-btn active" data-mode="radar86">
+        <span class="m-icon">✈</span> 86座口岸全景雷达
+      </button>
+      <button class="mode-btn" data-mode="diff28">
+        <span class="m-icon">⇄</span> 2019 vs 2026 生灭对比
+      </button>
+      <button class="mode-btn" data-mode="pk">
+        <span class="m-icon">⚔</span> 双机场同屏PK
+      </button>
+      <button class="mode-btn" data-mode="country">
+        <span class="m-icon">🌐</span> 84国/城反向透视
+      </button>
+      <button class="mode-btn" data-mode="global_eu">
+        <span class="m-icon">🌍</span> 中欧绕飞与全球对标
+      </button>
+      <button class="mode-btn" data-mode="domestic">
+        <span class="m-icon">🚄</span> 高铁绞杀与边疆
+      </button>
+    </nav>
+
+    <div class="top-actions">
+      <button class="pill-btn active" id="btn-anim" title="开关飞线粒子动画">动效:开</button>
+      <button class="pill-btn" id="btn-view-world" title="全球视角">全球</button>
+      <button class="pill-btn" id="btn-view-asia" title="亚太欧亚视角">欧亚</button>
+      <button class="pill-btn" id="btn-view-china" title="聚焦中国">中国</button>
+      <button class="pill-btn" id="btn-zen" title="收起/展开两侧情报面板">全屏</button>
+      <button class="pill-btn" id="btn-lang-toggle" title="Switch English / 中文">EN</button>
+      <a class="pill-link" href="./globe_3d_studio.html" id="lnk-3d" style="background:linear-gradient(135deg,#0ea5e9,#6366f1);color:#fff;border-color:#7dd3fc" title="一键升维至 3D WebGL 旋转地球">🌐 3D地球</a>
+      <a class="pill-link" href="../report/2019_vs_2026_中国内地民航全维度深度研究总报告.html" id="lnk-rep" target="_blank" title="打开旗舰研究总报告">📄 总报告</a>
+      <a class="pill-link" href="../report/2026_全国86座国际及口岸机场逐座国家航点频次深度全书.html" id="lnk-enc" target="_blank" title="打开109页逐座全书">📚 全书</a>
+      <a class="pill-link" href="../index.html" id="lnk-home" title="返回项目总门户">🏠 门户</a>
+    </div>
+  </header>
+
+  <!-- Left Floating Search & Selector Dock -->
+  <aside class="hud-left" id="hud-left">
+    <div class="panel-header">
+      <h2 id="left-title">全国 86 座国际/口岸机场</h2>
+      <span class="count-pill" id="left-count">86</span>
+    </div>
+
+    <div class="search-wrap">
+      <input type="text" id="left-search" placeholder="搜索机场名/三字码/省份，如 PVG、大理、舟山..." autocomplete="off" />
+    </div>
+
+    <!-- Dynamic Filter Chips -->
+    <div class="filter-chips" id="left-filters"></div>
+
+    <!-- Scrollable List -->
+    <div class="roster-list" id="left-list"></div>
+  </aside>
+
+  <!-- Right Floating Deep Intelligence Drawer -->
+  <aside class="hud-right" id="hud-right">
+    <div class="right-head" id="right-head">
+      <!-- Populated dynamically -->
+    </div>
+
+    <div class="right-body" id="right-body">
+      <!-- Populated dynamically -->
+    </div>
+  </aside>
+
+  <!-- Bottom Floating Legend & Status Bar -->
+  <footer class="hud-bottom" id="hud-bottom">
+    <div class="legend-items" id="legend-items"></div>
+    <div class="hud-tip">提示：滚轮无极缩放 · 拖拽平移 · 点击地图任意光点或右侧城市列表即可锁定航线与地理科普</div>
+  </footer>
+
+  <script src="./route_map_studio.js"></script>
+</body>
+</html>

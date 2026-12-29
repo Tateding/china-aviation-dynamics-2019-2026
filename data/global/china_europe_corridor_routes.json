@@ -1,0 +1,2682 @@
+{
+  "total_city_pairs": 115,
+  "cn_only_pairs": 102,
+  "both_fly_pairs": 10,
+  "eu_only_pairs": 3,
+  "cn_carrier_route_links": 118,
+  "eu_carrier_route_links": 13,
+  "cn_carrier_share_pct": 90.1,
+  "routes": [
+    {
+      "from_iata": "CAN",
+      "from_city": "Guangzhou",
+      "from_coord": [
+        113.2973,
+        23.3879
+      ],
+      "to_iata": "BEG",
+      "to_city": "Belgrade",
+      "to_country": "Republic of Serbia",
+      "to_cc": "RS",
+      "to_coord": [
+        20.2914,
+        44.8194
+      ],
+      "km": 8441,
+      "min": 720,
+      "dominance": "both",
+      "cn_carriers": [
+        "China Southern Airlines"
+      ],
+      "eu_carriers": [
+        "Air Serbia"
+      ]
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "CDG",
+      "to_city": "Paris",
+      "to_country": "France",
+      "to_cc": "FR",
+      "to_coord": [
+        2.567,
+        49.0032
+      ],
+      "km": 8210,
+      "min": 650,
+      "dominance": "both",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": [
+        "Air France"
+      ]
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "MUC",
+      "to_city": "Munich",
+      "to_country": "Germany",
+      "to_cc": "DE",
+      "to_coord": [
+        11.7901,
+        48.353
+      ],
+      "km": 7741,
+      "min": 710,
+      "dominance": "both",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": [
+        "Lufthansa"
+      ]
+    },
+    {
+      "from_iata": "PVG",
+      "from_city": "Shanghai",
+      "from_coord": [
+        121.8053,
+        31.1433
+      ],
+      "to_iata": "AMS",
+      "to_city": "Amsterdam",
+      "to_country": "Netherlands",
+      "to_cc": "NL",
+      "to_coord": [
+        4.7634,
+        52.3091
+      ],
+      "km": 8930,
+      "min": 835,
+      "dominance": "both",
+      "cn_carriers": [
+        "China Eastern Airlines"
+      ],
+      "eu_carriers": [
+        "KLM"
+      ]
+    },
+    {
+      "from_iata": "PVG",
+      "from_city": "Shanghai",
+      "from_coord": [
+        121.8053,
+        31.1433
+      ],
+      "to_iata": "CDG",
+      "to_city": "Paris",
+      "to_country": "France",
+      "to_cc": "FR",
+      "to_coord": [
+        2.567,
+        49.0032
+      ],
+      "km": 9286,
+      "min": 863,
+      "dominance": "both",
+      "cn_carriers": [
+        "China Eastern Airlines"
+      ],
+      "eu_carriers": [
+        "Air France"
+      ]
+    },
+    {
+      "from_iata": "PVG",
+      "from_city": "Shanghai",
+      "from_coord": [
+        121.8053,
+        31.1433
+      ],
+      "to_iata": "FRA",
+      "to_city": "Frankfurt",
+      "to_country": "Germany",
+      "to_cc": "DE",
+      "to_coord": [
+        8.5737,
+        50.049
+      ],
+      "km": 8876,
+      "min": 820,
+      "dominance": "both",
+      "cn_carriers": [
+        "Air China",
+        "China Eastern Airlines"
+      ],
+      "eu_carriers": [
+        "Lufthansa"
+      ]
+    },
+    {
+      "from_iata": "PVG",
+      "from_city": "Shanghai",
+      "from_coord": [
+        121.8053,
+        31.1433
+      ],
+      "to_iata": "HEL",
+      "to_city": "Helsinki",
+      "to_country": "Finland",
+      "to_cc": "FI",
+      "to_coord": [
+        24.9664,
+        60.318
+      ],
+      "km": 7409,
+      "min": 845,
+      "dominance": "both",
+      "cn_carriers": [
+        "Juneyao Airlines"
+      ],
+      "eu_carriers": [
+        "Finnair"
+      ]
+    },
+    {
+      "from_iata": "PVG",
+      "from_city": "Shanghai",
+      "from_coord": [
+        121.8053,
+        31.1433
+      ],
+      "to_iata": "LHR",
+      "to_city": "London",
+      "to_country": "United Kingdom",
+      "to_cc": "GB",
+      "to_coord": [
+        -0.4536,
+        51.4696
+      ],
+      "km": 9261,
+      "min": 885,
+      "dominance": "both",
+      "cn_carriers": [
+        "China Eastern Airlines"
+      ],
+      "eu_carriers": [
+        "British Airways"
+      ]
+    },
+    {
+      "from_iata": "PVG",
+      "from_city": "Shanghai",
+      "from_coord": [
+        121.8053,
+        31.1433
+      ],
+      "to_iata": "MUC",
+      "to_city": "Munich",
+      "to_country": "Germany",
+      "to_cc": "DE",
+      "to_coord": [
+        11.7901,
+        48.353
+      ],
+      "km": 8797,
+      "min": 805,
+      "dominance": "both",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": [
+        "Lufthansa"
+      ]
+    },
+    {
+      "from_iata": "PVG",
+      "from_city": "Shanghai",
+      "from_coord": [
+        121.8053,
+        31.1433
+      ],
+      "to_iata": "ZRH",
+      "to_city": "Zurich",
+      "to_country": "Switzerland",
+      "to_cc": "CH",
+      "to_coord": [
+        8.5617,
+        47.4506
+      ],
+      "km": 9051,
+      "min": 810,
+      "dominance": "both",
+      "cn_carriers": [
+        "China Eastern Airlines"
+      ],
+      "eu_carriers": [
+        "SWISS"
+      ]
+    },
+    {
+      "from_iata": "CAN",
+      "from_city": "Guangzhou",
+      "from_coord": [
+        113.2973,
+        23.3879
+      ],
+      "to_iata": "AMS",
+      "to_city": "Amsterdam",
+      "to_country": "Netherlands",
+      "to_cc": "NL",
+      "to_coord": [
+        4.7634,
+        52.3091
+      ],
+      "km": 9156,
+      "min": 735,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Southern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "CAN",
+      "from_city": "Guangzhou",
+      "from_coord": [
+        113.2973,
+        23.3879
+      ],
+      "to_iata": "BUD",
+      "to_city": "Budapest",
+      "to_country": "Hungary",
+      "to_cc": "HU",
+      "to_coord": [
+        19.2616,
+        47.433
+      ],
+      "km": 8421,
+      "min": 700,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Southern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "CAN",
+      "from_city": "Guangzhou",
+      "from_coord": [
+        113.2973,
+        23.3879
+      ],
+      "to_iata": "CDG",
+      "to_city": "Paris",
+      "to_country": "France",
+      "to_cc": "FR",
+      "to_coord": [
+        2.567,
+        49.0032
+      ],
+      "km": 9473,
+      "min": 750,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Southern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "CAN",
+      "from_city": "Guangzhou",
+      "from_coord": [
+        113.2973,
+        23.3879
+      ],
+      "to_iata": "FRA",
+      "to_city": "Frankfurt",
+      "to_country": "Germany",
+      "to_cc": "DE",
+      "to_coord": [
+        8.5737,
+        50.049
+      ],
+      "km": 9035,
+      "min": 720,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Southern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "CAN",
+      "from_city": "Guangzhou",
+      "from_coord": [
+        113.2973,
+        23.3879
+      ],
+      "to_iata": "LGW",
+      "to_city": "London",
+      "to_country": "United Kingdom",
+      "to_cc": "GB",
+      "to_coord": [
+        -0.1774,
+        51.1508
+      ],
+      "km": 9515,
+      "min": 740,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Southern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "CAN",
+      "from_city": "Guangzhou",
+      "from_coord": [
+        113.2973,
+        23.3879
+      ],
+      "to_iata": "LHR",
+      "to_city": "London",
+      "to_country": "United Kingdom",
+      "to_cc": "GB",
+      "to_coord": [
+        -0.4536,
+        51.4696
+      ],
+      "km": 9512,
+      "min": 760,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Southern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "CAN",
+      "from_city": "Guangzhou",
+      "from_coord": [
+        113.2973,
+        23.3879
+      ],
+      "to_iata": "MAD",
+      "to_city": "Madrid",
+      "to_country": "Spain",
+      "to_cc": "ES",
+      "to_coord": [
+        -3.5645,
+        40.4903
+      ],
+      "km": 10393,
+      "min": 870,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Southern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "CGO",
+      "from_city": "Zhengzhou",
+      "from_coord": [
+        113.8402,
+        34.5275
+      ],
+      "to_iata": "LGW",
+      "to_city": "London",
+      "to_country": "United Kingdom",
+      "to_cc": "GB",
+      "to_coord": [
+        -0.1774,
+        51.1508
+      ],
+      "km": 8542,
+      "min": 680,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Southern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "CGO",
+      "from_city": "Zhengzhou",
+      "from_coord": [
+        113.8402,
+        34.5275
+      ],
+      "to_iata": "LUX",
+      "to_city": "Luxembourg",
+      "to_country": "Luxembourg",
+      "to_cc": "LU",
+      "to_coord": [
+        6.2095,
+        49.6311
+      ],
+      "km": 8284,
+      "min": 665,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Southern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "CGO",
+      "from_city": "Zhengzhou",
+      "from_coord": [
+        113.8402,
+        34.5275
+      ],
+      "to_iata": "MXP",
+      "to_city": "Milan",
+      "to_country": "Italy",
+      "to_cc": "IT",
+      "to_coord": [
+        8.7124,
+        45.6274
+      ],
+      "km": 8385,
+      "min": 675,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Juneyao Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "CKG",
+      "from_city": "Chongqing",
+      "from_coord": [
+        106.642,
+        29.7192
+      ],
+      "to_iata": "BRU",
+      "to_city": "Brussels",
+      "to_country": "Belgium",
+      "to_cc": "BE",
+      "to_coord": [
+        4.4836,
+        50.8972
+      ],
+      "km": 8287,
+      "min": 690,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Hainan Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "CKG",
+      "from_city": "Chongqing",
+      "from_coord": [
+        106.642,
+        29.7192
+      ],
+      "to_iata": "BUD",
+      "to_city": "Budapest",
+      "to_country": "Hungary",
+      "to_cc": "HU",
+      "to_coord": [
+        19.2616,
+        47.433
+      ],
+      "km": 7457,
+      "min": 645,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "CKG",
+      "from_city": "Chongqing",
+      "from_coord": [
+        106.642,
+        29.7192
+      ],
+      "to_iata": "CDG",
+      "to_city": "Paris",
+      "to_country": "France",
+      "to_cc": "FR",
+      "to_coord": [
+        2.567,
+        49.0032
+      ],
+      "km": 8510,
+      "min": 685,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Hainan Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "CKG",
+      "from_city": "Chongqing",
+      "from_coord": [
+        106.642,
+        29.7192
+      ],
+      "to_iata": "FCO",
+      "to_city": "Rome",
+      "to_country": "Italy",
+      "to_cc": "IT",
+      "to_coord": [
+        12.2503,
+        41.7946
+      ],
+      "km": 8211,
+      "min": 690,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Hainan Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "CKG",
+      "from_city": "Chongqing",
+      "from_coord": [
+        106.642,
+        29.7192
+      ],
+      "to_iata": "LHR",
+      "to_city": "London",
+      "to_country": "United Kingdom",
+      "to_cc": "GB",
+      "to_coord": [
+        -0.4536,
+        51.4696
+      ],
+      "km": 8555,
+      "min": 720,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Tianjin Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "CKG",
+      "from_city": "Chongqing",
+      "from_coord": [
+        106.642,
+        29.7192
+      ],
+      "to_iata": "MAD",
+      "to_city": "Madrid",
+      "to_country": "Spain",
+      "to_cc": "ES",
+      "to_coord": [
+        -3.5645,
+        40.4903
+      ],
+      "km": 9428,
+      "min": 755,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Hainan Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "CKG",
+      "from_city": "Chongqing",
+      "from_coord": [
+        106.642,
+        29.7192
+      ],
+      "to_iata": "MXP",
+      "to_city": "Milan",
+      "to_country": "Italy",
+      "to_cc": "IT",
+      "to_coord": [
+        8.7124,
+        45.6274
+      ],
+      "km": 8279,
+      "min": 675,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Hainan Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "CSX",
+      "from_city": "Changsha",
+      "from_coord": [
+        113.2146,
+        28.1933
+      ],
+      "to_iata": "LHR",
+      "to_city": "London",
+      "to_country": "United Kingdom",
+      "to_cc": "GB",
+      "to_coord": [
+        -0.4536,
+        51.4696
+      ],
+      "km": 9072,
+      "min": 710,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Hainan Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "FOC",
+      "from_city": "Fuzhou",
+      "from_coord": [
+        119.6692,
+        25.9312
+      ],
+      "to_iata": "AMS",
+      "to_city": "Amsterdam",
+      "to_country": "Netherlands",
+      "to_cc": "NL",
+      "to_coord": [
+        4.7634,
+        52.3091
+      ],
+      "km": 9294,
+      "min": 735,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Xiamen Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "HAK",
+      "from_city": "Haikou",
+      "from_coord": [
+        110.459,
+        19.9349
+      ],
+      "to_iata": "LHR",
+      "to_city": "London",
+      "to_country": "United Kingdom",
+      "to_cc": "GB",
+      "to_coord": [
+        -0.4536,
+        51.4696
+      ],
+      "km": 9655,
+      "min": 750,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Hainan Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "HGH",
+      "from_city": "Hangzhou",
+      "from_coord": [
+        120.4324,
+        30.2369
+      ],
+      "to_iata": "LIS",
+      "to_city": "Lisbon",
+      "to_country": "Portugal",
+      "to_cc": "PT",
+      "to_coord": [
+        -9.1282,
+        38.77
+      ],
+      "km": 10754,
+      "min": 890,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Beijing Capital Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "HGH",
+      "from_city": "Hangzhou",
+      "from_coord": [
+        120.4324,
+        30.2369
+      ],
+      "to_iata": "MAD",
+      "to_city": "Madrid",
+      "to_country": "Spain",
+      "to_cc": "ES",
+      "to_coord": [
+        -3.5645,
+        40.4903
+      ],
+      "km": 10286,
+      "min": 845,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Beijing Capital Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "NGB",
+      "from_city": "Ningbo",
+      "from_coord": [
+        121.462,
+        29.8267
+      ],
+      "to_iata": "BUD",
+      "to_city": "Budapest",
+      "to_country": "Hungary",
+      "to_cc": "HU",
+      "to_coord": [
+        19.2616,
+        47.433
+      ],
+      "km": 8466,
+      "min": 733,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Shanghai Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "NKG",
+      "from_city": "Nanjing",
+      "from_coord": [
+        118.8665,
+        31.7357
+      ],
+      "to_iata": "CDG",
+      "to_city": "Paris",
+      "to_country": "France",
+      "to_cc": "FR",
+      "to_coord": [
+        2.567,
+        49.0032
+      ],
+      "km": 9070,
+      "min": 745,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Eastern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "ARN",
+      "to_city": "Stockholm",
+      "to_country": "Sweden",
+      "to_cc": "SE",
+      "to_coord": [
+        17.9304,
+        59.6498
+      ],
+      "km": 6708,
+      "min": 560,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "ATH",
+      "to_city": "Athens",
+      "to_country": "Greece",
+      "to_cc": "GR",
+      "to_coord": [
+        23.9465,
+        37.9363
+      ],
+      "km": 7624,
+      "min": 685,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "BCN",
+      "to_city": "Barcelona",
+      "to_country": "Spain",
+      "to_cc": "ES",
+      "to_coord": [
+        2.0759,
+        41.303
+      ],
+      "km": 8834,
+      "min": 685,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "BEG",
+      "to_city": "Belgrade",
+      "to_country": "Republic of Serbia",
+      "to_cc": "RS",
+      "to_coord": [
+        20.2914,
+        44.8194
+      ],
+      "km": 7444,
+      "min": 660,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Hainan Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "BER",
+      "to_city": "Berlin",
+      "to_country": "Germany",
+      "to_cc": "DE",
+      "to_coord": [
+        13.5033,
+        52.3667
+      ],
+      "km": 7377,
+      "min": 605,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Hainan Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "BRU",
+      "to_city": "Brussels",
+      "to_country": "Belgium",
+      "to_cc": "BE",
+      "to_coord": [
+        4.4836,
+        50.8972
+      ],
+      "km": 7966,
+      "min": 610,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Hainan Airlines",
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "BUD",
+      "to_city": "Budapest",
+      "to_country": "Hungary",
+      "to_cc": "HU",
+      "to_coord": [
+        19.2616,
+        47.433
+      ],
+      "km": 7348,
+      "min": 610,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "CPH",
+      "to_city": "Copenhagen",
+      "to_country": "Denmark",
+      "to_cc": "DK",
+      "to_coord": [
+        12.6476,
+        55.6291
+      ],
+      "km": 7213,
+      "min": 585,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "DUB",
+      "to_city": "Dublin",
+      "to_country": "Ireland",
+      "to_cc": "IE",
+      "to_coord": [
+        -6.2436,
+        53.4273
+      ],
+      "km": 8289,
+      "min": 670,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Hainan Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "EDI",
+      "to_city": "Edinburgh",
+      "to_country": "United Kingdom",
+      "to_cc": "GB",
+      "to_coord": [
+        -3.3642,
+        55.9481
+      ],
+      "km": 7957,
+      "min": 650,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Hainan Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "FCO",
+      "to_city": "Rome",
+      "to_country": "Italy",
+      "to_cc": "IT",
+      "to_coord": [
+        12.2503,
+        41.7946
+      ],
+      "km": 8167,
+      "min": 680,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "FRA",
+      "to_city": "Frankfurt",
+      "to_country": "Germany",
+      "to_cc": "DE",
+      "to_coord": [
+        8.5737,
+        50.049
+      ],
+      "km": 7807,
+      "min": 620,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "GVA",
+      "to_city": "Geneva",
+      "to_country": "Switzerland",
+      "to_cc": "CH",
+      "to_coord": [
+        6.1058,
+        46.2296
+      ],
+      "km": 8222,
+      "min": 653,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "LGW",
+      "to_city": "London",
+      "to_country": "United Kingdom",
+      "to_cc": "GB",
+      "to_coord": [
+        -0.1774,
+        51.1508
+      ],
+      "km": 8186,
+      "min": 670,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "LHR",
+      "to_city": "London",
+      "to_country": "United Kingdom",
+      "to_cc": "GB",
+      "to_coord": [
+        -0.4536,
+        51.4696
+      ],
+      "km": 8175,
+      "min": 665,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "MAD",
+      "to_city": "Madrid",
+      "to_country": "Spain",
+      "to_cc": "ES",
+      "to_coord": [
+        -3.5645,
+        40.4903
+      ],
+      "km": 9226,
+      "min": 720,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "MAN",
+      "to_city": "Manchester",
+      "to_country": "United Kingdom",
+      "to_cc": "GB",
+      "to_coord": [
+        -2.2734,
+        53.3629
+      ],
+      "km": 8113,
+      "min": 650,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Hainan Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "MXP",
+      "to_city": "Milan",
+      "to_country": "Italy",
+      "to_cc": "IT",
+      "to_coord": [
+        8.7124,
+        45.6274
+      ],
+      "km": 8114,
+      "min": 660,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "OSL",
+      "to_city": "Oslo",
+      "to_country": "Norway",
+      "to_cc": "NO",
+      "to_coord": [
+        11.1004,
+        60.1942
+      ],
+      "km": 7002,
+      "min": 585,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Hainan Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "OTP",
+      "to_city": "Bucharest",
+      "to_country": "Romania",
+      "to_cc": "RO",
+      "to_coord": [
+        26.0771,
+        44.5712
+      ],
+      "km": 7073,
+      "min": 650,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "PRG",
+      "to_city": "Prague",
+      "to_country": "Czech Republic",
+      "to_cc": "CZ",
+      "to_coord": [
+        14.2666,
+        50.1062
+      ],
+      "km": 7480,
+      "min": 610,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Hainan Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "VCE",
+      "to_city": "Venice",
+      "to_country": "Italy",
+      "to_cc": "IT",
+      "to_coord": [
+        12.3379,
+        45.5023
+      ],
+      "km": 7904,
+      "min": 660,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "VIE",
+      "to_city": "Vienna",
+      "to_country": "Austria",
+      "to_cc": "AT",
+      "to_coord": [
+        16.5636,
+        48.1197
+      ],
+      "km": 7471,
+      "min": 600,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "WAW",
+      "to_city": "Warsaw",
+      "to_country": "Poland",
+      "to_cc": "PL",
+      "to_coord": [
+        20.9733,
+        52.1709
+      ],
+      "km": 6962,
+      "min": 575,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PKX",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.4108,
+        39.5086
+      ],
+      "to_iata": "AMS",
+      "to_city": "Amsterdam",
+      "to_country": "Netherlands",
+      "to_cc": "NL",
+      "to_coord": [
+        4.7634,
+        52.3091
+      ],
+      "km": 7889,
+      "min": 655,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Southern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PKX",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.4108,
+        39.5086
+      ],
+      "to_iata": "FRA",
+      "to_city": "Frankfurt",
+      "to_country": "Germany",
+      "to_cc": "DE",
+      "to_coord": [
+        8.5737,
+        50.049
+      ],
+      "km": 7845,
+      "min": 633,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PKX",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.4108,
+        39.5086
+      ],
+      "to_iata": "HEL",
+      "to_city": "Helsinki",
+      "to_country": "Finland",
+      "to_cc": "FI",
+      "to_coord": [
+        24.9664,
+        60.318
+      ],
+      "km": 6366,
+      "min": 520,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Southern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PKX",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.4108,
+        39.5086
+      ],
+      "to_iata": "LHR",
+      "to_city": "London",
+      "to_country": "United Kingdom",
+      "to_cc": "GB",
+      "to_coord": [
+        -0.4536,
+        51.4696
+      ],
+      "km": 8218,
+      "min": 680,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Southern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PKX",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.4108,
+        39.5086
+      ],
+      "to_iata": "LIS",
+      "to_city": "Lisbon",
+      "to_country": "Portugal",
+      "to_cc": "PT",
+      "to_coord": [
+        -9.1282,
+        38.77
+      ],
+      "km": 9719,
+      "min": 800,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Beijing Capital Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PKX",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.4108,
+        39.5086
+      ],
+      "to_iata": "MXP",
+      "to_city": "Milan",
+      "to_country": "Italy",
+      "to_cc": "IT",
+      "to_coord": [
+        8.7124,
+        45.6274
+      ],
+      "km": 8149,
+      "min": 660,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PVG",
+      "from_city": "Shanghai",
+      "from_coord": [
+        121.8053,
+        31.1433
+      ],
+      "to_iata": "ARN",
+      "to_city": "Stockholm",
+      "to_country": "Sweden",
+      "to_cc": "SE",
+      "to_coord": [
+        17.9304,
+        59.6498
+      ],
+      "km": 7796,
+      "min": 680,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Eastern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PVG",
+      "from_city": "Shanghai",
+      "from_coord": [
+        121.8053,
+        31.1433
+      ],
+      "to_iata": "ATH",
+      "to_city": "Athens",
+      "to_country": "Greece",
+      "to_cc": "GR",
+      "to_coord": [
+        23.9465,
+        37.9363
+      ],
+      "km": 8575,
+      "min": 705,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Juneyao Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PVG",
+      "from_city": "Shanghai",
+      "from_coord": [
+        121.8053,
+        31.1433
+      ],
+      "to_iata": "BCN",
+      "to_city": "Barcelona",
+      "to_country": "Spain",
+      "to_cc": "ES",
+      "to_coord": [
+        2.0759,
+        41.303
+      ],
+      "km": 9885,
+      "min": 800,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China",
+        "China Eastern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PVG",
+      "from_city": "Shanghai",
+      "from_coord": [
+        121.8053,
+        31.1433
+      ],
+      "to_iata": "BRU",
+      "to_city": "Brussels",
+      "to_country": "Belgium",
+      "to_cc": "BE",
+      "to_coord": [
+        4.4836,
+        50.8972
+      ],
+      "km": 9045,
+      "min": 720,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Hainan Airlines",
+        "Juneyao Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PVG",
+      "from_city": "Shanghai",
+      "from_coord": [
+        121.8053,
+        31.1433
+      ],
+      "to_iata": "BUD",
+      "to_city": "Budapest",
+      "to_country": "Hungary",
+      "to_cc": "HU",
+      "to_coord": [
+        19.2616,
+        47.433
+      ],
+      "km": 8382,
+      "min": 735,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Shanghai Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PVG",
+      "from_city": "Shanghai",
+      "from_coord": [
+        121.8053,
+        31.1433
+      ],
+      "to_iata": "CPH",
+      "to_city": "Copenhagen",
+      "to_country": "Denmark",
+      "to_cc": "DK",
+      "to_coord": [
+        12.6476,
+        55.6291
+      ],
+      "km": 8295,
+      "min": 705,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Eastern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PVG",
+      "from_city": "Shanghai",
+      "from_coord": [
+        121.8053,
+        31.1433
+      ],
+      "to_iata": "DUB",
+      "to_city": "Dublin",
+      "to_country": "Ireland",
+      "to_cc": "IE",
+      "to_coord": [
+        -6.2436,
+        53.4273
+      ],
+      "km": 9383,
+      "min": 810,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Eastern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PVG",
+      "from_city": "Shanghai",
+      "from_coord": [
+        121.8053,
+        31.1433
+      ],
+      "to_iata": "FCO",
+      "to_city": "Rome",
+      "to_country": "Italy",
+      "to_cc": "IT",
+      "to_coord": [
+        12.2503,
+        41.7946
+      ],
+      "km": 9189,
+      "min": 765,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Eastern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PVG",
+      "from_city": "Shanghai",
+      "from_coord": [
+        121.8053,
+        31.1433
+      ],
+      "to_iata": "GVA",
+      "to_city": "Geneva",
+      "to_country": "Switzerland",
+      "to_cc": "CH",
+      "to_coord": [
+        6.1058,
+        46.2296
+      ],
+      "km": 9282,
+      "min": 740,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Eastern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PVG",
+      "from_city": "Shanghai",
+      "from_coord": [
+        121.8053,
+        31.1433
+      ],
+      "to_iata": "LGW",
+      "to_city": "London",
+      "to_country": "United Kingdom",
+      "to_cc": "GB",
+      "to_coord": [
+        -0.1774,
+        51.1508
+      ],
+      "km": 9272,
+      "min": 740,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Eastern Airlines",
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PVG",
+      "from_city": "Shanghai",
+      "from_coord": [
+        121.8053,
+        31.1433
+      ],
+      "to_iata": "MAD",
+      "to_city": "Madrid",
+      "to_country": "Spain",
+      "to_cc": "ES",
+      "to_coord": [
+        -3.5645,
+        40.4903
+      ],
+      "km": 10290,
+      "min": 835,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Eastern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PVG",
+      "from_city": "Shanghai",
+      "from_coord": [
+        121.8053,
+        31.1433
+      ],
+      "to_iata": "MAN",
+      "to_city": "Manchester",
+      "to_country": "United Kingdom",
+      "to_cc": "GB",
+      "to_coord": [
+        -2.2734,
+        53.3629
+      ],
+      "km": 9205,
+      "min": 740,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Juneyao Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PVG",
+      "from_city": "Shanghai",
+      "from_coord": [
+        121.8053,
+        31.1433
+      ],
+      "to_iata": "MRS",
+      "to_city": "Marseille",
+      "to_country": "France",
+      "to_cc": "FR",
+      "to_coord": [
+        5.2221,
+        43.4418
+      ],
+      "km": 9533,
+      "min": 750,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Shanghai Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PVG",
+      "from_city": "Shanghai",
+      "from_coord": [
+        121.8053,
+        31.1433
+      ],
+      "to_iata": "MXP",
+      "to_city": "Milan",
+      "to_country": "Italy",
+      "to_cc": "IT",
+      "to_coord": [
+        8.7124,
+        45.6274
+      ],
+      "km": 9165,
+      "min": 750,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China",
+        "China Eastern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PVG",
+      "from_city": "Shanghai",
+      "from_coord": [
+        121.8053,
+        31.1433
+      ],
+      "to_iata": "VCE",
+      "to_city": "Venice",
+      "to_country": "Italy",
+      "to_cc": "IT",
+      "to_coord": [
+        12.3379,
+        45.5023
+      ],
+      "km": 8945,
+      "min": 740,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Eastern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "SHE",
+      "from_city": "Shenyang",
+      "from_coord": [
+        123.4857,
+        41.635
+      ],
+      "to_iata": "FRA",
+      "to_city": "Frankfurt",
+      "to_country": "Germany",
+      "to_cc": "DE",
+      "to_coord": [
+        8.5737,
+        50.049
+      ],
+      "km": 8040,
+      "min": 640,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Southern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "SZX",
+      "from_city": "Shenzhen",
+      "from_coord": [
+        113.8108,
+        22.6394
+      ],
+      "to_iata": "BCN",
+      "to_city": "Barcelona",
+      "to_country": "Spain",
+      "to_cc": "ES",
+      "to_coord": [
+        2.0759,
+        41.303
+      ],
+      "km": 10042,
+      "min": 835,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Shenzhen Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "SZX",
+      "from_city": "Shenzhen",
+      "from_coord": [
+        113.8108,
+        22.6394
+      ],
+      "to_iata": "BRU",
+      "to_city": "Brussels",
+      "to_country": "Belgium",
+      "to_cc": "BE",
+      "to_coord": [
+        4.4836,
+        50.8972
+      ],
+      "km": 9346,
+      "min": 740,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Hainan Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "SZX",
+      "from_city": "Shenzhen",
+      "from_coord": [
+        113.8108,
+        22.6394
+      ],
+      "to_iata": "BUD",
+      "to_city": "Budapest",
+      "to_country": "Hungary",
+      "to_cc": "HU",
+      "to_coord": [
+        19.2616,
+        47.433
+      ],
+      "km": 8517,
+      "min": 715,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Hainan Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "SZX",
+      "from_city": "Shenzhen",
+      "from_coord": [
+        113.8108,
+        22.6394
+      ],
+      "to_iata": "CDG",
+      "to_city": "Paris",
+      "to_country": "France",
+      "to_cc": "FR",
+      "to_coord": [
+        2.567,
+        49.0032
+      ],
+      "km": 9570,
+      "min": 760,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Hainan Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "SZX",
+      "from_city": "Shenzhen",
+      "from_coord": [
+        113.8108,
+        22.6394
+      ],
+      "to_iata": "FCO",
+      "to_city": "Rome",
+      "to_country": "Italy",
+      "to_cc": "IT",
+      "to_coord": [
+        12.2503,
+        41.7946
+      ],
+      "km": 9266,
+      "min": 760,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Hainan Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "SZX",
+      "from_city": "Shenzhen",
+      "from_coord": [
+        113.8108,
+        22.6394
+      ],
+      "to_iata": "FRA",
+      "to_city": "Frankfurt",
+      "to_country": "Germany",
+      "to_cc": "DE",
+      "to_coord": [
+        8.5737,
+        50.049
+      ],
+      "km": 9132,
+      "min": 735,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "SZX",
+      "from_city": "Shenzhen",
+      "from_coord": [
+        113.8108,
+        22.6394
+      ],
+      "to_iata": "LHR",
+      "to_city": "London",
+      "to_country": "United Kingdom",
+      "to_cc": "GB",
+      "to_coord": [
+        -0.4536,
+        51.4696
+      ],
+      "km": 9610,
+      "min": 795,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Shenzhen Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "SZX",
+      "from_city": "Shenzhen",
+      "from_coord": [
+        113.8108,
+        22.6394
+      ],
+      "to_iata": "MAD",
+      "to_city": "Madrid",
+      "to_country": "Spain",
+      "to_cc": "ES",
+      "to_coord": [
+        -3.5645,
+        40.4903
+      ],
+      "km": 10490,
+      "min": 845,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Hainan Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "SZX",
+      "from_city": "Shenzhen",
+      "from_coord": [
+        113.8108,
+        22.6394
+      ],
+      "to_iata": "MXP",
+      "to_city": "Milan",
+      "to_country": "Italy",
+      "to_cc": "IT",
+      "to_coord": [
+        8.7124,
+        45.6274
+      ],
+      "km": 9340,
+      "min": 750,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Hainan Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "SZX",
+      "from_city": "Shenzhen",
+      "from_coord": [
+        113.8108,
+        22.6394
+      ],
+      "to_iata": "VIE",
+      "to_city": "Vienna",
+      "to_country": "Austria",
+      "to_cc": "AT",
+      "to_coord": [
+        16.5636,
+        48.1197
+      ],
+      "km": 8681,
+      "min": 715,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Hainan Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "TAO",
+      "from_city": "Qingdao",
+      "from_coord": [
+        120.0883,
+        36.3619
+      ],
+      "to_iata": "LHR",
+      "to_city": "London",
+      "to_country": "United Kingdom",
+      "to_cc": "GB",
+      "to_coord": [
+        -0.4536,
+        51.4696
+      ],
+      "km": 8688,
+      "min": 725,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Beijing Capital Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "TFU",
+      "from_city": "Chengdu",
+      "from_coord": [
+        104.4419,
+        30.3142
+      ],
+      "to_iata": "BRU",
+      "to_city": "Brussels",
+      "to_country": "Belgium",
+      "to_cc": "BE",
+      "to_coord": [
+        4.4836,
+        50.8972
+      ],
+      "km": 8100,
+      "min": 670,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "TFU",
+      "from_city": "Chengdu",
+      "from_coord": [
+        104.4419,
+        30.3142
+      ],
+      "to_iata": "CDG",
+      "to_city": "Paris",
+      "to_country": "France",
+      "to_cc": "FR",
+      "to_coord": [
+        2.567,
+        49.0032
+      ],
+      "km": 8320,
+      "min": 675,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "TFU",
+      "from_city": "Chengdu",
+      "from_coord": [
+        104.4419,
+        30.3142
+      ],
+      "to_iata": "FCO",
+      "to_city": "Rome",
+      "to_country": "Italy",
+      "to_cc": "IT",
+      "to_coord": [
+        12.2503,
+        41.7946
+      ],
+      "km": 8004,
+      "min": 680,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Sichuan Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "TFU",
+      "from_city": "Chengdu",
+      "from_coord": [
+        104.4419,
+        30.3142
+      ],
+      "to_iata": "FRA",
+      "to_city": "Frankfurt",
+      "to_country": "Germany",
+      "to_cc": "DE",
+      "to_coord": [
+        8.5737,
+        50.049
+      ],
+      "km": 7880,
+      "min": 695,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "TFU",
+      "from_city": "Chengdu",
+      "from_coord": [
+        104.4419,
+        30.3142
+      ],
+      "to_iata": "LGW",
+      "to_city": "London",
+      "to_country": "United Kingdom",
+      "to_cc": "GB",
+      "to_coord": [
+        -0.1774,
+        51.1508
+      ],
+      "km": 8373,
+      "min": 693,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "TFU",
+      "from_city": "Chengdu",
+      "from_coord": [
+        104.4419,
+        30.3142
+      ],
+      "to_iata": "LHR",
+      "to_city": "London",
+      "to_country": "United Kingdom",
+      "to_cc": "GB",
+      "to_coord": [
+        -0.4536,
+        51.4696
+      ],
+      "km": 8372,
+      "min": 680,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "TFU",
+      "from_city": "Chengdu",
+      "from_coord": [
+        104.4419,
+        30.3142
+      ],
+      "to_iata": "MAD",
+      "to_city": "Madrid",
+      "to_country": "Spain",
+      "to_cc": "ES",
+      "to_coord": [
+        -3.5645,
+        40.4903
+      ],
+      "km": 9229,
+      "min": 730,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Sichuan Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "TFU",
+      "from_city": "Chengdu",
+      "from_coord": [
+        104.4419,
+        30.3142
+      ],
+      "to_iata": "MXP",
+      "to_city": "Milan",
+      "to_country": "Italy",
+      "to_cc": "IT",
+      "to_coord": [
+        8.7124,
+        45.6274
+      ],
+      "km": 8080,
+      "min": 695,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Air China"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "TFU",
+      "from_city": "Chengdu",
+      "from_coord": [
+        104.4419,
+        30.3142
+      ],
+      "to_iata": "VIE",
+      "to_city": "Vienna",
+      "to_country": "Austria",
+      "to_cc": "AT",
+      "to_coord": [
+        16.5636,
+        48.1197
+      ],
+      "km": 7421,
+      "min": 630,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Hainan Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "URC",
+      "from_city": "Urumqi",
+      "from_coord": [
+        87.4751,
+        43.9013
+      ],
+      "to_iata": "FRA",
+      "to_city": "Frankfurt",
+      "to_country": "Germany",
+      "to_cc": "DE",
+      "to_coord": [
+        8.5737,
+        50.049
+      ],
+      "km": 5758,
+      "min": 490,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Southern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "WNZ",
+      "from_city": "Wenzhou",
+      "from_coord": [
+        120.8474,
+        27.9157
+      ],
+      "to_iata": "FCO",
+      "to_city": "Rome",
+      "to_country": "Italy",
+      "to_cc": "IT",
+      "to_coord": [
+        12.2503,
+        41.7946
+      ],
+      "km": 9375,
+      "min": 795,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Eastern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "WNZ",
+      "from_city": "Wenzhou",
+      "from_coord": [
+        120.8474,
+        27.9157
+      ],
+      "to_iata": "MAD",
+      "to_city": "Madrid",
+      "to_country": "Spain",
+      "to_cc": "ES",
+      "to_coord": [
+        -3.5645,
+        40.4903
+      ],
+      "km": 10511,
+      "min": 860,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Eastern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "WUH",
+      "from_city": "Wuhan",
+      "from_coord": [
+        114.2176,
+        30.7768
+      ],
+      "to_iata": "LHR",
+      "to_city": "London",
+      "to_country": "United Kingdom",
+      "to_cc": "GB",
+      "to_coord": [
+        -0.4536,
+        51.4696
+      ],
+      "km": 8894,
+      "min": 700,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Southern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "XIY",
+      "from_city": "Xian",
+      "from_coord": [
+        108.7609,
+        34.4384
+      ],
+      "to_iata": "BUD",
+      "to_city": "Budapest",
+      "to_country": "Hungary",
+      "to_cc": "HU",
+      "to_coord": [
+        19.2616,
+        47.433
+      ],
+      "km": 7253,
+      "min": 650,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Shanghai Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "XIY",
+      "from_city": "Xian",
+      "from_coord": [
+        108.7609,
+        34.4384
+      ],
+      "to_iata": "CDG",
+      "to_city": "Paris",
+      "to_country": "France",
+      "to_cc": "FR",
+      "to_coord": [
+        2.567,
+        49.0032
+      ],
+      "km": 8246,
+      "min": 655,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Hainan Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "XIY",
+      "from_city": "Xian",
+      "from_coord": [
+        108.7609,
+        34.4384
+      ],
+      "to_iata": "LHR",
+      "to_city": "London",
+      "to_country": "United Kingdom",
+      "to_cc": "GB",
+      "to_coord": [
+        -0.4536,
+        51.4696
+      ],
+      "km": 8263,
+      "min": 685,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Tianjin Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "XIY",
+      "from_city": "Xian",
+      "from_coord": [
+        108.7609,
+        34.4384
+      ],
+      "to_iata": "MXP",
+      "to_city": "Milan",
+      "to_country": "Italy",
+      "to_cc": "IT",
+      "to_coord": [
+        8.7124,
+        45.6274
+      ],
+      "km": 8061,
+      "min": 708,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Eastern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "XIY",
+      "from_city": "Xian",
+      "from_coord": [
+        108.7609,
+        34.4384
+      ],
+      "to_iata": "VIE",
+      "to_city": "Vienna",
+      "to_country": "Austria",
+      "to_cc": "AT",
+      "to_coord": [
+        16.5636,
+        48.1197
+      ],
+      "km": 7403,
+      "min": 653,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "China Eastern Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "XMN",
+      "from_city": "Xiamen",
+      "from_coord": [
+        118.1342,
+        24.5431
+      ],
+      "to_iata": "AMS",
+      "to_city": "Amsterdam",
+      "to_country": "Netherlands",
+      "to_cc": "NL",
+      "to_coord": [
+        4.7634,
+        52.3091
+      ],
+      "km": 9334,
+      "min": 740,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Xiamen Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "XMN",
+      "from_city": "Xiamen",
+      "from_coord": [
+        118.1342,
+        24.5431
+      ],
+      "to_iata": "CDG",
+      "to_city": "Paris",
+      "to_country": "France",
+      "to_cc": "FR",
+      "to_coord": [
+        2.567,
+        49.0032
+      ],
+      "km": 9668,
+      "min": 770,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Xiamen Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "XMN",
+      "from_city": "Xiamen",
+      "from_coord": [
+        118.1342,
+        24.5431
+      ],
+      "to_iata": "LHR",
+      "to_city": "London",
+      "to_country": "United Kingdom",
+      "to_cc": "GB",
+      "to_coord": [
+        -0.4536,
+        51.4696
+      ],
+      "km": 9682,
+      "min": 765,
+      "dominance": "cn_only",
+      "cn_carriers": [
+        "Xiamen Airlines"
+      ],
+      "eu_carriers": []
+    },
+    {
+      "from_iata": "PEK",
+      "from_city": "Beijing",
+      "from_coord": [
+        116.5871,
+        40.0785
+      ],
+      "to_iata": "AMS",
+      "to_city": "Amsterdam",
+      "to_country": "Netherlands",
+      "to_cc": "NL",
+      "to_coord": [
+        4.7634,
+        52.3091
+      ],
+      "km": 7848,
+      "min": 745,
+      "dominance": "eu_only",
+      "cn_carriers": [],
+      "eu_carriers": [
+        "KLM"
+      ]
+    },
+    {
+      "from_iata": "PVG",
+      "from_city": "Shanghai",
+      "from_coord": [
+        121.8053,
+        31.1433
+      ],
+      "to_iata": "BEG",
+      "to_city": "Belgrade",
+      "to_country": "Republic of Serbia",
+      "to_cc": "RS",
+      "to_coord": [
+        20.2914,
+        44.8194
+      ],
+      "km": 8459,
+      "min": 715,
+      "dominance": "eu_only",
+      "cn_carriers": [],
+      "eu_carriers": [
+        "Air Serbia"
+      ]
+    },
+    {
+      "from_iata": "PVG",
+      "from_city": "Shanghai",
+      "from_coord": [
+        121.8053,
+        31.1433
+      ],
+      "to_iata": "VIE",
+      "to_city": "Vienna",
+      "to_country": "Austria",
+      "to_cc": "AT",
+      "to_coord": [
+        16.5636,
+        48.1197
+      ],
+      "km": 8516,
+      "min": 745,
+      "dominance": "eu_only",
+      "cn_carriers": [],
+      "eu_carriers": [
+        "Austrian Airlines"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7002 @@
+[
+  {
+    "iata": "PVG",
+    "icao": "ZSPD",
+    "province": "上海市",
+    "city": "上海市/|}",
+    "name_cn": "上海浦东国际机场",
+    "named_international": "是",
+    "category": "1A_真国际枢纽/干线(名带国际·外国客运≥10城)",
+    "foreign_pax_dests_2026": 97,
+    "hkmotw_pax_dests_2026": 4,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "84,994,548",
+    "en_foreign_routes": {
+      "Abu Dhabi": [
+        "China Eastern Airlines",
+        "Etihad Airways"
+      ],
+      "Addis Ababa": [
+        "Ethiopian Airlines"
+      ],
+      "Adelaide": [
+        "China Eastern Airlines"
+      ],
+      "Algiers": [
+        "Air Algérie"
+      ],
+      "Almaty": [
+        "Air Astana",
+        "China Eastern Airlines"
+      ],
+      "Amsterdam": [
+        "China Eastern Airlines",
+        "KLM"
+      ],
+      "Athens": [
+        "Juneyao Air"
+      ],
+      "Auckland": [
+        "Air New Zealand",
+        "China Eastern Airlines"
+      ],
+      "Bahrain": [
+        "Gulf Air"
+      ],
+      "Bangkok–Don Mueang": [
+        "Thai Lion Air"
+      ],
+      "Bangkok–Suvarnabhumi": [
+        "Air China",
+        "China Eastern Airlines",
+        "Juneyao Air",
+        "Spring Airlines",
+        "Thai VietJet Air"
+      ],
+      "Barcelona": [
+        "Air China",
+        "China Eastern Airlines"
+      ],
+      "Belgrade": [
+        "Air Serbia"
+      ],
+      "Brisbane": [
+        "China Eastern Airlines"
+      ],
+      "Brussels": [
+        "Hainan Airlines",
+        "Juneyao Air"
+      ],
+      "Budapest": [
+        "Shandong Airlines"
+      ],
+      "Buenos Aires–Ezeiza": [
+        "China Eastern Airlines"
+      ],
+      "Busan": [
+        "China Eastern Airlines",
+        "Jeju Air",
+        "Korean Air",
+        "Shandong Airlines",
+        "Spring Airlines"
+      ],
+      "Cairo": [
+        "China Eastern Airlines",
+        "Egyptair"
+      ],
+      "Casablanca": [
+        "Shandong Airlines"
+      ],
+      "Cebu": [
+        "Cebu Pacific",
+        "China Eastern Airlines"
+      ],
+      "Chiang Mai": [
+        "China Eastern Airlines",
+        "Spring Airlines"
+      ],
+      "Colombo–Bandaranaike": [
+        "China Eastern Airlines"
+      ],
+      "Copenhagen": [
+        "China Eastern Airlines"
+      ],
+      "Daegu": [
+        "China Eastern Airlines"
+      ],
+      "Dallas/Fort Worth": [
+        "American Airlines"
+      ],
+      "Delhi–Indira Gandhi": [
+        "Air India",
+        "China Eastern Airlines"
+      ],
+      "Denpasar": [
+        "China Eastern Airlines",
+        "Juneyao Air"
+      ],
+      "Detroit": [
+        "Delta Air Lines"
+      ],
+      "Doha": [
+        "Qatar Airways"
+      ],
+      "Dubai–International": [
+        "China Eastern Airlines",
+        "Emirates"
+      ],
+      "Dublin": [
+        "China Eastern Airlines"
+      ],
+      "Frankfurt": [
+        "Air China",
+        "China Eastern Airlines",
+        "Lufthansa"
+      ],
+      "Fukuoka": [
+        "Air China",
+        "China Eastern Airlines",
+        "Spring Airlines"
+      ],
+      "Geneva": [
+        "China Eastern Airlines"
+      ],
+      "Hanoi": [
+        "Air China",
+        "China Eastern Airlines",
+        "Juneyao Air",
+        "Sun PhuQuoc Airways",
+        "Vietnam Airlines"
+      ],
+      "Helsinki": [
+        "Juneyao Air"
+      ],
+      "Hiroshima": [
+        "China Eastern Airlines"
+      ],
+      "Ho Chi Minh City": [
+        "China Eastern Airlines",
+        "China Southern Airlines",
+        "Juneyao Air",
+        "Spring Airlines",
+        "Sun PhuQuoc Airways",
+        "Urumqi Air"
+      ],
+      "Irkutsk": [
+        "S7 Airlines"
+      ],
+      "Istanbul": [
+        "China Eastern Airlines",
+        "Turkish Airlines"
+      ],
+      "Jakarta–Soekarno-Hatta": [
+        "China Eastern Airlines",
+        "Garuda Indonesia"
+      ],
+      "Jeju": [
+        "China Eastern Airlines",
+        "Eastar Jet",
+        "Jin Air",
+        "Juneyao Air",
+        "Spring Airlines"
+      ],
+      "Kathmandu": [
+        "Himalaya Airlines"
+      ],
+      "Kazan": [
+        "China Eastern Airlines"
+      ],
+      "Khabarovsk": [
+        "Aurora"
+      ],
+      "Kota Kinabalu": [
+        "AirAsia",
+        "Shandong Airlines"
+      ],
+      "Krasnoyarsk–International": [
+        "Rossiya Airlines"
+      ],
+      "Kuala Lumpur–International": [
+        "AirAsia X",
+        "Batik Air Malaysia",
+        "China Eastern Airlines",
+        "Juneyao Air",
+        "Malaysia Airlines",
+        "Shandong Airlines",
+        "Spring Airlines"
+      ],
+      "London–Gatwick": [
+        "Air China",
+        "China Eastern Airlines"
+      ],
+      "London–Heathrow": [
+        "British Airways",
+        "China Eastern Airlines"
+      ],
+      "Los Angeles": [
+        "China Eastern Airlines",
+        "Delta Air Lines",
+        "United Airlines"
+      ],
+      "Madrid": [
+        "China Eastern Airlines"
+      ],
+      "Malé": [
+        "China Eastern Airlines"
+      ],
+      "Manado": [
+        "TransNusa"
+      ],
+      "Manchester": [
+        "Juneyao Air"
+      ],
+      "Manila": [
+        "Cebu Pacific",
+        "China Eastern Airlines",
+        "Philippine Airlines"
+      ],
+      "Marseille": [
+        "Shandong Airlines"
+      ],
+      "Melbourne": [
+        "China Eastern Airlines",
+        "Juneyao Air"
+      ],
+      "Milan–Malpensa": [
+        "Air China",
+        "China Eastern Airlines"
+      ],
+      "Moscow–Sheremetyevo": [
+        "Aeroflot",
+        "China Eastern Airlines"
+      ],
+      "Munich": [
+        "Air China",
+        "Lufthansa"
+      ],
+      "Nagoya–Centrair": [
+        "China Eastern Airlines",
+        "Juneyao Air",
+        "Shandong Airlines"
+      ],
+      "Naha": [
+        "China Eastern Airlines",
+        "Spring Airlines"
+      ],
+      "New York–JFK": [
+        "China Eastern Airlines"
+      ],
+      "Novosibirsk": [
+        "S7 Airlines"
+      ],
+      "Osaka–Kansai": [
+        "All Nippon Airways",
+        "China Eastern Airlines",
+        "Japan Airlines",
+        "Juneyao Air",
+        "Peach",
+        "Shandong Airlines",
+        "Spring Airlines"
+      ],
+      "Paris–Charles de Gaulle": [
+        "Air France",
+        "China Eastern Airlines"
+      ],
+      "Penang": [
+        "China Eastern Airlines",
+        "Juneyao Air",
+        "Shandong Airlines",
+        "Spring Airlines"
+      ],
+      "Phnom Penh": [
+        "China Eastern Airlines",
+        "Spring Airlines"
+      ],
+      "Phuket": [
+        "China Eastern Airlines",
+        "Shandong Airlines"
+      ],
+      "Riyadh": [
+        "China Eastern Airlines"
+      ],
+      "Rome–Fiumicino": [
+        "China Eastern Airlines"
+      ],
+      "Saint Petersburg": [
+        "China Eastern Airlines"
+      ],
+      "San Francisco": [
+        "China Eastern Airlines",
+        "United Airlines"
+      ],
+      "Sapporo–Chitose": [
+        "China Eastern Airlines",
+        "Japan Airlines",
+        "Juneyao Air",
+        "Spring Airlines"
+      ],
+      "Seattle/Tacoma": [
+        "Delta Air Lines"
+      ],
+      "Sendai": [
+        "Air China"
+      ],
+      "Seoul–Incheon": [
+        "China Eastern Airlines",
+        "Eastar Jet",
+        "Korean Air",
+        "Spring Airlines"
+      ],
+      "Singapore": [
+        "Air China",
+        "Juneyao Air",
+        "Shandong Airlines",
+        "Singapore Airlines",
+        "Spring Airlines"
+      ],
+      "Stockholm–Arlanda": [
+        "China Eastern Airlines"
+      ],
+      "Sydney–Kingsford Smith": [
+        "China Eastern Airlines",
+        "Juneyao Air"
+      ],
+      "Tashkent": [
+        "China Eastern Airlines"
+      ],
+      "Tbilisi": [
+        "China Eastern Airlines"
+      ],
+      "Tehran–Imam Khomeini": [
+        "Mahan Air"
+      ],
+      "Tokyo–Haneda": [
+        "All Nippon Airways",
+        "China Eastern Airlines",
+        "Japan Airlines",
+        "Juneyao Air",
+        "Peach",
+        "Shandong Airlines",
+        "Spring Airlines"
+      ],
+      "Tokyo–Narita": [
+        "Air China",
+        "All Nippon Airways",
+        "China Eastern Airlines",
+        "China Southern Airlines",
+        "Japan Airlines",
+        "Jetstar Japan",
+        "Juneyao Air",
+        "Spring Airlines",
+        "Spring Japan"
+      ],
+      "Toronto–Pearson": [
+        "Air Canada",
+        "China Eastern Airlines"
+      ],
+      "Ulaanbaatar": [
+        "Spring Airlines"
+      ],
+      "Vancouver": [
+        "Air Canada",
+        "China Eastern Airlines"
+      ],
+      "Venice": [
+        "China Eastern Airlines"
+      ],
+      "Vienna": [
+        "Austrian Airlines"
+      ],
+      "Vientiane": [
+        "China Eastern Airlines",
+        "Lao Airlines"
+      ],
+      "Vladivostok": [
+        "Rossiya Airlines",
+        "S7 Airlines"
+      ],
+      "Yuzhno-Sakhalinsk": [
+        "Aurora"
+      ],
+      "Zurich": [
+        "China Eastern Airlines"
+      ],
+      "Şymkent": [
+        "SCAT Airlines"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Cathay Pacific",
+        "China Eastern Airlines",
+        "Hong Kong Airlines",
+        "Shandong Airlines"
+      ],
+      "Kaohsiung": [
+        "China Airlines",
+        "EVA Air",
+        "Juneyao Air"
+      ],
+      "Macau": [
+        "Air Macau",
+        "China Eastern Airlines",
+        "Spring Airlines"
+      ],
+      "Taipei–Taoyuan": [
+        "Air China",
+        "China Airlines",
+        "China Eastern Airlines",
+        "Juneyao Air"
+      ]
+    },
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "CAN",
+    "icao": "ZGGG",
+    "province": "广东省",
+    "city": "广州市",
+    "name_cn": "广州白云国际机场",
+    "named_international": "是",
+    "category": "1A_真国际枢纽/干线(名带国际·外国客运≥10城)",
+    "foreign_pax_dests_2026": 87,
+    "hkmotw_pax_dests_2026": 3,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "83,582,952",
+    "en_foreign_routes": {
+      "Abu Dhabi": [
+        "Etihad Airways"
+      ],
+      "Addis Ababa": [
+        "China Southern Airlines",
+        "Ethiopian Airlines"
+      ],
+      "Adelaide": [
+        "China Southern Airlines"
+      ],
+      "Algiers": [
+        "Air Algérie"
+      ],
+      "Almaty": [
+        "Air Astana",
+        "China Southern Airlines"
+      ],
+      "Amsterdam": [
+        "China Southern Airlines"
+      ],
+      "Astana": [
+        "Air Astana"
+      ],
+      "Auckland": [
+        "China Southern Airlines"
+      ],
+      "Baghdad": [
+        "Iraqi Airways"
+      ],
+      "Bahrain": [
+        "Gulf Air"
+      ],
+      "Bangkok–Don Mueang": [
+        "Thai AirAsia"
+      ],
+      "Bangkok–Suvarnabhumi": [
+        "9 Air",
+        "China Eastern Airlines",
+        "China Southern Airlines",
+        "Kenya Airways",
+        "Spring Airlines",
+        "Thai Airways International",
+        "Thai VietJet Air"
+      ],
+      "Belgrade": [
+        "China Southern Airlines"
+      ],
+      "Bishkek": [
+        "China Southern Airlines"
+      ],
+      "Brisbane": [
+        "China Southern Airlines"
+      ],
+      "Budapest": [
+        "China Southern Airlines"
+      ],
+      "Busan": [
+        "Air Busan"
+      ],
+      "Cairo": [
+        "Egyptair"
+      ],
+      "Cebu": [
+        "China Southern Airlines"
+      ],
+      "Chiang Mai": [
+        "China Southern Airlines",
+        "Spring Airlines"
+      ],
+      "Christchurch": [
+        "China Southern Airlines"
+      ],
+      "Colombo–Bandaranaike": [
+        "SriLankan Airlines"
+      ],
+      "Dar es Salaam": [
+        "Air Tanzania"
+      ],
+      "Delhi–Indira Gandhi": [
+        "China Southern Airlines",
+        "IndiGo"
+      ],
+      "Denpasar": [
+        "China Southern Airlines",
+        "TransNusa"
+      ],
+      "Dhaka": [
+        "China Southern Airlines"
+      ],
+      "Doha": [
+        "China Southern Airlines",
+        "Qatar Airways"
+      ],
+      "Dubai–International": [
+        "China Southern Airlines",
+        "Emirates"
+      ],
+      "Frankfurt": [
+        "China Southern Airlines"
+      ],
+      "Hai Phong": [
+        "Shenzhen Airlines"
+      ],
+      "Hanoi": [
+        "China Southern Airlines",
+        "Shenzhen Airlines",
+        "VietJet Air",
+        "Vietnam Airlines"
+      ],
+      "Ho Chi Minh City": [
+        "China Southern Airlines",
+        "Spring Airlines",
+        "VietJet Air"
+      ],
+      "Irkutsk": [
+        "S7 Airlines"
+      ],
+      "Islamabad": [
+        "China Southern Airlines"
+      ],
+      "Istanbul": [
+        "China Southern Airlines",
+        "Turkish Airlines"
+      ],
+      "Jakarta–Soekarno-Hatta": [
+        "9 Air",
+        "China Southern Airlines",
+        "Spring Airlines",
+        "TransNusa"
+      ],
+      "Jeddah": [
+        "Saudia"
+      ],
+      "Jeju": [
+        "China Southern Airlines",
+        "Spring Airlines"
+      ],
+      "Johor Bahru": [
+        "AirAsia"
+      ],
+      "Kathmandu": [
+        "China Southern Airlines",
+        "Nepal Airlines"
+      ],
+      "Kota Kinabalu": [
+        "AirAsia",
+        "China Southern Airlines"
+      ],
+      "Krasnoyarsk–International": [
+        "Rossiya Airlines"
+      ],
+      "Kuala Lumpur–International": [
+        "9 Air",
+        "AirAsia",
+        "Batik Air Malaysia",
+        "China Southern Airlines",
+        "Malaysia Airlines",
+        "Spring Airlines"
+      ],
+      "Kuching": [
+        "Batik Air Malaysia"
+      ],
+      "Kuwait City": [
+        "Kuwait Airways"
+      ],
+      "Lahore": [
+        "China Southern Airlines"
+      ],
+      "Langkawi": [
+        "China Southern Airlines"
+      ],
+      "London–Gatwick": [
+        "China Southern Airlines"
+      ],
+      "London–Heathrow": [
+        "China Southern Airlines"
+      ],
+      "Los Angeles": [
+        "China Southern Airlines"
+      ],
+      "Luanda–Agostinho Neto": [
+        "TAAG Angola Airlines"
+      ],
+      "Luxembourg": [
+        "China Southern Airlines"
+      ],
+      "Madrid": [
+        "China Southern Airlines"
+      ],
+      "Manado": [
+        "China Southern Airlines",
+        "EVA Air",
+        "TransNusa"
+      ],
+      "Manila": [
+        "Cebu Pacific",
+        "China Southern Airlines"
+      ],
+      "Melbourne": [
+        "China Southern Airlines"
+      ],
+      "Moscow–Sheremetyevo": [
+        "Aeroflot",
+        "China Southern Airlines"
+      ],
+      "Nairobi–Jomo Kenyatta": [
+        "China Southern Airlines",
+        "Kenya Airways"
+      ],
+      "New York–JFK": [
+        "China Southern Airlines"
+      ],
+      "Nha Trang": [
+        "China Southern Airlines"
+      ],
+      "Novosibirsk": [
+        "S7 Airlines"
+      ],
+      "Osaka–Kansai": [
+        "9 Air",
+        "China Southern Airlines"
+      ],
+      "Pakse": [
+        "Lao Airlines"
+      ],
+      "Palu": [
+        "China Southern Airlines",
+        "EVA Air"
+      ],
+      "Paris–Charles de Gaulle": [
+        "China Southern Airlines"
+      ],
+      "Penang": [
+        "China Southern Airlines"
+      ],
+      "Perth": [
+        "China Southern Airlines"
+      ],
+      "Phnom Penh": [
+        "Air Cambodia",
+        "Cambodia Airways",
+        "China Southern Airlines"
+      ],
+      "Phuket": [
+        "China Southern Airlines",
+        "Spring Airlines"
+      ],
+      "Port Moresby": [
+        "China Southern Airlines"
+      ],
+      "Riyadh": [
+        "China Southern Airlines",
+        "Saudia"
+      ],
+      "San Francisco": [
+        "China Southern Airlines"
+      ],
+      "Seoul–Incheon": [
+        "China Southern Airlines",
+        "Korean Air"
+      ],
+      "Sihanoukville": [
+        "Cambodia Airways",
+        "Singapore Airlines"
+      ],
+      "Singapore": [
+        "9 Air",
+        "China Southern Airlines",
+        "Scoot",
+        "Singapore Airlines",
+        "Spring Airlines"
+      ],
+      "Surabaya": [
+        "China Southern Airlines"
+      ],
+      "Sydney–Kingsford Smith": [
+        "China Southern Airlines"
+      ],
+      "Tashkent": [
+        "Centrum Air",
+        "China Southern Airlines",
+        "Uzbekistan Airways"
+      ],
+      "Tehran–Imam Khomeini": [
+        "Mahan Air"
+      ],
+      "Tokyo–Haneda": [
+        "All Nippon Airways",
+        "China Southern Airlines",
+        "Japan Airlines"
+      ],
+      "Tokyo–Narita": [
+        "China Southern Airlines"
+      ],
+      "Toronto–Pearson": [
+        "China Southern Airlines"
+      ],
+      "Vancouver": [
+        "Air Canada",
+        "China Southern Airlines"
+      ],
+      "Vientiane": [
+        "9 Air",
+        "China Southern Airlines",
+        "Lao Airlines"
+      ],
+      "Vladivostok": [
+        "S7 Airlines"
+      ],
+      "Yangon": [
+        "China Southern Airlines"
+      ],
+      "Zanzibar": [
+        "Air Tanzania"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Cathay Pacific"
+      ],
+      "Macau": [
+        "China Southern Airlines"
+      ],
+      "Taipei–Taoyuan": [
+        "China Airlines",
+        "China Southern Airlines",
+        "EVA Air"
+      ]
+    },
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "PEK",
+    "icao": "ZBAA",
+    "province": "北京市",
+    "city": "北京市",
+    "name_cn": "北京首都国际机场",
+    "named_international": "是",
+    "category": "1A_真国际枢纽/干线(名带国际·外国客运≥10城)",
+    "foreign_pax_dests_2026": 77,
+    "hkmotw_pax_dests_2026": 3,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "70,742,712",
+    "en_foreign_routes": {
+      "Abu Dhabi": [
+        "Air China"
+      ],
+      "Addis Ababa": [
+        "Ethiopian Airlines"
+      ],
+      "Algiers": [
+        "Air Algérie"
+      ],
+      "Almaty": [
+        "Air China"
+      ],
+      "Amsterdam": [
+        "KLM"
+      ],
+      "Ashgabat": [
+        "Turkmenistan Airlines"
+      ],
+      "Baku": [
+        "Azerbaijan Airlines"
+      ],
+      "Bangkok–Suvarnabhumi": [
+        "Air China",
+        "Thai Airways International"
+      ],
+      "Basra": [
+        "Iraqi Airways"
+      ],
+      "Belgrade": [
+        "Grand China Air"
+      ],
+      "Berlin": [
+        "Grand China Air"
+      ],
+      "Bishkek": [
+        "Air China"
+      ],
+      "Boston": [
+        "Grand China Air"
+      ],
+      "Brussels": [
+        "Air China"
+      ],
+      "Bucharest–Otopeni": [
+        "Air China"
+      ],
+      "Budapest": [
+        "Air China"
+      ],
+      "Busan": [
+        "Korean Air"
+      ],
+      "Cairo": [
+        "Air China",
+        "Egyptair"
+      ],
+      "Copenhagen": [
+        "Air China"
+      ],
+      "Dar es Salaam": [
+        "Grand China Air"
+      ],
+      "Delhi–Indira Gandhi": [
+        "Air China"
+      ],
+      "Dhaka": [
+        "Air China"
+      ],
+      "Dubai–International": [
+        "Emirates"
+      ],
+      "Dublin": [
+        "Grand China Air"
+      ],
+      "Edinburgh": [
+        "Grand China Air"
+      ],
+      "Hanoi": [
+        "Air China",
+        "Vietnam Airlines"
+      ],
+      "Havana": [
+        "Air China"
+      ],
+      "Irkutsk": [
+        "Air China"
+      ],
+      "Istanbul": [
+        "Air China",
+        "Turkish Airlines"
+      ],
+      "Jeju": [
+        "Korean Air"
+      ],
+      "London–Gatwick": [
+        "Air China"
+      ],
+      "Los Angeles": [
+        "United Airlines"
+      ],
+      "Manila": [
+        "Philippine Airlines"
+      ],
+      "Melbourne": [
+        "Air China"
+      ],
+      "Montréal–Trudeau": [
+        "Air China"
+      ],
+      "Munich": [
+        "Air China",
+        "Lufthansa"
+      ],
+      "Oslo": [
+        "Grand China Air"
+      ],
+      "Paris–Charles de Gaulle": [
+        "Air France"
+      ],
+      "Phuket": [
+        "Air China"
+      ],
+      "Prague": [
+        "Grand China Air"
+      ],
+      "Pyongyang": [
+        "Air Koryo"
+      ],
+      "Reykjavik-Keflavík": [
+        "Air China"
+      ],
+      "Riyadh": [
+        "Air China"
+      ],
+      "Saint Petersburg": [
+        "Grand China Air"
+      ],
+      "San Francisco": [
+        "United Airlines"
+      ],
+      "Seattle/Tacoma": [
+        "Grand China Air"
+      ],
+      "Seoul–Gimpo": [
+        "Korean Air"
+      ],
+      "Seoul–Incheon": [
+        "Korean Air"
+      ],
+      "Singapore": [
+        "Singapore Airlines"
+      ],
+      "Sydney–Kingsford Smith": [
+        "Air China"
+      ],
+      "Tashkent": [
+        "Air China"
+      ],
+      "Tel Aviv": [
+        "Grand China Air"
+      ],
+      "Tijuana": [
+        "Grand China Air"
+      ],
+      "Tokyo–Haneda": [
+        "All Nippon Airways",
+        "Japan Airlines"
+      ],
+      "Tokyo–Narita": [
+        "Spring Japan"
+      ],
+      "Toronto–Pearson": [
+        "Air China",
+        "Grand China Air"
+      ],
+      "Ulaanbaatar": [
+        "Air China",
+        "MIAT Mongolian Airlines"
+      ],
+      "Vancouver": [
+        "Air Canada",
+        "Air China"
+      ],
+      "Vladivostok": [
+        "Air China"
+      ],
+      "Washington–Dulles": [
+        "Air China"
+      ],
+      "Zagreb": [
+        "Air China"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Air China",
+        "Cathay Pacific",
+        "Hong Kong Airlines"
+      ],
+      "Taipei–Taoyuan": [
+        "China Airlines",
+        "EVA Air"
+      ]
+    },
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "PKX",
+    "icao": "ZBAD",
+    "province": "北京市",
+    "city": "北京市/|}",
+    "name_cn": "北京大兴国际机场",
+    "named_international": "是",
+    "category": "1A_真国际枢纽/干线(名带国际·外国客运≥10城)",
+    "foreign_pax_dests_2026": 50,
+    "hkmotw_pax_dests_2026": 2,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "53,618,949",
+    "en_foreign_routes": {
+      "Abu Dhabi": [
+        "Etihad Airways"
+      ],
+      "Almaty": [
+        "China Southern Airlines"
+      ],
+      "Amsterdam": [
+        "China Southern Airlines"
+      ],
+      "Bandar Seri Begawan": [
+        "Royal Brunei Airlines"
+      ],
+      "Bangkok–Don Mueang": [
+        "Thai Lion Air"
+      ],
+      "Bangkok–Suvarnabhumi": [
+        "Air China",
+        "China Eastern Airlines",
+        "Thai VietJet Air"
+      ],
+      "Bishkek": [
+        "China Southern Airlines"
+      ],
+      "Colombo–Bandaranaike": [
+        "Beijing Capital Airlines"
+      ],
+      "Dammam": [
+        "Saudia"
+      ],
+      "Denpasar": [
+        "China Eastern Airlines"
+      ],
+      "Dhaka": [
+        "China Southern Airlines"
+      ],
+      "Doha": [
+        "China Southern Airlines",
+        "Qatar Airways"
+      ],
+      "Dushanbe": [
+        "China Southern Airlines"
+      ],
+      "Frankfurt": [
+        "Air China"
+      ],
+      "Hanoi": [
+        "VietJet Air"
+      ],
+      "Helsinki": [
+        "China Southern Airlines"
+      ],
+      "Ho Chi Minh City": [
+        "VietJet Air"
+      ],
+      "Irkutsk": [
+        "Aeroflot",
+        "S7 Airlines",
+        "Ural Airlines"
+      ],
+      "Islamabad": [
+        "SereneAir"
+      ],
+      "Istanbul": [
+        "China Southern Airlines"
+      ],
+      "Jeddah": [
+        "Saudia"
+      ],
+      "Jeju": [
+        "Jeju Air",
+        "Juneyao Air",
+        "Spring Airlines"
+      ],
+      "Kathmandu": [
+        "Himalaya Airlines"
+      ],
+      "Khabarovsk": [
+        "Aurora"
+      ],
+      "Kobe": [
+        "China Eastern Airlines"
+      ],
+      "Kota Kinabalu": [
+        "AirAsia"
+      ],
+      "Krasnoyarsk–International": [
+        "Aeroflot"
+      ],
+      "Kuala Lumpur–International": [
+        "AirAsia X",
+        "Malaysia Airlines"
+      ],
+      "London–Heathrow": [
+        "China Southern Airlines"
+      ],
+      "Malé": [
+        "Beijing Capital Airlines"
+      ],
+      "Melbourne": [
+        "China Southern Airlines"
+      ],
+      "Milan–Malpensa": [
+        "Air China"
+      ],
+      "Moscow–Sheremetyevo": [
+        "China Eastern Airlines",
+        "China Southern Airlines"
+      ],
+      "Muscat": [
+        "China Eastern Airlines"
+      ],
+      "Novosibirsk": [
+        "S7 Airlines"
+      ],
+      "Phnom Penh": [
+        "Cambodia Airways"
+      ],
+      "Phu Quoc": [
+        "China Eastern Airlines"
+      ],
+      "Riyadh": [
+        "China Southern Airlines",
+        "Saudia"
+      ],
+      "Seoul–Gimpo": [
+        "China Southern Airlines"
+      ],
+      "Seoul–Incheon": [
+        "Air China",
+        "China Eastern Airlines",
+        "China Southern Airlines",
+        "T'way Air"
+      ],
+      "Singapore": [
+        "China Eastern Airlines",
+        "Singapore Airlines"
+      ],
+      "Sydney": [
+        "China Eastern Airlines",
+        "China Southern Airlines"
+      ],
+      "Tashkent": [
+        "China Southern Airlines",
+        "Qanot Sharq",
+        "Uzbekistan Airways"
+      ],
+      "Tehran–Imam Khomeini": [
+        "China Southern Airlines"
+      ],
+      "Tokyo–Haneda": [
+        "China Eastern Airlines",
+        "China Southern Airlines"
+      ],
+      "Ulaanbaatar": [
+        "Hunnu Air"
+      ],
+      "Vientiane": [
+        "VietJet Air"
+      ],
+      "Vladivostok": [
+        "Aurora",
+        "China Southern Airlines",
+        "Ural Airlines"
+      ],
+      "Yekaterinburg": [
+        "Ural Airlines"
+      ],
+      "Yuzhno-Sakhalinsk": [
+        "Aurora"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Air China",
+        "China Southern Airlines",
+        "HK Express",
+        "Hong Kong Airlines"
+      ],
+      "Macau": [
+        "Air Macau",
+        "China Eastern Airlines",
+        "China Southern Airlines"
+      ]
+    },
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "SZX",
+    "icao": "ZGSZ",
+    "province": "广东省",
+    "city": "深圳市",
+    "name_cn": "深圳宝安国际机场",
+    "named_international": "是",
+    "category": "1A_真国际枢纽/干线(名带国际·外国客运≥10城)",
+    "foreign_pax_dests_2026": 46,
+    "hkmotw_pax_dests_2026": 3,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "66,485,213",
+    "en_foreign_routes": {
+      "Abu Dhabi": [
+        "Etihad Airways"
+      ],
+      "Auckland": [
+        "Hainan Airlines"
+      ],
+      "Bandar Seri Begawan": [
+        "Shenzhen Airlines"
+      ],
+      "Bangkok–Don Mueang": [
+        "Thai Lion Air"
+      ],
+      "Bangkok–Suvarnabhumi": [
+        "China Eastern Airlines",
+        "Maldivian",
+        "Shenzhen Airlines"
+      ],
+      "Barcelona": [
+        "Shenzhen Airlines"
+      ],
+      "Batam": [
+        "Hainan Airlines"
+      ],
+      "Brussels": [
+        "Hainan Airlines"
+      ],
+      "Budapest": [
+        "Hainan Airlines"
+      ],
+      "Cairo": [
+        "Hainan Airlines"
+      ],
+      "Chiang Mai": [
+        "China Eastern Airlines"
+      ],
+      "Doha": [
+        "Shenzhen Airlines"
+      ],
+      "Dubai–International": [
+        "China Eastern Airlines"
+      ],
+      "Frankfurt": [
+        "Air China"
+      ],
+      "Hai Phong": [
+        "Shenzhen Airlines"
+      ],
+      "Hanoi": [
+        "China Eastern Airlines",
+        "Shenzhen Airlines"
+      ],
+      "Ho Chi Minh City": [
+        "China Eastern Airlines",
+        "Shenzhen Airlines"
+      ],
+      "Jakarta–Soekarno-Hatta": [
+        "China Eastern Airlines",
+        "Shenzhen Airlines",
+        "Spring Airlines"
+      ],
+      "Jeju": [
+        "Shenzhen Airlines"
+      ],
+      "Johannesburg–O.R. Tambo": [
+        "Air China"
+      ],
+      "Kota Kinabalu": [
+        "AirAsia"
+      ],
+      "Kuala Lumpur–International": [
+        "AirAsia",
+        "China Eastern Airlines",
+        "Malaysia Airlines"
+      ],
+      "Los Angeles": [
+        "Air China"
+      ],
+      "Madrid": [
+        "Hainan Airlines"
+      ],
+      "Manila": [
+        "Shenzhen Airlines"
+      ],
+      "Melbourne": [
+        "Shenzhen Airlines"
+      ],
+      "Mexico City–Benito Juárez": [
+        "China Eastern Airlines"
+      ],
+      "Milan–Malpensa": [
+        "Hainan Airlines"
+      ],
+      "Moscow–Sheremetyevo": [
+        "China Eastern Airlines"
+      ],
+      "Osaka–Kansai": [
+        "Shenzhen Airlines"
+      ],
+      "Penang": [
+        "AirAsia",
+        "Shenzhen Airlines"
+      ],
+      "Phnom Penh": [
+        "Air Cambodia",
+        "Cambodia Airways",
+        "Shenzhen Airlines"
+      ],
+      "Phuket": [
+        "Shenzhen Airlines"
+      ],
+      "Riyadh": [
+        "China Eastern Airlines"
+      ],
+      "Seoul–Incheon": [
+        "China Eastern Airlines",
+        "Parata Air",
+        "Shenzhen Airlines"
+      ],
+      "Siem Reap": [
+        "Air Cambodia"
+      ],
+      "Sihanoukville": [
+        "Air Cambodia"
+      ],
+      "Singapore": [
+        "China Eastern Airlines",
+        "Shenzhen Airlines",
+        "Singapore Airlines"
+      ],
+      "Surabaya": [
+        "China Eastern Airlines"
+      ],
+      "Sydney–Kingsford Smith": [
+        "China Eastern Airlines",
+        "Shenzhen Airlines"
+      ],
+      "Tokyo–Haneda": [
+        "All Nippon Airways"
+      ],
+      "Tokyo–Narita": [
+        "China Eastern Airlines",
+        "Shenzhen Airlines"
+      ],
+      "Ulaanbaatar": [
+        "Hunnu Air"
+      ],
+      "Vancouver": [
+        "Hainan Airlines"
+      ],
+      "Vienna": [
+        "Hainan Airlines"
+      ],
+      "Yangon": [
+        "China Eastern Airlines"
+      ]
+    },
+    "en_hmt_routes": {
+      "Kaohsiung": [
+        "China Airlines"
+      ],
+      "Macau–Terminal Marítimo": [
+        "Sky Shuttle"
+      ],
+      "Taipei–Taoyuan": [
+        "China Airlines",
+        "China Eastern Airlines",
+        "Shenzhen Airlines",
+        "Uni Air"
+      ]
+    },
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "XIY",
+    "icao": "ZLXY",
+    "province": "陕西省",
+    "city": "西安市/咸阳市",
+    "name_cn": "西安咸阳国际机场",
+    "named_international": "是",
+    "category": "1A_真国际枢纽/干线(名带国际·外国客运≥10城)",
+    "foreign_pax_dests_2026": 33,
+    "hkmotw_pax_dests_2026": 2,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "48,535,594",
+    "en_foreign_routes": {
+      "Almaty": [
+        "FlyArystan"
+      ],
+      "Astana": [
+        "Air China"
+      ],
+      "Bangkok–Don Mueang": [
+        "Thai AirAsia",
+        "Thai Lion Air"
+      ],
+      "Bangkok–Suvarnabhumi": [
+        "Loong Air",
+        "Sichuan Airlines"
+      ],
+      "Bishkek": [
+        "Loong Air"
+      ],
+      "Busan": [
+        "Air Busan"
+      ],
+      "Chiang Mai": [
+        "Sichuan Airlines"
+      ],
+      "Doha": [
+        "China Express Airlines"
+      ],
+      "Dubai–International": [
+        "China Eastern Airlines"
+      ],
+      "Hanoi": [
+        "China Eastern Airlines",
+        "VietJet Air"
+      ],
+      "Ho Chi Minh City": [
+        "VietJet Air"
+      ],
+      "Istanbul": [
+        "China Eastern Airlines",
+        "Turkish Airlines"
+      ],
+      "Jeju": [
+        "Jeju Air",
+        "Jin Air"
+      ],
+      "Kuala Lumpur–International": [
+        "AirAsia X"
+      ],
+      "London–Heathrow": [
+        "Tianjin Airlines"
+      ],
+      "Melbourne": [
+        "China Eastern Airlines"
+      ],
+      "Milan–Malpensa": [
+        "China Eastern Airlines"
+      ],
+      "Minsk": [
+        "Air China"
+      ],
+      "Moscow–Sheremetyevo": [
+        "China Eastern Airlines"
+      ],
+      "Nagoya–Centrair": [
+        "China Eastern Airlines"
+      ],
+      "Novosibirsk": [
+        "S7 Airlines"
+      ],
+      "Paris–Charles de Gaulle": [
+        "Hainan Airlines"
+      ],
+      "Penang": [
+        "Loong Air"
+      ],
+      "Phnom Penh": [
+        "Sichuan Airlines"
+      ],
+      "Phu Quoc": [
+        "China Eastern Airlines"
+      ],
+      "Phuket": [
+        "China Eastern Airlines"
+      ],
+      "Seoul–Incheon": [
+        "China Eastern Airlines"
+      ],
+      "Singapore": [
+        "China Eastern Airlines",
+        "Scoot"
+      ],
+      "Sydney": [
+        "China Eastern Airlines"
+      ],
+      "Tashkent": [
+        "Loong Air"
+      ],
+      "Vientiane": [
+        "9 Air"
+      ],
+      "Vladivostok": [
+        "Hainan Airlines"
+      ],
+      "Şymkent": [
+        "SCAT Airlines"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "China Eastern Airlines",
+        "Hong Kong Airlines"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "中國東方航空",
+        "dests": [
+          "香港",
+          "澳門",
+          "首尔/仁川（经青岛或烟台）",
+          "新加坡",
+          "吉隆坡（经昆明）",
+          "普吉（季节性）",
+          "河內",
+          "富國島",
+          "塔什干",
+          "莫斯科/谢列梅捷沃",
+          "米兰/马尔彭薩",
+          "维也纳",
+          "伊斯坦布尔",
+          "悉尼（经济南或南京）",
+          "墨尔本（经南京）"
+        ]
+      },
+      {
+        "airline": "長龍航空",
+        "dests": [
+          "塔什干",
+          "撒馬爾罕",
+          "比什凱克",
+          "杜尚貝",
+          "曼谷/蘇凡納布（季节性）",
+          "吉隆坡（季节性）"
+        ]
+      },
+      {
+        "airline": "中國國際航空",
+        "dests": [
+          "阿斯塔納",
+          "明斯克"
+        ]
+      },
+      {
+        "airline": "中國南方航空",
+        "dests": [
+          "阿拉木圖",
+          "杜尚貝（经乌鲁木齐）",
+          "阿什哈巴德（经乌鲁木齐）"
+        ]
+      },
+      {
+        "airline": "上海航空",
+        "dests": [
+          "布達佩斯"
+        ]
+      },
+      {
+        "airline": "海南航空",
+        "dests": [
+          "巴黎/戴高樂"
+        ]
+      },
+      {
+        "airline": "天津航空",
+        "dests": [
+          "倫敦/希思羅"
+        ]
+      },
+      {
+        "airline": "春秋航空",
+        "dests": [
+          "曼谷/蘇凡納布",
+          "清邁",
+          "金邊"
+        ]
+      },
+      {
+        "airline": "九元航空",
+        "dests": [
+          "万象（季节性）"
+        ]
+      },
+      {
+        "airline": "國泰航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "香港航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "大韓航空",
+        "dests": [
+          "首爾/仁川"
+        ]
+      },
+      {
+        "airline": "釜山航空",
+        "dests": [
+          "釜山"
+        ]
+      },
+      {
+        "airline": "酷航",
+        "dests": [
+          "新加坡"
+        ]
+      },
+      {
+        "airline": "全亞洲航空",
+        "dests": [
+          "吉隆坡"
+        ]
+      },
+      {
+        "airline": "泰國亞洲航空",
+        "dests": [
+          "曼谷/廊曼"
+        ]
+      },
+      {
+        "airline": "泰國獅子航空",
+        "dests": [
+          "曼谷/廊曼"
+        ]
+      },
+      {
+        "airline": "越捷航空",
+        "dests": [
+          "河内"
+        ]
+      },
+      {
+        "airline": "斯卡特航空",
+        "dests": [
+          "奇姆肯特"
+        ]
+      },
+      {
+        "airline": "西伯利亞航空",
+        "dests": [
+          "新西伯利亞"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "CKG",
+    "icao": "ZUCK",
+    "province": "重庆市",
+    "city": "重庆市",
+    "name_cn": "重庆江北国际机场",
+    "named_international": "是",
+    "category": "1A_真国际枢纽/干线(名带国际·外国客运≥10城)",
+    "foreign_pax_dests_2026": 30,
+    "hkmotw_pax_dests_2026": 5,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "50,094,770",
+    "en_foreign_routes": {
+      "Almaty": [
+        "FlyArystan"
+      ],
+      "Bangkok–Don Mueang": [
+        "Thai AirAsia",
+        "Thai Lion Air"
+      ],
+      "Bangkok–Suvarnabhumi": [
+        "Chongqing Airlines",
+        "Hainan Airlines"
+      ],
+      "Brussels": [
+        "Hainan Airlines"
+      ],
+      "Budapest": [
+        "Air China"
+      ],
+      "Colombo–Bandaranaike": [
+        "Chongqing Airlines"
+      ],
+      "Dubai–International": [
+        "Air China"
+      ],
+      "Ho Chi Minh City": [
+        "Air China",
+        "Chongqing Airlines"
+      ],
+      "Jakarta–Soekarno-Hatta": [
+        "XiamenAir"
+      ],
+      "Jeju": [
+        "Jeju Air"
+      ],
+      "Kathmandu": [
+        "Himalaya Airlines"
+      ],
+      "Krabi": [
+        "Sichuan Airlines"
+      ],
+      "Kuala Lumpur–International": [
+        "AirAsia X",
+        "Hainan Airlines",
+        "Sichuan Airlines",
+        "XiamenAir"
+      ],
+      "London–Heathrow": [
+        "Tianjin Airlines"
+      ],
+      "Madrid": [
+        "Hainan Airlines"
+      ],
+      "Manila": [
+        "Air China",
+        "XiamenAir"
+      ],
+      "Milan–Malpensa": [
+        "Hainan Airlines"
+      ],
+      "Moscow–Sheremetyevo": [
+        "Tianjin Airlines"
+      ],
+      "Paris–Charles de Gaulle": [
+        "Hainan Airlines"
+      ],
+      "Penang": [
+        "Donghai Airlines",
+        "West Air"
+      ],
+      "Phnom Penh": [
+        "Cambodia Airways",
+        "XiamenAir"
+      ],
+      "Rome–Fiumicino": [
+        "Hainan Airlines"
+      ],
+      "Seattle/Tacoma": [
+        "Hainan Airlines"
+      ],
+      "Seoul–Incheon": [
+        "Air China"
+      ],
+      "Singapore": [
+        "Air China",
+        "Chongqing Airlines",
+        "West Air"
+      ],
+      "Sydney": [
+        "Tianjin Airlines"
+      ],
+      "Tashkent": [
+        "Air China"
+      ],
+      "Tokyo–Narita": [
+        "Air China"
+      ],
+      "Vientiane": [
+        "China Eastern Airlines",
+        "West Air"
+      ],
+      "Yangon": [
+        "West Air"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Air China",
+        "Cathay Pacific",
+        "Hong Kong Airlines"
+      ],
+      "Kaohsiung": [
+        "China Airlines"
+      ],
+      "Macau": [
+        "Air Macau",
+        "West Air"
+      ],
+      "Taipei-Taoyuan": [
+        "China Airlines"
+      ],
+      "Taipei–Songshan": [
+        "Air China"
+      ],
+      "Taipei–Taoyuan": [
+        "Air China"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "海南航空",
+        "dests": [
+          "曼谷/蘇凡納布",
+          "吉隆坡",
+          "罗马/菲乌米奇诺",
+          "米蘭/馬爾彭薩",
+          "马德里",
+          "巴黎/戴高樂",
+          "布魯塞爾",
+          "西雅图",
+          "奧克蘭（经停海口）"
+        ]
+      },
+      {
+        "airline": "中国国际航空",
+        "dests": [
+          "香港",
+          "台北/松山",
+          "台北/桃园",
+          "東京/成田",
+          "首尔/仁川",
+          "胡志明市",
+          "新加坡",
+          "馬尼拉",
+          "塔什干（经停乌鲁木齐）",
+          "布達佩斯"
+        ]
+      },
+      {
+        "airline": "重庆航空",
+        "dests": [
+          "香港",
+          "新加坡",
+          "亞庇",
+          "科倫坡",
+          "馬累（经停科倫坡）"
+        ]
+      },
+      {
+        "airline": "四川航空",
+        "dests": [
+          "台北/松山",
+          "曼谷/素万那普",
+          "吉隆坡"
+        ]
+      },
+      {
+        "airline": "天津航空",
+        "dests": [
+          "伦敦/希斯罗",
+          "莫斯科/謝列梅捷沃",
+          "悉尼"
+        ]
+      },
+      {
+        "airline": "西部航空",
+        "dests": [
+          "新加坡",
+          "曼谷/素万那普",
+          "清迈",
+          "河內",
+          "仰光",
+          "万象"
+        ]
+      },
+      {
+        "airline": "廈門航空",
+        "dests": [
+          "金邊",
+          "吉隆坡",
+          "雅加達"
+        ]
+      },
+      {
+        "airline": "华夏航空",
+        "dests": [
+          "万象"
+        ]
+      },
+      {
+        "airline": "國泰航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "香港航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "大灣區航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "澳門航空",
+        "dests": [
+          "澳門"
+        ]
+      },
+      {
+        "airline": "中華航空",
+        "dests": [
+          "高雄"
+        ]
+      },
+      {
+        "airline": "大韓航空",
+        "dests": [
+          "首尔/仁川（2027年3月28日開辦）"
+        ]
+      },
+      {
+        "airline": "济州航空",
+        "dests": [
+          "济州岛（2027年2月8日開辦）"
+        ]
+      },
+      {
+        "airline": "泰国亚洲航空",
+        "dests": [
+          "曼谷/廊曼"
+        ]
+      },
+      {
+        "airline": "泰国獅子航空",
+        "dests": [
+          "曼谷/廊曼"
+        ]
+      },
+      {
+        "airline": "柬埔寨航空",
+        "dests": [
+          "金邊"
+        ]
+      },
+      {
+        "airline": "全亞洲航空",
+        "dests": [
+          "吉隆坡"
+        ]
+      },
+      {
+        "airline": "新加坡航空",
+        "dests": [
+          "新加坡"
+        ]
+      },
+      {
+        "airline": "飞狮航空",
+        "dests": [
+          "阿拉木图"
+        ]
+      },
+      {
+        "airline": "卡塔尔航空",
+        "dests": [
+          "多哈"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "TFU",
+    "icao": "ZUTF",
+    "province": "四川省",
+    "city": "成都市",
+    "name_cn": "成都天府国际机场",
+    "named_international": "是",
+    "category": "1A_真国际枢纽/干线(名带国际·外国客运≥10城)",
+    "foreign_pax_dests_2026": 30,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "56,686,738",
+    "en_foreign_routes": {
+      "Abu Dhabi": [
+        "Etihad Airways"
+      ],
+      "Athens": [
+        "Sichuan Airlines"
+      ],
+      "Auckland": [
+        "Sichuan Airlines"
+      ],
+      "Bangkok–Don Mueang": [
+        "Thai Lion Air"
+      ],
+      "Bangkok–Suvarnabhumi": [
+        "Chengdu Airlines"
+      ],
+      "Bishkek": [
+        "Loong Air"
+      ],
+      "Brussels": [
+        "Air China"
+      ],
+      "Busan": [
+        "Air Busan"
+      ],
+      "Chiang Mai": [
+        "Spring Airlines"
+      ],
+      "Denpasar": [
+        "Sichuan Airlines"
+      ],
+      "Doha": [
+        "Qatar Airways"
+      ],
+      "Dubai–International": [
+        "Sichuan Airlines"
+      ],
+      "Hai Phong": [
+        "Qingdao Airlines"
+      ],
+      "Hanoi": [
+        "Air China",
+        "Vietnam Airlines"
+      ],
+      "Ho Chi Minh City": [
+        "Urumqi Air"
+      ],
+      "Istanbul": [
+        "Turkish Airlines"
+      ],
+      "Jakarta–Soekarno-Hatta": [
+        "Air China"
+      ],
+      "Koh Samui": [
+        "Bangkok Airways"
+      ],
+      "Kuala Lumpur–International": [
+        "Sichuan Airlines"
+      ],
+      "London–Gatwick": [
+        "Air China"
+      ],
+      "Los Angeles": [
+        "Sichuan Airlines"
+      ],
+      "Madrid": [
+        "Sichuan Airlines"
+      ],
+      "Milan–Malpensa": [
+        "Air China"
+      ],
+      "Moscow–Sheremetyevo": [
+        "Sichuan Airlines"
+      ],
+      "Novosibirsk": [
+        "S7 Airlines"
+      ],
+      "Osaka–Kansai": [
+        "Chengdu Airlines"
+      ],
+      "Phu Quoc": [
+        "Spring Airlines"
+      ],
+      "Singapore": [
+        "Singapore Airlines"
+      ],
+      "Sydney": [
+        "Sichuan Airlines"
+      ],
+      "Tokyo–Narita": [
+        "Air China"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Tibet Airlines"
+      ]
+    },
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "HGH",
+    "icao": "ZSHC",
+    "province": "浙江省",
+    "city": "杭州市",
+    "name_cn": "杭州萧山国际机场",
+    "named_international": "是",
+    "category": "1A_真国际枢纽/干线(名带国际·外国客运≥10城)",
+    "foreign_pax_dests_2026": 28,
+    "hkmotw_pax_dests_2026": 3,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "50,459,018",
+    "en_foreign_routes": {
+      "Abu Dhabi": [
+        "Etihad Airways"
+      ],
+      "Almaty": [
+        "Juneyao Air"
+      ],
+      "Auckland": [
+        "China Eastern Airlines"
+      ],
+      "Bandar Seri Begawan": [
+        "Royal Brunei Airlines"
+      ],
+      "Bangkok–Don Mueang": [
+        "Thai AirAsia",
+        "Thai Lion Air"
+      ],
+      "Bangkok–Suvarnabhumi": [
+        "Air China",
+        "Beijing Capital Airlines",
+        "Thai VietJet Air"
+      ],
+      "Busan": [
+        "Eastar Jet"
+      ],
+      "Cairo": [
+        "Egyptair"
+      ],
+      "Doha": [
+        "Qatar Airways"
+      ],
+      "Dubai–International": [
+        "Air China",
+        "Emirates"
+      ],
+      "Hanoi": [
+        "Air China",
+        "Vietnam Airlines"
+      ],
+      "Ho Chi Minh City": [
+        "China Eastern Airlines",
+        "XiamenAir"
+      ],
+      "Jeju": [
+        "Beijing Capital Airlines",
+        "Spring Airlines"
+      ],
+      "Kota Kinabalu": [
+        "AirAsia"
+      ],
+      "Kuala Lumpur–International": [
+        "AirAsia X",
+        "China Eastern Airlines",
+        "XiamenAir"
+      ],
+      "Lisbon": [
+        "Beijing Capital Airlines"
+      ],
+      "Madrid": [
+        "Beijing Capital Airlines"
+      ],
+      "Manila": [
+        "XiamenAir"
+      ],
+      "Melbourne": [
+        "Beijing Capital Airlines"
+      ],
+      "Moscow–Sheremetyevo": [
+        "Beijing Capital Airlines"
+      ],
+      "Osaka–Kansai": [
+        "Air China",
+        "Beijing Capital Airlines",
+        "XiamenAir"
+      ],
+      "Phuket": [
+        "Air China"
+      ],
+      "Seoul–Incheon": [
+        "Air China",
+        "China Eastern Airlines"
+      ],
+      "Singapore": [
+        "China Eastern Airlines",
+        "Scoot",
+        "XiamenAir"
+      ],
+      "Sydney": [
+        "China Eastern Airlines"
+      ],
+      "Tashkent": [
+        "Qanot Sharq",
+        "Uzbekistan Airways"
+      ],
+      "Tokyo–Narita": [
+        "Air China",
+        "All Nippon Airways"
+      ],
+      "Vancouver": [
+        "Beijing Capital Airlines"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Air China",
+        "Cathay Pacific",
+        "China Eastern Airlines",
+        "XiamenAir"
+      ],
+      "Macau": [
+        "Air Macau",
+        "XiamenAir"
+      ],
+      "Taipei–Taoyuan": [
+        "Air China",
+        "EVA Air",
+        "XiamenAir"
+      ]
+    },
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "KMG",
+    "icao": "ZPPP",
+    "province": "云南省",
+    "city": "昆明市",
+    "name_cn": "昆明长水国际机场",
+    "named_international": "是",
+    "category": "1A_真国际枢纽/干线(名带国际·外国客运≥10城)",
+    "foreign_pax_dests_2026": 28,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "49,705,725",
+    "en_foreign_routes": {
+      "Bangkok–Don Mueang": [
+        "Thai AirAsia"
+      ],
+      "Bangkok–Suvarnabhumi": [
+        "China Eastern Airlines",
+        "Kunming Airlines",
+        "Thai Airways International"
+      ],
+      "Chiang Mai": [
+        "China Eastern Airlines",
+        "Okay Airways"
+      ],
+      "Colombo–Bandaranaike": [
+        "China Eastern Airlines"
+      ],
+      "Dhaka": [
+        "China Eastern Airlines"
+      ],
+      "Dubai–International": [
+        "China Eastern Airlines"
+      ],
+      "Hai Phong": [
+        "Okay Airways"
+      ],
+      "Haiphong": [
+        "Kunming Airlines"
+      ],
+      "Hanoi": [
+        "China Eastern Airlines"
+      ],
+      "Ho Chi Minh City": [
+        "China Eastern Airlines",
+        "Kunming Airlines",
+        "Vietnam Airlines"
+      ],
+      "Johor Bahru": [
+        "AirAsia"
+      ],
+      "Kathmandu": [
+        "China Eastern Airlines"
+      ],
+      "Kolkata": [
+        "China Eastern Airlines"
+      ],
+      "Kuala Lumpur–International": [
+        "AirAsia",
+        "Batik Air Malaysia",
+        "China Eastern Airlines"
+      ],
+      "Kuala Lumpur–Subang": [
+        "Batik Air Malaysia"
+      ],
+      "Kuching": [
+        "Batik Air Malaysia"
+      ],
+      "Luang Prabang": [
+        "China Eastern Airlines"
+      ],
+      "Malé": [
+        "China Eastern Airlines"
+      ],
+      "Mandalay": [
+        "China Eastern Airlines"
+      ],
+      "Penang": [
+        "Batik Air Malaysia",
+        "Kunming Airlines"
+      ],
+      "Phnom Penh": [
+        "China Eastern Airlines"
+      ],
+      "Phuket": [
+        "China Eastern Airlines"
+      ],
+      "Seoul–Incheon": [
+        "China Eastern Airlines",
+        "Korean Air"
+      ],
+      "Siem Reap": [
+        "China Eastern Airlines"
+      ],
+      "Sihanoukville": [
+        "Kunming Airlines",
+        "Okay Airways"
+      ],
+      "Singapore": [
+        "China Eastern Airlines",
+        "Scoot"
+      ],
+      "Tokyo–Narita": [
+        "China Eastern Airlines"
+      ],
+      "Vientiane": [
+        "China Eastern Airlines",
+        "Kunming Airlines"
+      ],
+      "Yangon": [
+        "China Eastern Airlines"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "China Eastern Airlines"
+      ]
+    },
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "HAK",
+    "icao": "ZJHK",
+    "province": "海南省",
+    "city": "海口市",
+    "name_cn": "海口美兰国际机场",
+    "named_international": "是",
+    "category": "1A_真国际枢纽/干线(名带国际·外国客运≥10城)",
+    "foreign_pax_dests_2026": 25,
+    "hkmotw_pax_dests_2026": 2,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "26,851,102",
+    "en_foreign_routes": {
+      "Almaty": [
+        "SCAT Airlines"
+      ],
+      "Auckland": [
+        "GX Airlines"
+      ],
+      "Bangkok–Suvarnabhumi": [
+        "GX Airlines",
+        "Thai VietJet Air"
+      ],
+      "Dubai–International": [
+        "GX Airlines"
+      ],
+      "Hanoi": [
+        "Vietnam Airlines"
+      ],
+      "Ho Chi Minh City": [
+        "GX Airlines",
+        "Vietnam Airlines"
+      ],
+      "Jakarta–Soekarno-Hatta": [
+        "GX Airlines"
+      ],
+      "Jeddah": [
+        "GX Airlines"
+      ],
+      "Kota Kinabalu": [
+        "9 Air"
+      ],
+      "Kuala Lumpur–International": [
+        "Batik Air Malaysia",
+        "GX Airlines"
+      ],
+      "Kuching": [
+        "9 Air"
+      ],
+      "London–Heathrow": [
+        "GX Airlines"
+      ],
+      "Luang Prabang": [
+        "9 Air"
+      ],
+      "Madrid": [
+        "GX Airlines"
+      ],
+      "Melbourne": [
+        "GX Airlines"
+      ],
+      "Moscow–Sheremetyevo": [
+        "GX Airlines"
+      ],
+      "Penang": [
+        "9 Air",
+        "Donghai Airlines",
+        "GX Airlines"
+      ],
+      "Phnom Penh": [
+        "Air Cambodia",
+        "Cambodia Airways"
+      ],
+      "Seattle/Tacoma": [
+        "GX Airlines"
+      ],
+      "Seoul–Incheon": [
+        "GX Airlines"
+      ],
+      "Singapore": [
+        "GX Airlines",
+        "Scoot"
+      ],
+      "Surabaya": [
+        "GX Airlines"
+      ],
+      "Sydney–Kingsford Smith": [
+        "GX Airlines"
+      ],
+      "Tokyo–Narita": [
+        "GX Airlines"
+      ],
+      "Vientiane": [
+        "9 Air",
+        "GX Airlines"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Cathay Pacific",
+        "GX Airlines",
+        "Hong Kong Airlines"
+      ],
+      "Taipei–Taoyuan": [
+        "China Airlines"
+      ]
+    },
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "XMN",
+    "icao": "ZSAM",
+    "province": "福建省",
+    "city": "厦门市",
+    "name_cn": "厦门高崎国际机场",
+    "named_international": "是",
+    "category": "1A_真国际枢纽/干线(名带国际·外国客运≥10城)",
+    "foreign_pax_dests_2026": 23,
+    "hkmotw_pax_dests_2026": 4,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "",
+    "stat_pax": "",
+    "en_foreign_routes": {},
+    "en_hmt_routes": {},
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "TAO",
+    "icao": "ZSQD",
+    "province": "山东省",
+    "city": "青岛市",
+    "name_cn": "青岛胶东国际机场",
+    "named_international": "是",
+    "category": "1A_真国际枢纽/干线(名带国际·外国客运≥10城)",
+    "foreign_pax_dests_2026": 20,
+    "hkmotw_pax_dests_2026": 4,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "26,896,534",
+    "en_foreign_routes": {
+      "Bangkok–Suvarnabhumi": [
+        "Qingdao Airlines"
+      ],
+      "Busan": [
+        "Korean Air"
+      ],
+      "Cheongju": [
+        "Qingdao Airlines"
+      ],
+      "Daegu": [
+        "Qingdao Airlines"
+      ],
+      "Kuala Lumpur–International": [
+        "Qingdao Airlines",
+        "Shandong Airlines"
+      ],
+      "London–Gatwick": [
+        "Beijing Capital Airlines"
+      ],
+      "Moscow–Sheremetyevo": [
+        "Beijing Capital Airlines"
+      ],
+      "Seoul–Incheon": [
+        "Korean Air",
+        "Trinity Airways"
+      ],
+      "Shizuoka": [
+        "Qingdao Airlines"
+      ],
+      "Vancouver": [
+        "Beijing Capital Airlines"
+      ],
+      "Vientiane": [
+        "Qingdao Airlines"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Cathay Pacific",
+        "Shandong Airlines"
+      ]
+    },
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "WUH",
+    "icao": "ZHHH",
+    "province": "湖北省",
+    "city": "武汉市",
+    "name_cn": "武汉天河国际机场",
+    "named_international": "是",
+    "category": "1A_真国际枢纽/干线(名带国际·外国客运≥10城)",
+    "foreign_pax_dests_2026": 18,
+    "hkmotw_pax_dests_2026": 6,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "31,339,277",
+    "en_foreign_routes": {
+      "Bangkok–Don Mueang": [
+        "China Southern Airlines",
+        "Thai AirAsia"
+      ],
+      "Bangkok–Suvarnabhumi": [
+        "China Eastern Airlines"
+      ],
+      "Dubai–International": [
+        "China Southern Airlines"
+      ],
+      "Hanoi": [
+        "China Eastern Airlines"
+      ],
+      "Ho Chi Minh City": [
+        "China Southern Airlines"
+      ],
+      "Jakarta–Soekarno-Hatta": [
+        "West Air"
+      ],
+      "Kuala Lumpur–International": [
+        "AirAsia",
+        "China Eastern Airlines"
+      ],
+      "London–Heathrow": [
+        "China Southern Airlines"
+      ],
+      "Moscow–Sheremetyevo": [
+        "China Southern Airlines"
+      ],
+      "Nagoya–Centrair": [
+        "China Southern Airlines"
+      ],
+      "Phnom Penh": [
+        "China Eastern Airlines"
+      ],
+      "Phuket": [
+        "China Southern Airlines"
+      ],
+      "San Francisco": [
+        "China Southern Airlines"
+      ],
+      "Seoul–Incheon": [
+        "China Southern Airlines",
+        "Korean Air",
+        "Trinity Airways"
+      ],
+      "Singapore": [
+        "China Eastern Airlines"
+      ],
+      "Sydney–Kingsford Smith": [
+        "China Eastern Airlines"
+      ],
+      "Tokyo–Narita": [
+        "China Eastern Airlines",
+        "China Southern Airlines"
+      ],
+      "Vientiane": [
+        "China Eastern Airlines"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Cathay Pacific",
+        "China Eastern Airlines"
+      ],
+      "Kaohsiung": [
+        "China Eastern Airlines",
+        "China Southern Airlines"
+      ],
+      "Macau": [
+        "Air China"
+      ],
+      "Tainan": [
+        "China Eastern Airlines"
+      ],
+      "Taipei–Songshan": [
+        "Mandarin Airlines"
+      ],
+      "Taipei–Taoyuan": [
+        "China Eastern Airlines",
+        "China Southern Airlines"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "中国南方航空",
+        "dests": [
+          "台北/桃园",
+          "高雄",
+          "首尔/仁川",
+          "曼谷/素万那普（季节性）",
+          "普吉岛（季节性）",
+          "胡志明市",
+          "迪拜",
+          "伦敦/希思罗",
+          "莫斯科/謝列梅捷沃",
+          "旧金山"
+        ]
+      },
+      {
+        "airline": "中国东方航空",
+        "dests": [
+          "香港",
+          "台北/桃园",
+          "高雄",
+          "臺南（2026年12月30日復航）",
+          "曼谷/素万那普",
+          "吉隆坡",
+          "新加坡",
+          "金边",
+          "万象",
+          "河內",
+          "悉尼"
+        ]
+      },
+      {
+        "airline": "厦门航空",
+        "dests": [
+          "雅加达"
+        ]
+      },
+      {
+        "airline": "中国国际航空",
+        "dests": [
+          "澳门"
+        ]
+      },
+      {
+        "airline": "国泰航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "華信航空",
+        "dests": [
+          "台北/松山"
+        ]
+      },
+      {
+        "airline": "大韓航空",
+        "dests": [
+          "首尔/仁川"
+        ]
+      },
+      {
+        "airline": "泰瑞航空",
+        "dests": [
+          "首尔/仁川"
+        ]
+      },
+      {
+        "airline": "泰国亚洲航空",
+        "dests": [
+          "曼谷/廊曼"
+        ]
+      },
+      {
+        "airline": "酷航",
+        "dests": [
+          "新加坡"
+        ]
+      },
+      {
+        "airline": "亚洲航空",
+        "dests": [
+          "吉隆坡（2026年5月23日复办）"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "SYX",
+    "icao": "ZJSY",
+    "province": "海南省",
+    "city": "三亚市",
+    "name_cn": "三亚凤凰国际机场",
+    "named_international": "是",
+    "category": "1A_真国际枢纽/干线(名带国际·外国客运≥10城)",
+    "foreign_pax_dests_2026": 17,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "22,685,734",
+    "en_foreign_routes": {
+      "Almaty": [
+        "SCAT Airlines"
+      ],
+      "Astana": [
+        "SCAT Airlines"
+      ],
+      "Bangkok–Suvarnabhumi": [
+        "Condor"
+      ],
+      "Blagoveshchensk": [
+        "IrAero"
+      ],
+      "Chita": [
+        "IrAero"
+      ],
+      "Frankfurt": [
+        "Condor"
+      ],
+      "Irkutsk": [
+        "Aeroflot",
+        "S7 Airlines"
+      ],
+      "Kazan": [
+        "Aeroflot"
+      ],
+      "Khabarovsk": [
+        "Aeroflot"
+      ],
+      "Kuala Lumpur": [
+        "Batik Air Malaysia",
+        "Firefly"
+      ],
+      "Novosibirsk": [
+        "Aeroflot"
+      ],
+      "Phnom Penh": [
+        "Air Cambodia",
+        "Cambodia Airways"
+      ],
+      "Saint Petersburg": [
+        "Aeroflot"
+      ],
+      "Singapore": [
+        "Cambodia Airways"
+      ],
+      "Tashkent": [
+        "Qanot Sharq"
+      ],
+      "Ulaanbaatar": [
+        "Hunnu Air",
+        "MIAT Mongolian Airlines"
+      ],
+      "Vientiane": [
+        "Lao Airlines"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Hong Kong Airlines"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "首都航空",
+        "dests": [
+          "喀山（包机）"
+        ]
+      },
+      {
+        "airline": "吉祥航空",
+        "dests": [
+          "烏蘭巴托"
+        ]
+      },
+      {
+        "airline": "香港航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "香港快運航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "大韓航空",
+        "dests": [
+          "首尔/仁川（包機）"
+        ]
+      },
+      {
+        "airline": "德威航空",
+        "dests": [
+          "首尔/仁川"
+        ]
+      },
+      {
+        "airline": "釜山航空",
+        "dests": [
+          "釜山"
+        ]
+      },
+      {
+        "airline": "泰国獅子航空",
+        "dests": [
+          "曼谷/廊曼"
+        ]
+      },
+      {
+        "airline": "柬埔寨航空",
+        "dests": [
+          "金邊",
+          "新加坡"
+        ]
+      },
+      {
+        "airline": "寮國航空",
+        "dests": [
+          "永珍"
+        ]
+      },
+      {
+        "airline": "越旅航空",
+        "dests": [
+          "河内"
+        ]
+      },
+      {
+        "airline": "越捷航空",
+        "dests": [
+          "芽庄"
+        ]
+      },
+      {
+        "airline": "越竹航空",
+        "dests": [
+          "河内（旅遊包機）",
+          "胡志明市（旅遊包機）"
+        ]
+      },
+      {
+        "airline": "獅子航空",
+        "dests": [
+          "雅加達"
+        ]
+      },
+      {
+        "airline": "匈奴航空",
+        "dests": [
+          "烏蘭巴托"
+        ]
+      },
+      {
+        "airline": "阿斯塔納航空",
+        "dests": [
+          "阿拉木图"
+        ]
+      },
+      {
+        "airline": "斯卡特航空",
+        "dests": [
+          "阿拉木图",
+          "阿斯塔纳",
+          "奇姆肯特",
+          "布拉格（技术经停撒马尔罕）",
+          "新加坡"
+        ]
+      },
+      {
+        "airline": "烏茲別克斯坦航空",
+        "dests": [
+          "塔什干"
+        ]
+      },
+      {
+        "airline": "{{link-en",
+        "dests": [
+          "東方之翼航空"
+        ]
+      },
+      {
+        "airline": "俄羅斯航空",
+        "dests": [
+          "莫斯科/谢列梅捷沃",
+          "圣彼得堡",
+          "海參崴",
+          "新西伯利亞",
+          "葉卡捷琳堡",
+          "喀山",
+          "伯力",
+          "乌法"
+        ]
+      },
+      {
+        "airline": "伊爾航空",
+        "dests": [
+          "伊爾庫茨克",
+          "赤塔",
+          "海蘭泡"
+        ]
+      },
+      {
+        "airline": "羅西亞航空",
+        "dests": [
+          "克拉斯诺亚尔斯克"
+        ]
+      },
+      {
+        "airline": "烏拉爾航空",
+        "dests": [
+          "葉卡捷琳堡（季節性）"
+        ]
+      },
+      {
+        "airline": "白俄羅斯航空",
+        "dests": [
+          "明斯克"
+        ]
+      },
+      {
+        "airline": "神鹰航空",
+        "dests": [
+          "法兰克福（經曼谷/素万那普）",
+          "曼谷/素万那普"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "NKG",
+    "icao": "ZSNJ",
+    "province": "江苏省",
+    "city": "南京市",
+    "name_cn": "南京禄口国际机场",
+    "named_international": "是",
+    "category": "1A_真国际枢纽/干线(名带国际·外国客运≥10城)",
+    "foreign_pax_dests_2026": 15,
+    "hkmotw_pax_dests_2026": 5,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "31,378,166",
+    "en_foreign_routes": {
+      "Bangkok–Suvarnabhumi": [
+        "Juneyao Air"
+      ],
+      "Busan": [
+        "China Eastern Airlines"
+      ],
+      "Caticlan": [
+        "Royal Air Philippines"
+      ],
+      "Ho Chi Minh City": [
+        "China Eastern Airlines"
+      ],
+      "Kuala Lumpur": [
+        "XiamenAir"
+      ],
+      "Kuala Lumpur–International": [
+        "China Eastern Airlines"
+      ],
+      "Melbourne": [
+        "China Eastern Airlines"
+      ],
+      "Singapore": [
+        "China Eastern Airlines",
+        "Scoot"
+      ],
+      "Sydney": [
+        "China Eastern Airlines"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "China Eastern Airlines"
+      ],
+      "Macau": [
+        "Air Macau"
+      ],
+      "Taichung": [
+        "China Eastern Airlines"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "中国东方航空",
+        "dests": [
+          "香港",
+          "澳门",
+          "台北/桃園",
+          "高雄",
+          "台中",
+          "首尔/仁川",
+          "釜山",
+          "胡志明市",
+          "河内",
+          "曼谷/素万那普",
+          "普吉岛（季节性）",
+          "吉隆坡",
+          "新加坡",
+          "巴黎/戴高樂",
+          "悉尼",
+          "墨爾本"
+        ]
+      },
+      {
+        "airline": "吉祥航空",
+        "dests": [
+          "济州",
+          "大阪/关西"
+        ]
+      },
+      {
+        "airline": "厦门航空",
+        "dests": [
+          "吉隆坡",
+          "雅加达",
+          "河内",
+          "新加坡",
+          "马尼拉（计划开通）"
+        ]
+      },
+      {
+        "airline": "首都航空",
+        "dests": [
+          "曼谷/素万那普"
+        ]
+      },
+      {
+        "airline": "春秋航空",
+        "dests": [
+          "吉隆坡",
+          "济州",
+          "大阪/关西"
+        ]
+      },
+      {
+        "airline": "深圳航空",
+        "dests": [
+          "澳門"
+        ]
+      },
+      {
+        "airline": "国泰航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "香港航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "澳门航空",
+        "dests": [
+          "澳门"
+        ]
+      },
+      {
+        "airline": "大韩航空",
+        "dests": [
+          "首尔/仁川"
+        ]
+      },
+      {
+        "airline": "易斯达航空",
+        "dests": [
+          "首尔/仁川（计划开通）"
+        ]
+      },
+      {
+        "airline": "酷航",
+        "dests": [
+          "新加坡"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "URC",
+    "icao": "ZWWW",
+    "province": "新疆维吾尔自治区",
+    "city": "乌鲁木齐市",
+    "name_cn": "乌鲁木齐天山国际机场",
+    "named_international": "是",
+    "category": "1A_真国际枢纽/干线(名带国际·外国客运≥10城)",
+    "foreign_pax_dests_2026": 14,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "是",
+    "rename_note": "2025正式更名天山国际机场(原名地窝堡)",
+    "stat_year": "2025",
+    "stat_pax": "29,179,737",
+    "en_foreign_routes": {
+      "Almaty": [
+        "Air Astana"
+      ],
+      "Aqtau": [
+        "FlyArystan"
+      ],
+      "Astana": [
+        "FlyArystan"
+      ],
+      "Bangkok–Suvarnabhumi": [
+        "Shandong Airlines",
+        "Tianjin Airlines"
+      ],
+      "Bishkek": [
+        "Aero Nomad Airlines"
+      ],
+      "Dushanbe": [
+        "Somon Air"
+      ],
+      "Kabul": [
+        "Ariana Afghan Airlines"
+      ],
+      "Khujand": [
+        "Somon Air"
+      ],
+      "Minsk": [
+        "Belavia"
+      ],
+      "Moscow–Sheremetyevo": [
+        "Air China"
+      ],
+      "Novosibirsk": [
+        "S7 Airlines"
+      ],
+      "Tashkent": [
+        "Air China",
+        "Tianjin Airlines"
+      ],
+      "Tbilisi": [
+        "Air China"
+      ],
+      "Şymkent": [
+        "SCAT Airlines"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Cathay Pacific",
+        "Hong Kong Airlines"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "中国南方航空",
+        "dests": [
+          "香港",
+          "阿拉木图",
+          "阿斯塔纳",
+          "比什凯克",
+          "奥什",
+          "杜尚别",
+          "阿什哈巴德",
+          "塔什干",
+          "撒马尔罕",
+          "巴库",
+          "葉里溫",
+          "第比利斯",
+          "迪拜",
+          "利雅得",
+          "德黑兰",
+          "首尔/仁川（经烟台）",
+          "伊斯兰堡",
+          "莫斯科/谢列梅捷沃",
+          "伊斯坦布尔",
+          "法蘭克福"
+        ]
+      },
+      {
+        "airline": "中國國際航空",
+        "dests": [
+          "塔什干",
+          "第比利斯",
+          "莫斯科/谢列梅捷沃"
+        ]
+      },
+      {
+        "airline": "乌鲁木齐航空",
+        "dests": [
+          "曼谷/素万纳普（经停洛阳）"
+        ]
+      },
+      {
+        "airline": "國泰航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "香港航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "大灣區航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "阿斯塔纳航空",
+        "dests": [
+          "阿拉木图",
+          "阿斯塔纳"
+        ]
+      },
+      {
+        "airline": "飛獅航空",
+        "dests": [
+          "阿斯塔纳",
+          "阿克套"
+        ]
+      },
+      {
+        "airline": "斯卡特航空",
+        "dests": [
+          "奇姆肯特"
+        ]
+      },
+      {
+        "airline": "翱游航空",
+        "dests": [
+          "比什凯克"
+        ]
+      },
+      {
+        "airline": "{{link-en",
+        "dests": [
+          "伊泰克航空"
+        ]
+      },
+      {
+        "airline": "乌兹别克斯坦航空",
+        "dests": [
+          "塔什干"
+        ]
+      },
+      {
+        "airline": "索蒙航空",
+        "dests": [
+          "杜尚别"
+        ]
+      },
+      {
+        "airline": "紅翼航空",
+        "dests": [
+          "葉卡捷琳堡"
+        ]
+      },
+      {
+        "airline": "西伯利亞航空",
+        "dests": [
+          "新西伯利亞（2027年3月29日復辦）"
+        ]
+      },
+      {
+        "airline": "白俄羅斯航空",
+        "dests": [
+          "明斯克"
+        ]
+      },
+      {
+        "airline": "峇迪航空",
+        "dests": [
+          "吉隆坡"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "SHE",
+    "icao": "ZYTX",
+    "province": "辽宁省",
+    "city": "沈阳市",
+    "name_cn": "沈阳桃仙国际机场",
+    "named_international": "是",
+    "category": "1A_真国际枢纽/干线(名带国际·外国客运≥10城)",
+    "foreign_pax_dests_2026": 13,
+    "hkmotw_pax_dests_2026": 2,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "24,938,062",
+    "en_foreign_routes": {
+      "Busan": [
+        "China Southern Airlines"
+      ],
+      "Dubai–International": [
+        "China Southern Airlines"
+      ],
+      "Frankfurt": [
+        "China Southern Airlines"
+      ],
+      "Hanoi": [
+        "Vietnam Airlines"
+      ],
+      "Jeju": [
+        "Spring Airlines"
+      ],
+      "Moscow–Sheremetyevo": [
+        "Chengdu Airlines"
+      ],
+      "Nha Trang": [
+        "VietJet Air",
+        "Vietnam Airlines"
+      ],
+      "Osaka–Kansai": [
+        "China Southern Airlines",
+        "Spring Airlines"
+      ],
+      "Pyongyang": [
+        "Air Koryo"
+      ],
+      "Seoul–Incheon": [
+        "China Southern Airlines",
+        "Korean Air",
+        "Trinity Airways"
+      ],
+      "Siem Reap": [
+        "Sky Angkor Airlines"
+      ],
+      "Singapore": [
+        "Scoot"
+      ],
+      "Vladivostok": [
+        "China Southern Airlines"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "China Southern Airlines"
+      ],
+      "Taipei–Taoyuan": [
+        "Uni Air"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "中国南方航空",
+        "dests": [
+          "香港",
+          "首尔/仁川",
+          "釜山",
+          "东京/成田",
+          "法蘭克福"
+        ]
+      },
+      {
+        "airline": "春秋航空",
+        "dests": [
+          "濟州"
+        ]
+      },
+      {
+        "airline": "高麗航空",
+        "dests": [
+          "平壤"
+        ]
+      },
+      {
+        "airline": "大韩航空",
+        "dests": [
+          "首尔/仁川"
+        ]
+      },
+      {
+        "airline": "泰瑞航空",
+        "dests": [
+          "首尔/仁川"
+        ]
+      },
+      {
+        "airline": "酷航",
+        "dests": [
+          "新加坡"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "FOC",
+    "icao": "ZSFZ",
+    "province": "福建省",
+    "city": "福州市",
+    "name_cn": "福州长乐国际机场",
+    "named_international": "是",
+    "category": "1A_真国际枢纽/干线(名带国际·外国客运≥10城)",
+    "foreign_pax_dests_2026": 12,
+    "hkmotw_pax_dests_2026": 3,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "16,117,180",
+    "en_foreign_routes": {
+      "Dili": [
+        "Aero Dili"
+      ],
+      "Hanoi": [
+        "Urumqi Air"
+      ],
+      "Ho Chi Minh City": [
+        "Urumqi Air"
+      ],
+      "Kuala Lumpur–International": [
+        "Shanghai Airlines",
+        "Urumqi Air"
+      ],
+      "Manado": [
+        "Lion Air"
+      ],
+      "Manila": [
+        "Urumqi Air"
+      ],
+      "New York–JFK": [
+        "Urumqi Air"
+      ],
+      "Phnom Penh": [
+        "Air Cambodia",
+        "Urumqi Air"
+      ],
+      "Singapore": [
+        "Urumqi Air"
+      ],
+      "Surabaya": [
+        "Urumqi Air"
+      ],
+      "Tokyo–Narita": [
+        "Air Cambodia",
+        "Urumqi Air"
+      ],
+      "Vientiane": [
+        "Urumqi Air"
+      ]
+    },
+    "en_hmt_routes": {
+      "Macau": [
+        "Urumqi Air"
+      ],
+      "Taipei–Songshan": [
+        "Urumqi Air"
+      ],
+      "Taipei–Taoyuan": [
+        "Urumqi Air"
+      ]
+    },
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "CGO",
+    "icao": "ZHCC",
+    "province": "河南省",
+    "city": "郑州市",
+    "name_cn": "郑州新郑国际机场",
+    "named_international": "是",
+    "category": "1A_真国际枢纽/干线(名带国际·外国客运≥10城)",
+    "foreign_pax_dests_2026": 12,
+    "hkmotw_pax_dests_2026": 2,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "29,191,990",
+    "en_foreign_routes": {
+      "Bangkok–Don Mueang": [
+        "Nok Air"
+      ],
+      "Bangkok–Suvarnabhumi": [
+        "Thai VietJet Air",
+        "West Air"
+      ],
+      "Hanoi": [
+        "China Express Airlines"
+      ],
+      "Jeju": [
+        "West Air"
+      ],
+      "Kuala Lumpur–International": [
+        "Batik Air Malaysia",
+        "China Express Airlines"
+      ],
+      "London–Gatwick": [
+        "China Express Airlines"
+      ],
+      "Luxembourg": [
+        "China Express Airlines"
+      ],
+      "Milan–Malpensa": [
+        "Jiangxi Air"
+      ],
+      "Phnom Penh": [
+        "Air Cambodia"
+      ],
+      "Phuket": [
+        "Thai Lion Air"
+      ],
+      "Seoul–Incheon": [
+        "China Express Airlines",
+        "Eastar Jet"
+      ],
+      "Sydney": [
+        "Tianjin Airlines"
+      ]
+    },
+    "en_hmt_routes": {
+      "Macau": [
+        "Air Macau"
+      ],
+      "Taipei–Taoyuan": [
+        "China Express Airlines"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "中国南方航空",
+        "dests": [
+          "台北/桃園",
+          "首爾/仁川",
+          "吉隆坡",
+          "曼谷/素万那普（季节性）",
+          "新加坡（季节性）",
+          "河内（季节性）",
+          "倫敦/盖特威克",
+          "盧森堡市"
+        ]
+      },
+      {
+        "airline": "吉祥航空",
+        "dests": [
+          "米兰/马尔彭萨"
+        ]
+      },
+      {
+        "airline": "天津航空",
+        "dests": [
+          "悉尼"
+        ]
+      },
+      {
+        "airline": "国泰航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "大韓航空",
+        "dests": [
+          "首尔/仁川"
+        ]
+      },
+      {
+        "airline": "易斯达航空",
+        "dests": [
+          "首尔/仁川"
+        ]
+      },
+      {
+        "airline": "酷航",
+        "dests": [
+          "新加坡"
+        ]
+      },
+      {
+        "airline": "峇迪航空",
+        "dests": [
+          "吉隆坡"
+        ]
+      },
+      {
+        "airline": "泰国狮子航空",
+        "dests": [
+          "曼谷/廊曼",
+          "普吉岛（季节性）"
+        ]
+      },
+      {
+        "airline": "柬埔寨國家航空",
+        "dests": [
+          "金邊"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "CSX",
+    "icao": "ZGHA",
+    "province": "湖南省",
+    "city": "长沙市",
+    "name_cn": "长沙黄花国际机场",
+    "named_international": "是",
+    "category": "1A_真国际枢纽/干线(名带国际·外国客运≥10城)",
+    "foreign_pax_dests_2026": 12,
+    "hkmotw_pax_dests_2026": 2,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "30,253,675",
+    "en_foreign_routes": {
+      "Addis Ababa": [
+        "China Southern Airlines"
+      ],
+      "Bangkok-Suvarnabhumi": [
+        "Air Travel"
+      ],
+      "Bangkok–Don Mueang": [
+        "Thai Lion Air"
+      ],
+      "Bangkok–Suvarnabhumi": [
+        "Beijing Capital Airlines",
+        "Thai Airways International",
+        "XiamenAir"
+      ],
+      "Kathmandu": [
+        "Himalaya Airlines"
+      ],
+      "Kuala Lumpur–International": [
+        "AirAsia X",
+        "Batik Air Malaysia"
+      ],
+      "London–Heathrow": [
+        "Hainan Airlines"
+      ],
+      "Manila": [
+        "West Air"
+      ],
+      "Nagoya–Centrair": [
+        "China Southern Airlines"
+      ],
+      "Nairobi–Jomo Kenyatta": [
+        "China Southern Airlines"
+      ],
+      "Phnom Penh": [
+        "Cambodia Airways"
+      ],
+      "Singapore": [
+        "Scoot"
+      ],
+      "Vientiane": [
+        "Lao Airlines",
+        "West Air"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Cathay Pacific"
+      ],
+      "Macau": [
+        "China Southern Airlines"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "中国南方航空",
+        "dests": [
+          "首尔/仁川",
+          "河內",
+          "内羅畢（从广州出发）",
+          "阿迪斯阿貝巴（从广州出发）"
+        ]
+      },
+      {
+        "airline": "厦门航空",
+        "dests": [
+          "曼谷/素万那普",
+          "吉隆坡"
+        ]
+      },
+      {
+        "airline": "海南航空",
+        "dests": [
+          "伦敦/希思罗 （从海口出发）"
+        ]
+      },
+      {
+        "airline": "湖南航空",
+        "dests": [
+          "曼谷/素万那普"
+        ]
+      },
+      {
+        "airline": "國泰航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "大韩航空",
+        "dests": [
+          "首尔/仁川"
+        ]
+      },
+      {
+        "airline": "酷航",
+        "dests": [
+          "新加坡"
+        ]
+      },
+      {
+        "airline": "马来西亚航空",
+        "dests": [
+          "吉隆坡"
+        ]
+      },
+      {
+        "airline": "全亞洲航空",
+        "dests": [
+          "吉隆坡"
+        ]
+      },
+      {
+        "airline": "峇迪航空",
+        "dests": [
+          "吉隆坡"
+        ]
+      },
+      {
+        "airline": "泰国亚洲航空",
+        "dests": [
+          "曼谷/廊曼"
+        ]
+      },
+      {
+        "airline": "泰国獅子航空",
+        "dests": [
+          "曼谷/廊曼"
+        ]
+      },
+      {
+        "airline": "天空吳哥航空",
+        "dests": [
+          "金邊"
+        ]
+      },
+      {
+        "airline": "老挝航空",
+        "dests": [
+          "萬象"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "TSN",
+    "icao": "ZBTJ",
+    "province": "天津市",
+    "city": "天津市/|}",
+    "name_cn": "天津滨海国际机场",
+    "named_international": "是",
+    "category": "1A_真国际枢纽/干线(名带国际·外国客运≥10城)",
+    "foreign_pax_dests_2026": 12,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "19,862,196",
+    "en_foreign_routes": {
+      "Bangkok–Don Mueang": [
+        "Thai Lion Air"
+      ],
+      "Jeju": [
+        "Spring Airlines"
+      ],
+      "Khabarovsk": [
+        "China Express Airlines"
+      ],
+      "London–Heathrow": [
+        "Tianjin Airlines"
+      ],
+      "Nagoya–Centrair": [
+        "Japan Airlines"
+      ],
+      "Phuket": [
+        "Shanghai Airlines"
+      ],
+      "Seoul–Incheon": [
+        "Air China",
+        "Korean Air",
+        "Tianjin Airlines"
+      ],
+      "Singapore": [
+        "Scoot"
+      ],
+      "Sydney–Kingsford Smith": [
+        "Tianjin Airlines"
+      ],
+      "Tokyo–Haneda": [
+        "Tianjin Airlines"
+      ],
+      "Tokyo–Narita": [
+        "Air China",
+        "Spring Japan"
+      ],
+      "Ulaanbaatar": [
+        "Hunnu Air"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Air China"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "天津航空",
+        "dests": [
+          "首爾/仁川",
+          "东京/羽田",
+          "大阪/關西",
+          "伦敦/希斯罗（经停西安）"
+        ]
+      },
+      {
+        "airline": "中國國際航空",
+        "dests": [
+          "香港",
+          "首爾/仁川"
+        ]
+      },
+      {
+        "airline": "大韓航空",
+        "dests": [
+          "首爾/仁川"
+        ]
+      },
+      {
+        "airline": "日本航空",
+        "dests": [
+          "名古屋"
+        ]
+      },
+      {
+        "airline": "春秋航空日本",
+        "dests": [
+          "東京/成田"
+        ]
+      },
+      {
+        "airline": "酷航",
+        "dests": [
+          "新加坡"
+        ]
+      },
+      {
+        "airline": "泰國獅子航空",
+        "dests": [
+          "曼谷/廊曼"
+        ]
+      },
+      {
+        "airline": "越南航空",
+        "dests": [
+          "芽庄（季节性）"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "HRB",
+    "icao": "ZYHB",
+    "province": "黑龙江省",
+    "city": "哈尔滨市",
+    "name_cn": "哈尔滨太平国际机场",
+    "named_international": "是",
+    "category": "1A_真国际枢纽/干线(名带国际·外国客运≥10城)",
+    "foreign_pax_dests_2026": 12,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "24,650,717",
+    "en_foreign_routes": {
+      "Bangkok–Don Mueang": [
+        "Thai AirAsia X"
+      ],
+      "Blagoveshchensk": [
+        "IrAero"
+      ],
+      "Irkutsk": [
+        "IrAero"
+      ],
+      "Khabarovsk": [
+        "Fuzhou Airlines"
+      ],
+      "Kuala Lumpur–International": [
+        "Batik Air Malaysia"
+      ],
+      "Petropavlovsk-Kamchatsky": [
+        "IrAero"
+      ],
+      "Seoul–Incheon": [
+        "Jeju Air"
+      ],
+      "Singapore": [
+        "Ruili Airlines"
+      ],
+      "Tokyo–Narita": [
+        "China Eastern Airlines",
+        "Spring Japan"
+      ],
+      "Ulaanbaatar": [
+        "Hunnu Air"
+      ],
+      "Vladivostok": [
+        "9 Air",
+        "Chengdu Airlines",
+        "China Express Airlines"
+      ],
+      "Yakutsk": [
+        "Yakutia Airlines"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Cathay Pacific",
+        "China Express Airlines"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "中國南方航空",
+        "dests": [
+          "香港",
+          "東京/成田",
+          "首爾/仁川",
+          "海參崴"
+        ]
+      },
+      {
+        "airline": "成都航空",
+        "dests": [
+          "海參崴"
+        ]
+      },
+      {
+        "airline": "深圳航空",
+        "dests": [
+          "新加坡（经停深圳）"
+        ]
+      },
+      {
+        "airline": "國泰航空",
+        "dests": [
+          "香港（2027年1月8日開辦）"
+        ]
+      },
+      {
+        "airline": "濟州航空",
+        "dests": [
+          "首爾/仁川"
+        ]
+      },
+      {
+        "airline": "春秋航空日本",
+        "dests": [
+          "東京/成田"
+        ]
+      },
+      {
+        "airline": "阿芙羅拉航空",
+        "dests": [
+          "海參崴",
+          "伯力",
+          "南萨哈林斯克"
+        ]
+      },
+      {
+        "airline": "罗西亚航空",
+        "dests": [
+          "克拉斯諾亞爾斯克"
+        ]
+      },
+      {
+        "airline": "伊尔航空",
+        "dests": [
+          "伊爾庫茨克",
+          "海兰泡",
+          "堪察加彼得羅巴夫洛夫斯克"
+        ]
+      },
+      {
+        "airline": "烏拉爾航空",
+        "dests": [
+          "葉卡捷琳堡"
+        ]
+      },
+      {
+        "airline": "雅庫特航空",
+        "dests": [
+          "雅庫茨克"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "DYG",
+    "icao": "ZGDY",
+    "province": "湖南省",
+    "city": "张家界市",
+    "name_cn": "张家界荷花国际机场",
+    "named_international": "是",
+    "category": "1A_真国际枢纽/干线(名带国际·外国客运≥10城)",
+    "foreign_pax_dests_2026": 11,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "2,062,663",
+    "en_foreign_routes": {
+      "Cheongju": [
+        "Eastar Jet",
+        "Loong Air",
+        "Shandong Airlines"
+      ],
+      "Daegu": [
+        "Shandong Airlines"
+      ],
+      "Kota Kinabalu": [
+        "Batik Air Malaysia"
+      ]
+    },
+    "en_hmt_routes": {},
+    "zh_intl_routes": [
+      {
+        "airline": "四川航空",
+        "dests": [
+          "首爾/仁川",
+          "清州",
+          "大邱",
+          "務安",
+          "大阪/關西"
+        ]
+      },
+      {
+        "airline": "長龍航空",
+        "dests": [
+          "清州",
+          "大邱",
+          "襄陽",
+          "新加坡"
+        ]
+      },
+      {
+        "airline": "中国南方航空",
+        "dests": [
+          "首爾/仁川"
+        ]
+      },
+      {
+        "airline": "上海航空",
+        "dests": [
+          "釜山"
+        ]
+      },
+      {
+        "airline": "青島航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "大灣區航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "大韓航空",
+        "dests": [
+          "首爾/仁川"
+        ]
+      },
+      {
+        "airline": "首爾航空",
+        "dests": [
+          "首爾/仁川"
+        ]
+      },
+      {
+        "airline": "釜山航空",
+        "dests": [
+          "釜山"
+        ]
+      },
+      {
+        "airline": "濟州航空",
+        "dests": [
+          "釜山",
+          "务安"
+        ]
+      },
+      {
+        "airline": "泰瑞航空",
+        "dests": [
+          "大邱"
+        ]
+      },
+      {
+        "airline": "易斯達航空",
+        "dests": [
+          "清州"
+        ]
+      },
+      {
+        "airline": "真航空",
+        "dests": [
+          "濟州"
+        ]
+      },
+      {
+        "airline": "馬來西亞峇迪航空",
+        "dests": [
+          "吉隆坡"
+        ]
+      },
+      {
+        "airline": "越捷航空",
+        "dests": [
+          "胡志明市",
+          "河內"
+        ]
+      },
+      {
+        "airline": "泰國越捷航空",
+        "dests": [
+          "曼谷/蘇凡納布"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "KWE",
+    "icao": "ZUGY",
+    "province": "贵州省",
+    "city": "贵阳市",
+    "name_cn": "贵阳龙洞堡国际机场",
+    "named_international": "是",
+    "category": "1A_真国际枢纽/干线(名带国际·外国客运≥10城)",
+    "foreign_pax_dests_2026": 10,
+    "hkmotw_pax_dests_2026": 2,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "22,731,681",
+    "en_foreign_routes": {
+      "Bangkok–Suvarnabhumi": [
+        "9 Air"
+      ],
+      "Jakarta–Soekarno-Hatta": [
+        "TransNusa"
+      ],
+      "Kuala Lumpur–International": [
+        "9 Air",
+        "Batik Air Malaysia"
+      ],
+      "Kuching": [
+        "9 Air"
+      ],
+      "Milan–Malpensa": [
+        "Hainan Airlines"
+      ],
+      "Nha Trang": [
+        "VietJet Air"
+      ],
+      "Paris–Charles de Gaulle": [
+        "Hainan Airlines"
+      ],
+      "Seoul–Incheon": [
+        "9 Air"
+      ],
+      "Siem Reap": [
+        "Sky Angkor Airlines"
+      ],
+      "Singapore": [
+        "Scoot"
+      ]
+    },
+    "en_hmt_routes": {
+      "Macau": [
+        "Air Macau"
+      ],
+      "Taipei–Taoyuan": [
+        "China Express Airlines"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "多彩貴州航空",
+        "dests": [
+          "河內（季节性）",
+          "胡志明市"
+        ]
+      },
+      {
+        "airline": "九元航空",
+        "dests": [
+          "曼谷/蘇凡納布",
+          "吉隆坡（季节性）",
+          "古晋（季节性）"
+        ]
+      },
+      {
+        "airline": "天津航空",
+        "dests": [
+          "新加坡"
+        ]
+      },
+      {
+        "airline": "澳门航空",
+        "dests": [
+          "澳门"
+        ]
+      },
+      {
+        "airline": "峇迪航空",
+        "dests": [
+          "吉隆坡（季节性）",
+          "槟城（季节性）"
+        ]
+      },
+      {
+        "airline": "酷航",
+        "dests": [
+          "新加坡（2026年10月26日开航）"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "TNA",
+    "icao": "ZSJN",
+    "province": "山东省",
+    "city": "济南市",
+    "name_cn": "济南遥墙国际机场",
+    "named_international": "是",
+    "category": "1B_区域常态国际机场(名带国际·外国客运3-9城)",
+    "foreign_pax_dests_2026": 8,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "20,329,972",
+    "en_foreign_routes": {
+      "Bangkok–Suvarnabhumi": [
+        "Shandong Airlines"
+      ],
+      "Hanoi": [
+        "China Southern Airlines",
+        "Shandong Airlines"
+      ],
+      "Ho Chi Minh City": [
+        "Shandong Airlines"
+      ],
+      "Osaka–Kansai": [
+        "Shandong Airlines"
+      ],
+      "Seoul–Incheon": [
+        "Shandong Airlines",
+        "Trinity Airways"
+      ],
+      "Singapore": [
+        "Shandong Airlines"
+      ],
+      "Sydney": [
+        "China Eastern Airlines"
+      ],
+      "Vientiane": [
+        "China Southern Airlines"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Shandong Airlines"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "山东航空",
+        "dests": [
+          "香港",
+          "首尔/仁川",
+          "大阪/關西",
+          "曼谷/素万那普",
+          "新加坡",
+          "吉隆坡",
+          "胡志明市",
+          "河内"
+        ]
+      },
+      {
+        "airline": "中国东方航空",
+        "dests": [
+          "悉尼"
+        ]
+      },
+      {
+        "airline": "海南航空",
+        "dests": [
+          "巴黎/戴高乐（經重慶）"
+        ]
+      },
+      {
+        "airline": "澳門航空",
+        "dests": [
+          "澳門"
+        ]
+      },
+      {
+        "airline": "可依航空",
+        "dests": [
+          "首尔/仁川"
+        ]
+      },
+      {
+        "airline": "泰瑞航空",
+        "dests": [
+          "首尔/仁川"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "WUX",
+    "icao": "ZSWX",
+    "province": "江苏省",
+    "city": "无锡市/苏州市",
+    "name_cn": "苏南硕放国际机场",
+    "named_international": "是",
+    "category": "1B_区域常态国际机场(名带国际·外国客运3-9城)",
+    "foreign_pax_dests_2026": 7,
+    "hkmotw_pax_dests_2026": 2,
+    "has_intl_cargo": "是",
+    "rename_note": "对外挂牌苏南硕放国际机场(许可证登记无锡硕放机场)",
+    "stat_year": "2025",
+    "stat_pax": "10,967,778",
+    "en_foreign_routes": {
+      "Jeju": [
+        "Juneyao Air"
+      ],
+      "Kuala Lumpur-International": [
+        "Juneyao Air"
+      ],
+      "Nha Trang": [
+        "VietJet Air"
+      ],
+      "Osaka–Kansai": [
+        "Shenzhen Airlines"
+      ],
+      "Seoul–Incheon": [
+        "Shenzhen Airlines"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "HK Express"
+      ],
+      "Macau": [
+        "9 Air"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "深圳航空",
+        "dests": [
+          "香港",
+          "澳門",
+          "首爾/仁川",
+          "大阪/关西"
+        ]
+      },
+      {
+        "airline": "中国东方航空",
+        "dests": [
+          "澳門",
+          "首爾/仁川"
+        ]
+      },
+      {
+        "airline": "吉祥航空",
+        "dests": [
+          "济州",
+          "新加坡",
+          "吉隆坡"
+        ]
+      },
+      {
+        "airline": "瑞丽航空",
+        "dests": [
+          "西哈努克市"
+        ]
+      },
+      {
+        "airline": "香港快運航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "越捷航空",
+        "dests": [
+          "芽庄"
+        ]
+      },
+      {
+        "airline": "泰国越捷航空",
+        "dests": [
+          "乌隆他尼"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "WNZ",
+    "icao": "ZSWZ",
+    "province": "浙江省",
+    "city": "温州市",
+    "name_cn": "温州龙湾国际机场",
+    "named_international": "是",
+    "category": "1B_区域常态国际机场(名带国际·外国客运3-9城)",
+    "foreign_pax_dests_2026": 7,
+    "hkmotw_pax_dests_2026": 2,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "13,058,523",
+    "en_foreign_routes": {
+      "Bangkok-Suvarnabhumi": [
+        "Hainan Airlines"
+      ],
+      "Jeju": [
+        "Air China"
+      ],
+      "Madrid": [
+        "Chengdu Airlines"
+      ],
+      "Phu Quoc": [
+        "Pacific Airlines"
+      ],
+      "Rome–Fiumicino": [
+        "Chengdu Airlines"
+      ],
+      "Seoul–Incheon": [
+        "Air China"
+      ],
+      "Vientiane": [
+        "9 Air"
+      ]
+    },
+    "en_hmt_routes": {
+      "Macau": [
+        "Air Macau"
+      ]
+    },
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "NNG",
+    "icao": "ZGNN",
+    "province": "广西壮族自治区",
+    "city": "南宁市",
+    "name_cn": "南宁吴圩国际机场",
+    "named_international": "是",
+    "category": "1B_区域常态国际机场(名带国际·外国客运3-9城)",
+    "foreign_pax_dests_2026": 7,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "13,502,293",
+    "en_foreign_routes": {
+      "Bangkok–Suvarnabhumi": [
+        "Spring Airlines"
+      ],
+      "Hai Phong": [
+        "Beijing Capital Airlines"
+      ],
+      "Jakarta–Soekarno-Hatta": [
+        "Batik Air"
+      ],
+      "Kuala Lumpur–International": [
+        "AirAsia"
+      ],
+      "Manila": [
+        "Shandong Airlines"
+      ],
+      "Phnom Penh": [
+        "Air Cambodia"
+      ],
+      "Yangon": [
+        "Suparna Airlines"
+      ]
+    },
+    "en_hmt_routes": {
+      "Macau": [
+        "Air Macau"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "北部灣航空",
+        "dests": [
+          "曼谷/素万那普",
+          "河內",
+          "万象"
+        ]
+      },
+      {
+        "airline": "四川航空",
+        "dests": [
+          "曼谷/素万那普",
+          "吉隆坡",
+          "仰光"
+        ]
+      },
+      {
+        "airline": "深圳航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "春秋航空",
+        "dests": [
+          "曼谷/素万那普"
+        ]
+      },
+      {
+        "airline": "西部航空",
+        "dests": [
+          "仰光"
+        ]
+      },
+      {
+        "airline": "澳门航空",
+        "dests": [
+          "澳门"
+        ]
+      },
+      {
+        "airline": "亚洲航空",
+        "dests": [
+          "吉隆坡"
+        ]
+      },
+      {
+        "airline": "酷航",
+        "dests": [
+          "新加坡"
+        ]
+      },
+      {
+        "airline": "文莱皇家航空",
+        "dests": [
+          "斯里巴加湾市"
+        ]
+      },
+      {
+        "airline": "印尼峇迪航空",
+        "dests": [
+          "雅加达"
+        ]
+      },
+      {
+        "airline": "柬埔寨国家航空",
+        "dests": [
+          "金边"
+        ]
+      },
+      {
+        "airline": "老撾航空",
+        "dests": [
+          "万象"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "DLC",
+    "icao": "ZYTL",
+    "province": "辽宁省",
+    "city": "大连市",
+    "name_cn": "大连周水子国际机场",
+    "named_international": "是",
+    "category": "1B_区域常态国际机场(名带国际·外国客运3-9城)",
+    "foreign_pax_dests_2026": 6,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "",
+    "stat_pax": "",
+    "en_foreign_routes": {},
+    "en_hmt_routes": {},
+    "zh_intl_routes": [
+      {
+        "airline": "中國南方航空",
+        "dests": [
+          "首爾/仁川",
+          "東京/成田"
+        ]
+      },
+      {
+        "airline": "中国东方航空",
+        "dests": [
+          "新加坡（经南昌）"
+        ]
+      },
+      {
+        "airline": "中國國際航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "海南航空",
+        "dests": [
+          "海參崴（季节性）"
+        ]
+      },
+      {
+        "airline": "春秋航空",
+        "dests": [
+          "大阪"
+        ]
+      },
+      {
+        "airline": "日本航空",
+        "dests": [
+          "東京/羽田"
+        ]
+      },
+      {
+        "airline": "全日本空输",
+        "dests": [
+          "東京/成田"
+        ]
+      },
+      {
+        "airline": "大韓航空",
+        "dests": [
+          "首爾/仁川"
+        ]
+      },
+      {
+        "airline": "雅库特航空",
+        "dests": [
+          "伯力"
+        ]
+      },
+      {
+        "airline": "伊尔航空",
+        "dests": [
+          "伯力"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "YNT",
+    "icao": "ZSYT",
+    "province": "山东省",
+    "city": "烟台市",
+    "name_cn": "烟台蓬莱国际机场",
+    "named_international": "是",
+    "category": "1B_区域常态国际机场(名带国际·外国客运3-9城)",
+    "foreign_pax_dests_2026": 5,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "8,036,554",
+    "en_foreign_routes": {
+      "Bangkok–Suvarnabhumi": [
+        "Thai VietJet Air"
+      ],
+      "Seoul-Incheon": [
+        "Jin Air"
+      ]
+    },
+    "en_hmt_routes": {},
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "KWL",
+    "icao": "ZGKL",
+    "province": "广西壮族自治区",
+    "city": "桂林市",
+    "name_cn": "桂林两江国际机场",
+    "named_international": "是",
+    "category": "1B_区域常态国际机场(名带国际·外国客运3-9城)",
+    "foreign_pax_dests_2026": 5,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "6,504,366",
+    "en_foreign_routes": {
+      "Kuala Lumpur–International": [
+        "AirAsia",
+        "Batik Air Malaysia"
+      ],
+      "Seoul–Incheon": [
+        "Jeju Air",
+        "Jin Air"
+      ]
+    },
+    "en_hmt_routes": {},
+    "zh_intl_routes": [
+      {
+        "airline": "北部灣航空",
+        "dests": [
+          "河內"
+        ]
+      },
+      {
+        "airline": "大灣區航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "濟州航空",
+        "dests": [
+          "首尔/仁川（季节性）",
+          "大邱（季节性）"
+        ]
+      },
+      {
+        "airline": "真航空",
+        "dests": [
+          "首尔/仁川（季节性）",
+          "釜山（季节性）"
+        ]
+      },
+      {
+        "airline": "伊爾航空",
+        "dests": [
+          "伊爾庫茨克（季节性）",
+          "赤塔（季节性）",
+          "芽莊（季节性）"
+        ]
+      },
+      {
+        "airline": "亚洲航空（AK)",
+        "dests": [
+          "吉隆坡"
+        ]
+      },
+      {
+        "airline": "峇迪航空（OD)",
+        "dests": [
+          "吉隆坡"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "LJG",
+    "icao": "ZPLJ",
+    "province": "云南省",
+    "city": "丽江市",
+    "name_cn": "丽江三义国际机场",
+    "named_international": "是",
+    "category": "1B_区域常态国际机场(名带国际·外国客运3-9城)",
+    "foreign_pax_dests_2026": 5,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "8,631,218",
+    "en_foreign_routes": {
+      "Bangkok–Suvarnabhumi": [
+        "Ruili Airlines"
+      ],
+      "Hai Phong": [
+        "Juneyao Air"
+      ],
+      "Hanoi": [
+        "Bamboo Airways"
+      ],
+      "Ho Chi Minh City": [
+        "Ruili Airlines"
+      ],
+      "Singapore": [
+        "Bamboo Airways"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Hong Kong Airlines"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "祥鹏航空",
+        "dests": [
+          "海防"
+        ]
+      },
+      {
+        "airline": "瑞丽航空",
+        "dests": [
+          "胡志明市",
+          "曼谷/素万那普"
+        ]
+      },
+      {
+        "airline": "香港航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "越竹航空",
+        "dests": [
+          "河内"
+        ]
+      },
+      {
+        "airline": "越捷航空",
+        "dests": [
+          "胡志明市"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "LHW",
+    "icao": "ZLLL",
+    "province": "甘肃省",
+    "city": "兰州市",
+    "name_cn": "兰州中川国际机场",
+    "named_international": "是",
+    "category": "1B_区域常态国际机场(名带国际·外国客运3-9城)",
+    "foreign_pax_dests_2026": 5,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "17,734,885",
+    "en_foreign_routes": {
+      "Bangkok–Don Mueang": [
+        "Juneyao Air",
+        "Spring Airlines"
+      ],
+      "Bangkok–Suvarnabhumi": [
+        "China Eastern Airlines",
+        "Spring Airlines"
+      ],
+      "Kuala Lumpur–International": [
+        "China Eastern Airlines"
+      ],
+      "Nagoya–Centrair": [
+        "China Eastern Airlines"
+      ],
+      "Vientiane": [
+        "Juneyao Air"
+      ]
+    },
+    "en_hmt_routes": {
+      "{{em|Charter:}} Hong Kong": [
+        "Hong Kong Airlines"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "中国东方航空",
+        "dests": [
+          "香港",
+          "名古屋（經上海/浦東）",
+          "曼谷/蘇凡納布（经昆明）",
+          "吉隆坡（經昆明）"
+        ]
+      },
+      {
+        "airline": "海南航空",
+        "dests": [
+          "新加坡（經海口）"
+        ]
+      },
+      {
+        "airline": "香港航空",
+        "dests": [
+          "香港"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "DSN",
+    "icao": "ZBDS",
+    "province": "内蒙古自治区",
+    "city": "鄂尔多斯市",
+    "name_cn": "鄂尔多斯伊金霍洛国际机场",
+    "named_international": "是",
+    "category": "1B_区域常态国际机场(名带国际·外国客运3-9城)",
+    "foreign_pax_dests_2026": 4,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "3,201,398",
+    "en_foreign_routes": {
+      "Daegu": [
+        "China United Airlines"
+      ],
+      "Kuala Lumpur–International": [
+        "Batik Air Malaysia"
+      ],
+      "Seoul–Incheon": [
+        "China United Airlines"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "China Eastern Airlines"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "中国联合航空",
+        "dests": [
+          "烏蘭巴托",
+          "清州（季節性）",
+          "濟州（季節性）",
+          "務安（季節性）",
+          "首爾/仁川（季節性）"
+        ]
+      },
+      {
+        "airline": "中国东方航空",
+        "dests": [
+          "香港（經西安）"
+        ]
+      },
+      {
+        "airline": "匈奴航空",
+        "dests": [
+          "乌兰巴托"
+        ]
+      },
+      {
+        "airline": "馬印航空",
+        "dests": [
+          "吉隆坡（季節性）"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "JJN",
+    "icao": "ZSQZ",
+    "province": "福建省",
+    "city": "泉州市",
+    "name_cn": "泉州晋江国际机场",
+    "named_international": "是",
+    "category": "1B_区域常态国际机场(名带国际·外国客运3-9城)",
+    "foreign_pax_dests_2026": 4,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "8,852,384",
+    "en_foreign_routes": {
+      "Manila": [
+        "Spring Airlines"
+      ]
+    },
+    "en_hmt_routes": {
+      "Macau": [
+        "Spring Airlines"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "厦门航空",
+        "dests": [
+          "澳门",
+          "吉隆坡",
+          "马尼拉",
+          "宿务"
+        ]
+      },
+      {
+        "airline": "菲律宾航空",
+        "dests": [
+          "马尼拉"
+        ]
+      },
+      {
+        "airline": "老挝航空",
+        "dests": [
+          "万象"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "ENH",
+    "icao": "ZHES",
+    "province": "湖北省",
+    "city": "恩施市",
+    "name_cn": "恩施许家坪国际机场",
+    "named_international": "是",
+    "category": "1B_区域常态国际机场(名带国际·外国客运3-9城)",
+    "foreign_pax_dests_2026": 4,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "否",
+    "rename_note": "2025.03民航局批复更名",
+    "stat_year": "2025",
+    "stat_pax": "1,947,626",
+    "en_foreign_routes": {
+      "Bangkok–Don Mueang": [
+        "Thai AirAsia"
+      ],
+      "Hanoi": [
+        "West Air"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Greater Bay Airlines"
+      ]
+    },
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "SWA",
+    "icao": "ZGOW",
+    "province": "广东省",
+    "city": "揭阳市/潮州市/汕头市",
+    "name_cn": "揭阳潮汕国际机场",
+    "named_international": "是",
+    "category": "1B_区域常态国际机场(名带国际·外国客运3-9城)",
+    "foreign_pax_dests_2026": 4,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "10,228,556",
+    "en_foreign_routes": {
+      "Kuala Lumpur–International": [
+        "AirAsia"
+      ]
+    },
+    "en_hmt_routes": {},
+    "zh_intl_routes": [
+      {
+        "airline": "春秋航空",
+        "dests": [
+          "曼谷/素萬那普"
+        ]
+      },
+      {
+        "airline": "亚洲航空",
+        "dests": [
+          "吉隆坡"
+        ]
+      },
+      {
+        "airline": "酷航",
+        "dests": [
+          "新加坡"
+        ]
+      },
+      {
+        "airline": "老挝航空",
+        "dests": [
+          "万象（季节性）"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "NGB",
+    "icao": "ZSNB",
+    "province": "浙江省",
+    "city": "宁波市",
+    "name_cn": "宁波栎社国际机场",
+    "named_international": "是",
+    "category": "1B_区域常态国际机场(名带国际·外国客运3-9城)",
+    "foreign_pax_dests_2026": 3,
+    "hkmotw_pax_dests_2026": 3,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "16,125,459",
+    "en_foreign_routes": {
+      "Ho Chi Minh City": [
+        "China Eastern Airlines"
+      ],
+      "Tokyo–Narita": [
+        "Spring Japan"
+      ],
+      "Vientiane": [
+        "Lao Airlines"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Cathay Pacific",
+        "China Eastern Airlines",
+        "HK Express"
+      ],
+      "Kaohsiung": [
+        "Qingdao Airlines"
+      ],
+      "Taipei–Taoyuan": [
+        "China Eastern Airlines"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "中国东方航空",
+        "dests": [
+          "香港",
+          "台北/桃園",
+          "新加坡",
+          "胡志明市（季节性）"
+        ]
+      },
+      {
+        "airline": "春秋航空",
+        "dests": [
+          "高雄",
+          "济州",
+          "曼谷/素万那普",
+          "普吉岛（季节性）"
+        ]
+      },
+      {
+        "airline": "上海航空",
+        "dests": [
+          "布达佩斯"
+        ]
+      },
+      {
+        "airline": "九元航空",
+        "dests": [
+          "万象"
+        ]
+      },
+      {
+        "airline": "國泰航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "香港快运航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "澳门航空",
+        "dests": [
+          "澳门"
+        ]
+      },
+      {
+        "airline": "普萊米婭航空",
+        "dests": [
+          "首爾/仁川"
+        ]
+      },
+      {
+        "airline": "泰国狮子航空",
+        "dests": [
+          "普吉岛（季节性）"
+        ]
+      },
+      {
+        "airline": "印尼峇迪航空",
+        "dests": [
+          "万鸦老（季节性）"
+        ]
+      },
+      {
+        "airline": "越捷航空",
+        "dests": [
+          "芽庄（季节性）"
+        ]
+      },
+      {
+        "airline": "老挝航空",
+        "dests": [
+          "万象"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "TYN",
+    "icao": "ZBYN",
+    "province": "山西省",
+    "city": "太原市",
+    "name_cn": "太原武宿国际机场",
+    "named_international": "是",
+    "category": "1B_区域常态国际机场(名带国际·外国客运3-9城)",
+    "foreign_pax_dests_2026": 3,
+    "hkmotw_pax_dests_2026": 2,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "14,573,546",
+    "en_foreign_routes": {
+      "Bangkok–Suvarnabhumi": [
+        "China Eastern Airlines"
+      ],
+      "Kuala Lumpur-International": [
+        "China Eastern Airlines"
+      ],
+      "Yangon": [
+        "Tianjin Airlines"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "China Eastern Airlines"
+      ],
+      "Macau": [
+        "China Eastern Airlines"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "中国东方航空",
+        "dests": [
+          "香港",
+          "曼谷/素万那普（经昆明）",
+          "吉隆坡（经昆明）"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "HFE",
+    "icao": "ZSOF",
+    "province": "安徽省",
+    "city": "合肥市",
+    "name_cn": "合肥新桥国际机场",
+    "named_international": "是",
+    "category": "1B_区域常态国际机场(名带国际·外国客运3-9城)",
+    "foreign_pax_dests_2026": 3,
+    "hkmotw_pax_dests_2026": 2,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "12,644,989",
+    "en_foreign_routes": {},
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "China Eastern Airlines",
+        "HK Express"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "中国东方航空",
+        "dests": [
+          "香港",
+          "澳門",
+          "新加坡"
+        ]
+      },
+      {
+        "airline": "香港快運航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "大韓航空",
+        "dests": [
+          "首爾/仁川"
+        ]
+      },
+      {
+        "airline": "泰国獅子航空",
+        "dests": [
+          "曼谷/廊曼"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "SJW",
+    "icao": "ZBSJ",
+    "province": "河北省",
+    "city": "石家庄市",
+    "name_cn": "石家庄正定国际机场",
+    "named_international": "是",
+    "category": "1B_区域常态国际机场(名带国际·外国客运3-9城)",
+    "foreign_pax_dests_2026": 3,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "12,014,301",
+    "en_foreign_routes": {
+      "Tokyo–Narita": [
+        "Sichuan Airlines"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Hainan Airlines"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "春秋航空",
+        "dests": [
+          "首爾/仁川",
+          "濟州"
+        ]
+      },
+      {
+        "airline": "河北航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "济州航空",
+        "dests": [
+          "首爾/仁川",
+          "大邱"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "DAT",
+    "icao": "ZBDT",
+    "province": "山西省",
+    "city": "大同市",
+    "name_cn": "大同云冈国际机场",
+    "named_international": "是",
+    "category": "1B_区域常态国际机场(名带国际·外国客运3-9城)",
+    "foreign_pax_dests_2026": 3,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "否",
+    "rename_note": "2024.01民航局批复更名",
+    "stat_year": "2025",
+    "stat_pax": "950,646",
+    "en_foreign_routes": {
+      "Bangkok–Don Mueang": [
+        "Thai Lion Air"
+      ],
+      "Cheongju": [
+        "Aero K"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Greater Bay Airlines"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "大灣區航空",
+        "dests": [
+          "香港（季節性）"
+        ]
+      },
+      {
+        "airline": "泰國獅子航空",
+        "dests": [
+          "曼谷/廊曼"
+        ]
+      },
+      {
+        "airline": "匈奴航空",
+        "dests": [
+          "乌兰巴托"
+        ]
+      },
+      {
+        "airline": "可依航空",
+        "dests": [
+          "清州市 （季節性）"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "YIH",
+    "icao": "ZHYC",
+    "province": "湖北省",
+    "city": "宜昌市",
+    "name_cn": "宜昌三峡国际机场",
+    "named_international": "是",
+    "category": "1B_区域常态国际机场(名带国际·外国客运3-9城)",
+    "foreign_pax_dests_2026": 3,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "3,406,149",
+    "en_foreign_routes": {
+      "Kuala Lumpur–International": [
+        "Air Changan"
+      ],
+      "Kuching": [
+        "Air Changan"
+      ],
+      "Vladivostok": [
+        "Shenzhen Airlines"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Greater Bay Airlines"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "长安航空",
+        "dests": [
+          "曼谷/素万那普",
+          "萬象",
+          "吉隆坡",
+          "古晉"
+        ]
+      },
+      {
+        "airline": "海南航空",
+        "dests": [
+          "新加坡（经海口）"
+        ]
+      },
+      {
+        "airline": "大灣區航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "雅庫特航空",
+        "dests": [
+          "海參崴",
+          "伯力"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "LXA",
+    "icao": "ZULS",
+    "province": "西藏自治区",
+    "city": "拉萨市",
+    "name_cn": "拉萨贡嘎国际机场",
+    "named_international": "是",
+    "category": "1B_区域常态国际机场(名带国际·外国客运3-9城)",
+    "foreign_pax_dests_2026": 3,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "否",
+    "rename_note": "已获批拉萨贡嘎国际机场",
+    "stat_year": "2025",
+    "stat_pax": "6,284,823",
+    "en_foreign_routes": {
+      "Kathmandu": [
+        "Himalaya Airlines"
+      ],
+      "Pokhara–International": [
+        "Himalaya Airlines"
+      ],
+      "Singapore": [
+        "Lucky Air"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Xizang Airlines"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "西藏航空",
+        "dests": [
+          "香港（經成都/天府）"
+        ]
+      },
+      {
+        "airline": "西部航空",
+        "dests": [
+          "新加坡（經重慶）"
+        ]
+      },
+      {
+        "airline": "喜馬拉雅航空",
+        "dests": [
+          "加德满都",
+          "博卡拉"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "NZH",
+    "icao": "ZBMZ",
+    "province": "内蒙古自治区",
+    "city": "满洲里市",
+    "name_cn": "满洲里西郊国际机场",
+    "named_international": "是",
+    "category": "1B_区域常态国际机场(名带国际·外国客运3-9城)",
+    "foreign_pax_dests_2026": 3,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "346,804",
+    "en_foreign_routes": {
+      "Irkutsk": [
+        "IrAero"
+      ],
+      "Krasnoyarsk": [
+        "IrAero"
+      ],
+      "Ulaanbaatar": [
+        "Hunnu Air"
+      ]
+    },
+    "en_hmt_routes": {},
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "YNJ",
+    "icao": "ZYYJ",
+    "province": "吉林省",
+    "city": "延吉市",
+    "name_cn": "延吉朝阳川国际机场",
+    "named_international": "是",
+    "category": "1B_区域常态国际机场(名带国际·外国客运3-9城)",
+    "foreign_pax_dests_2026": 3,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "1,383,620",
+    "en_foreign_routes": {
+      "Busan": [
+        "Air Busan"
+      ],
+      "Cheongju": [
+        "Eastar Jet"
+      ],
+      "Seoul–Incheon": [
+        "Air China",
+        "Jeju Air",
+        "Korean Air"
+      ]
+    },
+    "en_hmt_routes": {},
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "SHA",
+    "icao": "ZSSS",
+    "province": "上海市",
+    "city": "上海市",
+    "name_cn": "上海虹桥国际机场",
+    "named_international": "是",
+    "category": "1C_微弱独苗维系型(名带国际·仅1-2个外国客运点)",
+    "foreign_pax_dests_2026": 2,
+    "hkmotw_pax_dests_2026": 3,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "50,151,025",
+    "en_foreign_routes": {
+      "Seoul–Gimpo": [
+        "China Eastern Airlines",
+        "Korean Air",
+        "Shanghai Airlines"
+      ],
+      "Tokyo–Haneda": [
+        "All Nippon Airways",
+        "China Eastern Airlines",
+        "Japan Airlines",
+        "Shanghai Airlines"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Cathay Pacific",
+        "China Eastern Airlines",
+        "Hong Kong Airlines",
+        "Shanghai Airlines"
+      ],
+      "Macau": [
+        "Air Macau",
+        "China Eastern Airlines",
+        "Shanghai Airlines"
+      ],
+      "Taipei–Songshan": [
+        "Air China",
+        "China Airlines",
+        "China Eastern Airlines",
+        "EVA Air",
+        "Shanghai Airlines"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "中国东方航空",
+        "dests": [
+          "香港",
+          "澳门",
+          "台北/松山",
+          "首尔/金浦",
+          "东京/羽田"
+        ]
+      },
+      {
+        "airline": "上海航空",
+        "dests": [
+          "香港",
+          "澳门",
+          "台北/松山",
+          "首尔/金浦",
+          "东京/羽田"
+        ]
+      },
+      {
+        "airline": "中国国际航空",
+        "dests": [
+          "台北/松山"
+        ]
+      },
+      {
+        "airline": "國泰航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "香港航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "澳门航空",
+        "dests": [
+          "澳门"
+        ]
+      },
+      {
+        "airline": "中华航空",
+        "dests": [
+          "台北/松山"
+        ]
+      },
+      {
+        "airline": "长荣航空",
+        "dests": [
+          "台北/松山"
+        ]
+      },
+      {
+        "airline": "日本航空",
+        "dests": [
+          "东京/羽田"
+        ]
+      },
+      {
+        "airline": "全日本空输",
+        "dests": [
+          "东京/羽田"
+        ]
+      },
+      {
+        "airline": "大韩航空",
+        "dests": [
+          "首尔/金浦"
+        ]
+      },
+      {
+        "airline": "韩亚航空",
+        "dests": [
+          "首尔/金浦"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "YCU",
+    "icao": "ZBYC",
+    "province": "山西省",
+    "city": "运城市",
+    "name_cn": "运城盐湖国际机场",
+    "named_international": "是",
+    "category": "1C_微弱独苗维系型(名带国际·仅1-2个外国客运点)",
+    "foreign_pax_dests_2026": 2,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "否",
+    "rename_note": "2024.04民航局批复更名",
+    "stat_year": "2025",
+    "stat_pax": "2,873,454",
+    "en_foreign_routes": {
+      "Bangkok–Suvarnabhumi": [
+        "Shenzhen Airlines"
+      ],
+      "Nagoya–Centrair": [
+        "Shenzhen Airlines"
+      ]
+    },
+    "en_hmt_routes": {},
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "HLD",
+    "icao": "ZBLA",
+    "province": "内蒙古自治区",
+    "city": "呼伦贝尔市",
+    "name_cn": "呼伦贝尔海拉尔国际机场",
+    "named_international": "是",
+    "category": "1C_微弱独苗维系型(名带国际·仅1-2个外国客运点)",
+    "foreign_pax_dests_2026": 2,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "3,239,067",
+    "en_foreign_routes": {},
+    "en_hmt_routes": {},
+    "zh_intl_routes": [
+      {
+        "airline": "中国国际航空",
+        "dests": [
+          "赤塔"
+        ]
+      },
+      {
+        "airline": "香港航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "匈奴航空",
+        "dests": [
+          "乌兰巴托"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "CGQ",
+    "icao": "ZYCC",
+    "province": "吉林省",
+    "city": "长春市",
+    "name_cn": "长春龙嘉国际机场",
+    "named_international": "是",
+    "category": "1C_微弱独苗维系型(名带国际·仅1-2个外国客运点)",
+    "foreign_pax_dests_2026": 2,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "17,759,299",
+    "en_foreign_routes": {
+      "Kuala Lumpur–International": [
+        "Ruili Airlines"
+      ],
+      "Vladivostok": [
+        "Air Travel"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "LJ Air"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "中国南方航空",
+        "dests": [
+          "東京/成田",
+          "首尔/仁川"
+        ]
+      },
+      {
+        "airline": "海南航空",
+        "dests": [
+          "新加坡（经海口）",
+          "香港"
+        ]
+      },
+      {
+        "airline": "成都航空",
+        "dests": [
+          "海参崴"
+        ]
+      },
+      {
+        "airline": "上海航空",
+        "dests": [
+          "吉隆坡（经福州）",
+          "曼谷（经上海浦东）"
+        ]
+      },
+      {
+        "airline": "大韓航空",
+        "dests": [
+          "首尔/仁川"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "INC",
+    "icao": "ZLIC",
+    "province": "宁夏回族自治区",
+    "city": "银川市",
+    "name_cn": "银川河东国际机场",
+    "named_international": "是",
+    "category": "1C_微弱独苗维系型(名带国际·仅1-2个外国客运点)",
+    "foreign_pax_dests_2026": 2,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "9,860,514",
+    "en_foreign_routes": {
+      "Dubai–International": [
+        "Shanghai Airlines"
+      ],
+      "Kuala Lumpur–International": [
+        "9 Air"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Shanghai Airlines"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "廈門航空",
+        "dests": [
+          "香港"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "JMU",
+    "icao": "ZYJM",
+    "province": "黑龙江省",
+    "city": "佳木斯市",
+    "name_cn": "佳木斯松江国际机场",
+    "named_international": "是",
+    "category": "1C_微弱独苗维系型(名带国际·仅1-2个外国客运点)",
+    "foreign_pax_dests_2026": 2,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "875,834",
+    "en_foreign_routes": {
+      "Khabarovsk": [
+        "Air China"
+      ]
+    },
+    "en_hmt_routes": {},
+    "zh_intl_routes": [
+      {
+        "airline": "济州航空",
+        "dests": [
+          "首尔仁川"
+        ]
+      },
+      {
+        "airline": "{{Location map+",
+        "dests": [
+          "China"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "YTY",
+    "icao": "ZSYA",
+    "province": "江苏省",
+    "city": "扬州市/泰州市",
+    "name_cn": "扬州泰州国际机场",
+    "named_international": "是",
+    "category": "1C_微弱独苗维系型(名带国际·仅1-2个外国客运点)",
+    "foreign_pax_dests_2026": 2,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "4,163,596",
+    "en_foreign_routes": {
+      "Kuala Lumpur–International": [
+        "Kunming Airlines"
+      ],
+      "Seoul–Incheon": [
+        "Sichuan Airlines"
+      ]
+    },
+    "en_hmt_routes": {},
+    "zh_intl_routes": [
+      {
+        "airline": "春秋航空",
+        "dests": [
+          "首爾/仁川",
+          "曼谷/素万那普（季节性）"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "WEH",
+    "icao": "ZSWH",
+    "province": "山东省",
+    "city": "威海市",
+    "name_cn": "威海大水泊国际机场",
+    "named_international": "是",
+    "category": "1C_微弱独苗维系型(名带国际·仅1-2个外国客运点)",
+    "foreign_pax_dests_2026": 2,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "是",
+    "rename_note": "已获批更名威海大水泊国际机场",
+    "stat_year": "2025",
+    "stat_pax": "2,908,096",
+    "en_foreign_routes": {
+      "Khabarovsk": [
+        "Yakutia Airlines"
+      ],
+      "Seoul–Incheon": [
+        "Jeju Air"
+      ]
+    },
+    "en_hmt_routes": {},
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "JHG",
+    "icao": "ZPJH",
+    "province": "云南省",
+    "city": "景洪市",
+    "name_cn": "西双版纳嘎洒国际机场",
+    "named_international": "是",
+    "category": "1C_微弱独苗维系型(名带国际·仅1-2个外国客运点)",
+    "foreign_pax_dests_2026": 2,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "7,711,821",
+    "en_foreign_routes": {
+      "Bangkok–Suvarnabhumi": [
+        "Air Travel"
+      ]
+    },
+    "en_hmt_routes": {},
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "CZX",
+    "icao": "ZSCG",
+    "province": "江苏省",
+    "city": "常州市",
+    "name_cn": "常州奔牛国际机场",
+    "named_international": "是",
+    "category": "1C_微弱独苗维系型(名带国际·仅1-2个外国客运点)",
+    "foreign_pax_dests_2026": 1,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "5,139,214",
+    "en_foreign_routes": {
+      "Vientiane": [
+        "Lao Airlines"
+      ]
+    },
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "HK Express"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "香港快運航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "澳门航空",
+        "dests": [
+          "澳门"
+        ]
+      },
+      {
+        "airline": "越捷航空",
+        "dests": [
+          "芽庄（季节性）"
+        ]
+      },
+      {
+        "airline": "越南航空",
+        "dests": [
+          "芽庄（季节性）"
+        ]
+      },
+      {
+        "airline": "老挝航空",
+        "dests": [
+          "万象"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "HET",
+    "icao": "ZBHH",
+    "province": "内蒙古自治区",
+    "city": "呼和浩特市",
+    "name_cn": "呼和浩特白塔/盛乐国际机场",
+    "named_international": "是",
+    "category": "1C_微弱独苗维系型(名带国际·仅1-2个外国客运点)",
+    "foreign_pax_dests_2026": 1,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "否",
+    "rename_note": "白塔现役运营乌兰巴托(国航/蒙古航)/香港(大湾区航)，盛乐4F新机场转场衔接中",
+    "stat_year": "",
+    "stat_pax": "",
+    "en_foreign_routes": {},
+    "en_hmt_routes": {},
+    "zh_intl_routes": [
+      {
+        "airline": "中国国际航空",
+        "dests": [
+          "烏蘭巴托"
+        ]
+      },
+      {
+        "airline": "大灣區航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "蒙古民用航空（OM)",
+        "dests": [
+          "烏蘭巴托"
+        ]
+      },
+      {
+        "airline": "蒙古航空",
+        "dests": [
+          "烏蘭巴托"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "MDG",
+    "icao": "ZYMD",
+    "province": "黑龙江省",
+    "city": "牡丹江市",
+    "name_cn": "牡丹江海浪国际机场",
+    "named_international": "是",
+    "category": "1C_微弱独苗维系型(名带国际·仅1-2个外国客运点)",
+    "foreign_pax_dests_2026": 1,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2021",
+    "stat_pax": "757,451",
+    "en_foreign_routes": {},
+    "en_hmt_routes": {},
+    "zh_intl_routes": [
+      {
+        "airline": "中国南方航空",
+        "dests": [
+          "首尔/仁川"
+        ]
+      },
+      {
+        "airline": "大韓航空",
+        "dests": [
+          "首尔/仁川"
+        ]
+      },
+      {
+        "airline": "{{Location map+",
+        "dests": [
+          "China"
+        ]
+      },
+      {
+        "airline": "漠河]]}}'''</small>",
+        "dests": [
+          "label_size=100"
+        ]
+      },
+      {
+        "airline": "黑河]]}}'''</small>",
+        "dests": [
+          "label_size=100"
+        ]
+      },
+      {
+        "airline": "撫遠]]}}'''</small>",
+        "dests": [
+          "label_size=100"
+        ]
+      },
+      {
+        "airline": "哈爾濱]]}}'''</small>",
+        "dests": [
+          "label_size=100"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "YNZ",
+    "icao": "ZSYN",
+    "province": "江苏省",
+    "city": "盐城市",
+    "name_cn": "盐城南洋国际机场",
+    "named_international": "是",
+    "category": "1C_微弱独苗维系型(名带国际·仅1-2个外国客运点)",
+    "foreign_pax_dests_2026": 1,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "2,034,871",
+    "en_foreign_routes": {
+      "Seoul–Incheon": [
+        "Asiana Airlines"
+      ]
+    },
+    "en_hmt_routes": {},
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "TXN",
+    "icao": "ZSTX",
+    "province": "安徽省",
+    "city": "黄山市",
+    "name_cn": "黄山屯溪国际机场",
+    "named_international": "是",
+    "category": "1C_微弱独苗维系型(名带国际·仅1-2个外国客运点)",
+    "foreign_pax_dests_2026": 1,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "318,012",
+    "en_foreign_routes": {
+      "Kuala Lumpur–International": [
+        "Batik Air Malaysia"
+      ]
+    },
+    "en_hmt_routes": {},
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "KHN",
+    "icao": "ZSCN",
+    "province": "江西省",
+    "city": "南昌市",
+    "name_cn": "南昌昌北国际机场",
+    "named_international": "是",
+    "category": "1C_微弱独苗维系型(名带国际·仅1-2个外国客运点)",
+    "foreign_pax_dests_2026": 1,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "11,936,032",
+    "en_foreign_routes": {
+      "Bangkok–Don Mueang": [
+        "Thai Lion Air"
+      ]
+    },
+    "en_hmt_routes": {},
+    "zh_intl_routes": [
+      {
+        "airline": "中國東方航空",
+        "dests": [
+          "澳門",
+          "新加坡"
+        ]
+      },
+      {
+        "airline": "江西航空",
+        "dests": [
+          "吉隆坡"
+        ]
+      },
+      {
+        "airline": "春秋航空",
+        "dests": [
+          "曼谷/素万那普"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "LYI",
+    "icao": "ZSLY",
+    "province": "山东省",
+    "city": "临沂市",
+    "name_cn": "临沂启阳国际机场",
+    "named_international": "是",
+    "category": "1C_微弱独苗维系型(名带国际·仅1-2个外国客运点)",
+    "foreign_pax_dests_2026": 1,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "否",
+    "rename_note": "2023.12民航局批复更名",
+    "stat_year": "2025",
+    "stat_pax": "2,467,279",
+    "en_foreign_routes": {},
+    "en_hmt_routes": {},
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "BAR",
+    "icao": "ZJQH",
+    "province": "海南省",
+    "city": "琼海市",
+    "name_cn": "琼海博鳌国际机场",
+    "named_international": "是",
+    "category": "1C_微弱独苗维系型(名带国际·仅1-2个外国客运点)",
+    "foreign_pax_dests_2026": 1,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "否",
+    "rename_note": "2024.04民航局批复更名",
+    "stat_year": "2025",
+    "stat_pax": "848,808",
+    "en_foreign_routes": {
+      "Kuala Lumpur-International": [
+        "China United Airlines"
+      ]
+    },
+    "en_hmt_routes": {},
+    "zh_intl_routes": [
+      {
+        "airline": "海南航空",
+        "dests": [
+          "吉隆坡"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "LUM",
+    "icao": "ZPMS",
+    "province": "云南省",
+    "city": "芒市",
+    "name_cn": "德宏芒市国际机场",
+    "named_international": "是",
+    "category": "1C_微弱独苗维系型(名带国际·仅1-2个外国客运点)",
+    "foreign_pax_dests_2026": 1,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "3,075,024",
+    "en_foreign_routes": {},
+    "en_hmt_routes": {},
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "DNH",
+    "icao": "ZLDH",
+    "province": "甘肃省",
+    "city": "敦煌市",
+    "name_cn": "敦煌莫高国际机场",
+    "named_international": "是",
+    "category": "1C_微弱独苗维系型(名带国际·仅1-2个外国客运点)",
+    "foreign_pax_dests_2026": 1,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "1,285,341",
+    "en_foreign_routes": {
+      "Kuala Lumpur–International": [
+        "Batik Air Malaysia"
+      ]
+    },
+    "en_hmt_routes": {},
+    "zh_intl_routes": [
+      {
+        "airline": "香港航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "大灣區航空",
+        "dests": [
+          "香港（旅遊包機）"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "KHG",
+    "icao": "ZWSH",
+    "province": "新疆维吾尔自治区",
+    "city": "喀什市",
+    "name_cn": "喀什徕宁国际机场",
+    "named_international": "是",
+    "category": "1C_微弱独苗维系型(名带国际·仅1-2个外国客运点)",
+    "foreign_pax_dests_2026": 1,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "否",
+    "rename_note": "2023.08民航局批复更名",
+    "stat_year": "2025",
+    "stat_pax": "5,233,499",
+    "en_foreign_routes": {
+      "Islamabad": [
+        "China Express Airlines"
+      ]
+    },
+    "en_hmt_routes": {},
+    "zh_intl_routes": [
+      {
+        "airline": "中國南方航空",
+        "dests": [
+          "伊斯兰堡"
+        ]
+      },
+      {
+        "airline": "成都航空",
+        "dests": [
+          "苦盏"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "YIN",
+    "icao": "ZWYN",
+    "province": "新疆维吾尔自治区",
+    "city": "伊宁市",
+    "name_cn": "伊犁伊宁国际机场",
+    "named_international": "是",
+    "category": "1C_微弱独苗维系型(名带国际·仅1-2个外国客运点)",
+    "foreign_pax_dests_2026": 1,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "否",
+    "rename_note": "2024.06民航局批复更名",
+    "stat_year": "2025",
+    "stat_pax": "3,454,959",
+    "en_foreign_routes": {
+      "Almaty": [
+        "China Express Airlines"
+      ]
+    },
+    "en_hmt_routes": {},
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "XUZ",
+    "icao": "ZSXZ",
+    "province": "江苏省",
+    "city": "徐州市",
+    "name_cn": "徐州观音国际机场",
+    "named_international": "是",
+    "category": "1D_仅港澳台或纯国际货运型(名带国际·无外国定期客班)",
+    "foreign_pax_dests_2026": 0,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "4,082,736",
+    "en_foreign_routes": {},
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Greater Bay Airlines"
+      ]
+    },
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "NTG",
+    "icao": "ZSNT",
+    "province": "江苏省",
+    "city": "南通市",
+    "name_cn": "南通兴东国际机场",
+    "named_international": "是",
+    "category": "1D_仅港澳台或纯国际货运型(名带国际·无外国定期客班)",
+    "foreign_pax_dests_2026": 0,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2023",
+    "stat_pax": "3,659,099",
+    "en_foreign_routes": {},
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "HK Express"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "九元航空",
+        "dests": [
+          "萬象（季節性）"
+        ]
+      },
+      {
+        "airline": "香港快運航空",
+        "dests": [
+          "香港（2027年1月29日開辦）"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "CTU",
+    "icao": "ZUUU",
+    "province": "四川省",
+    "city": "成都市",
+    "name_cn": "成都双流国际机场",
+    "named_international": "是",
+    "category": "1D_仅港澳台或纯国际货运型(名带国际·无外国定期客班)",
+    "foreign_pax_dests_2026": 0,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "33,518,945",
+    "en_foreign_routes": {},
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "Air China"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "四川航空",
+        "dests": [
+          "香港",
+          "台北/松山"
+        ]
+      },
+      {
+        "airline": "中国国际航空",
+        "dests": [
+          "香港",
+          "台北/桃园"
+        ]
+      },
+      {
+        "airline": "西藏航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "香港航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "国泰航空",
+        "dests": [
+          "香港"
+        ]
+      },
+      {
+        "airline": "澳门航空",
+        "dests": [
+          "澳门"
+        ]
+      },
+      {
+        "airline": "中华航空",
+        "dests": [
+          "台北/桃园"
+        ]
+      },
+      {
+        "airline": "长荣航空",
+        "dests": [
+          "台北/桃园"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "HIA",
+    "icao": "ZSSH",
+    "province": "江苏省",
+    "city": "淮安市",
+    "name_cn": "淮安涟水国际机场",
+    "named_international": "是",
+    "category": "1D_仅港澳台或纯国际货运型(名带国际·无外国定期客班)",
+    "foreign_pax_dests_2026": 0,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "2,007,564",
+    "en_foreign_routes": {},
+    "en_hmt_routes": {},
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "EHU",
+    "icao": "ZHEC",
+    "province": "湖北省",
+    "city": "鄂州市",
+    "name_cn": "鄂州花湖国际机场",
+    "named_international": "是",
+    "category": "1D_仅港澳台或纯国际货运型(名带国际·无外国定期客班)",
+    "foreign_pax_dests_2026": 0,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "是",
+    "rename_note": "2024.05获批更名国际机场(顺丰主基地·专业全货运口岸，通达法兰克福/列日/芝加哥等22+国际全货机航点，0国际客班)",
+    "stat_year": "2024",
+    "stat_pax": "438,562",
+    "en_foreign_routes": {},
+    "en_hmt_routes": {},
+    "zh_intl_routes": [
+      {
+        "airline": "顺丰航空",
+        "dests": [
+          "港澳台：香港",
+          "东亚：首尔",
+          "南亚：德里",
+          "金奈",
+          "班加罗尔",
+          "拉合尔",
+          "中亚：阿拉木图",
+          "西亚：阿布扎比",
+          "欧洲：列日",
+          "法兰克福",
+          "布达佩斯",
+          "奥斯陆",
+          "北美：安克雷奇",
+          "纽约/肯尼迪",
+          "哈利法克斯",
+          "洛杉磯國際機場"
+        ]
+      },
+      {
+        "airline": "中州航空",
+        "dests": [
+          "河内",
+          "巴黎"
+        ]
+      },
+      {
+        "airline": "江苏京东货运航空",
+        "dests": [
+          "曼谷/素万那普",
+          "河内"
+        ]
+      },
+      {
+        "airline": "杭州圆通货运航空",
+        "dests": [
+          "克拉克",
+          "曼谷/素万那普"
+        ]
+      },
+      {
+        "airline": "My Freighter航空",
+        "dests": [
+          "塔什干",
+          "米兰-马尔彭萨"
+        ]
+      },
+      {
+        "airline": "阿提哈德航空",
+        "dests": [
+          "阿布扎比"
+        ]
+      },
+      {
+        "airline": "靛藍航空",
+        "dests": [
+          "加尔各答"
+        ]
+      },
+      {
+        "airline": "埃塞俄比亚航空",
+        "dests": [
+          "亚德斯亚贝巴"
+        ]
+      },
+      {
+        "airline": "卡利塔航空",
+        "dests": [
+          "首尔",
+          "安克雷奇",
+          "芝加哥",
+          "迈阿密"
+        ]
+      },
+      {
+        "airline": "阿特拉斯航空",
+        "dests": [
+          "首尔",
+          "名古屋",
+          "河内",
+          "安克雷奇",
+          "西雅图",
+          "芝加哥",
+          "芝加哥",
+          "达拉斯",
+          "檀香山"
+        ]
+      },
+      {
+        "airline": "马士基航空",
+        "dests": [
+          "纳沃伊",
+          "比隆",
+          "列日"
+        ]
+      },
+      {
+        "airline": "西伯利亚航空",
+        "dests": [
+          "莫斯科/多莫杰多沃"
+        ]
+      },
+      {
+        "airline": "Geosky航空",
+        "dests": [
+          "第比利斯",
+          "布达佩斯"
+        ]
+      },
+      {
+        "airline": "ASL比利时航空",
+        "dests": [
+          "阿拉木图",
+          "列日"
+        ]
+      },
+      {
+        "airline": "加利斯航空",
+        "dests": [
+          "萨拉戈萨"
+        ]
+      },
+      {
+        "airline": "Air One航空",
+        "dests": [
+          "东米德兰"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "BAV",
+    "icao": "ZBOW",
+    "province": "内蒙古自治区",
+    "city": "包头市",
+    "name_cn": "包头东河国际机场",
+    "named_international": "是",
+    "category": "1E_有名无实空壳挂牌型(名带国际·2026零国际及港澳台定期客班!)",
+    "foreign_pax_dests_2026": 0,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "1,965,255",
+    "en_foreign_routes": {},
+    "en_hmt_routes": {},
+    "zh_intl_routes": [
+      {
+        "airline": "匈奴航空",
+        "dests": [
+          "烏蘭巴托（季節性）"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "ERL",
+    "icao": "ZBER",
+    "province": "内蒙古自治区",
+    "city": "二连浩特市",
+    "name_cn": "二连浩特赛乌素国际机场",
+    "named_international": "是",
+    "category": "1E_有名无实空壳挂牌型(名带国际·2026零国际及港澳台定期客班!)",
+    "foreign_pax_dests_2026": 0,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "327,810",
+    "en_foreign_routes": {},
+    "en_hmt_routes": {},
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "LYG",
+    "icao": "ZSLG",
+    "province": "江苏省",
+    "city": "连云港市",
+    "name_cn": "连云港花果山国际机场",
+    "named_international": "是",
+    "category": "1E_有名无实空壳挂牌型(名带国际·2026零国际及港澳台定期客班!)",
+    "foreign_pax_dests_2026": 0,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "否",
+    "rename_note": "转场及口岸开放国际机场",
+    "stat_year": "2025",
+    "stat_pax": "1,746,839",
+    "en_foreign_routes": {},
+    "en_hmt_routes": {},
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "HSN",
+    "icao": "ZSZS",
+    "province": "浙江省",
+    "city": "舟山市",
+    "name_cn": "舟山普陀山国际机场",
+    "named_international": "是",
+    "category": "1E_有名无实空壳挂牌型(名带国际·2026零国际及港澳台定期客班!)",
+    "foreign_pax_dests_2026": 0,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "否",
+    "rename_note": "2024.03民航局批复更名",
+    "stat_year": "2025",
+    "stat_pax": "2,888,463",
+    "en_foreign_routes": {},
+    "en_hmt_routes": {},
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "ZHA",
+    "icao": "ZGZJ",
+    "province": "广东省",
+    "city": "湛江市",
+    "name_cn": "湛江吴川国际机场",
+    "named_international": "是",
+    "category": "1E_有名无实空壳挂牌型(名带国际·2026零国际及港澳台定期客班!)",
+    "foreign_pax_dests_2026": 0,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "否",
+    "rename_note": "迁建转场获批国际机场",
+    "stat_year": "2025",
+    "stat_pax": "3,122,262",
+    "en_foreign_routes": {},
+    "en_hmt_routes": {},
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "XNN",
+    "icao": "ZLXN",
+    "province": "青海省",
+    "city": "西宁市",
+    "name_cn": "西宁曹家堡国际机场",
+    "named_international": "是",
+    "category": "1E_有名无实空壳挂牌型(名带国际·2026零国际及港澳台定期客班!)",
+    "foreign_pax_dests_2026": 0,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "7,877,903",
+    "en_foreign_routes": {},
+    "en_hmt_routes": {},
+    "zh_intl_routes": [
+      {
+        "airline": "中国东方航空",
+        "dests": [
+          "香港（经西安）"
+        ]
+      },
+      {
+        "airline": "香港航空",
+        "dests": [
+          "香港（季節性）"
+        ]
+      },
+      {
+        "airline": "泰国越捷航空",
+        "dests": [
+          "曼谷/素万那普"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "DLU",
+    "icao": "ZPDL",
+    "province": "云南省",
+    "city": "大理市",
+    "name_cn": "大理凤仪机场",
+    "named_international": "否",
+    "category": "2A_无名有实口岸型(名不带国际·实际有国际/港澳台/外货航班!)",
+    "foreign_pax_dests_2026": 3,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "3,750,473",
+    "en_foreign_routes": {
+      "Hanoi": [
+        "Lucky Air"
+      ]
+    },
+    "en_hmt_routes": {},
+    "zh_intl_routes": [
+      {
+        "airline": "西部航空",
+        "dests": [
+          "香港（包機）",
+          "新加坡（包機）",
+          "曼谷/蘇凡納布"
+        ]
+      },
+      {
+        "airline": "祥鹏航空",
+        "dests": [
+          "吉隆坡",
+          "河內"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "BPE",
+    "icao": "ZBDH",
+    "province": "河北省",
+    "city": "秦皇岛市",
+    "name_cn": "秦皇岛北戴河机场",
+    "named_international": "否",
+    "category": "2A_无名有实口岸型(名不带国际·实际有国际/港澳台/外货航班!)",
+    "foreign_pax_dests_2026": 3,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "292,657",
+    "en_foreign_routes": {
+      "Blagoveshchensk": [
+        "Yakutia Airlines"
+      ],
+      "Khabarovsk": [
+        "Yakutia Airlines"
+      ],
+      "Vladivostok": [
+        "Yakutia Airlines"
+      ]
+    },
+    "en_hmt_routes": {},
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "WUS",
+    "icao": "ZSWY",
+    "province": "福建省",
+    "city": "武夷山市",
+    "name_cn": "武夷山机场",
+    "named_international": "否",
+    "category": "2A_无名有实口岸型(名不带国际·实际有国际/港澳台/外货航班!)",
+    "foreign_pax_dests_2026": 1,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "319,361",
+    "en_foreign_routes": {},
+    "en_hmt_routes": {},
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "YIW",
+    "icao": "ZSYW",
+    "province": "浙江省",
+    "city": "义乌市",
+    "name_cn": "义乌机场",
+    "named_international": "否",
+    "category": "2A_无名有实口岸型(名不带国际·实际有国际/港澳台/外货航班!)",
+    "foreign_pax_dests_2026": 0,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "3,684,507",
+    "en_foreign_routes": {},
+    "en_hmt_routes": {
+      "Hong Kong": [
+        "HK Express"
+      ]
+    },
+    "zh_intl_routes": [
+      {
+        "airline": "香港快運航空",
+        "dests": [
+          "香港"
+        ]
+      }
+    ]
+  },
+  {
+    "iata": "XFN",
+    "icao": "ZHXF",
+    "province": "湖北省",
+    "city": "襄阳市",
+    "name_cn": "襄阳刘集机场",
+    "named_international": "否",
+    "category": "2A_无名有实口岸型(名不带国际·实际有国际/港澳台/外货航班!)",
+    "foreign_pax_dests_2026": 0,
+    "hkmotw_pax_dests_2026": 1,
+    "has_intl_cargo": "否",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "1,899,754",
+    "en_foreign_routes": {},
+    "en_hmt_routes": {},
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "JNH",
+    "icao": "ZSJX",
+    "province": "浙江省",
+    "city": "嘉兴市",
+    "name_cn": "嘉兴南湖机场",
+    "named_international": "否",
+    "category": "2A_无名有实口岸型(名不带国际·实际有国际/港澳台/外货航班!)",
+    "foreign_pax_dests_2026": 0,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "",
+    "stat_pax": "",
+    "en_foreign_routes": {},
+    "en_hmt_routes": {},
+    "zh_intl_routes": []
+  },
+  {
+    "iata": "YYA",
+    "icao": "ZGYY",
+    "province": "湖南省",
+    "city": "岳阳市",
+    "name_cn": "岳阳三荷机场",
+    "named_international": "否",
+    "category": "2A_无名有实口岸型(名不带国际·实际有国际/港澳台/外货航班!)",
+    "foreign_pax_dests_2026": 0,
+    "hkmotw_pax_dests_2026": 0,
+    "has_intl_cargo": "是",
+    "rename_note": "",
+    "stat_year": "2025",
+    "stat_pax": "316,609",
+    "en_foreign_routes": {},
+    "en_hmt_routes": {},
+    "zh_intl_routes": []
+  }
+]

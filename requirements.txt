@@ -1,0 +1,4 @@
+# Python dependencies for data processing, analysis, and static chart generation
+# (The interactive 3D Globe & 2D Radar web apps run 100% offline in any browser with zero Python/Node runtime required.)
+matplotlib>=3.8.0
+numpy>=1.26.0
